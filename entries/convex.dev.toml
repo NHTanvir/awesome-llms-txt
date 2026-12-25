@@ -1,0 +1,7 @@
+name = "Convex Docs"
+site = "https://docs.convex.dev"
+llms_txt_url = "https://docs.convex.dev/llms.txt"
+llms_full_txt_url = "https://docs.convex.dev/llms-full.txt"
+category = "databases"
+kind = "docs"
+blurb = "A reactive database and backend with TypeScript functions."

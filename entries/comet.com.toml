@@ -1,0 +1,7 @@
+name = "Opik Docs"
+site = "https://www.comet.com/docs/opik"
+llms_txt_url = "https://www.comet.com/docs/opik/llms.txt"
+llms_full_txt_url = "https://www.comet.com/docs/opik/llms-full.txt"
+category = "ai-agents"
+kind = "docs"
+blurb = "Tracing, evaluation and monitoring of language model apps with Opik."

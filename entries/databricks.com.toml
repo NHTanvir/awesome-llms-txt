@@ -1,0 +1,6 @@
+name = "Databricks Docs"
+site = "https://docs.databricks.com"
+llms_txt_url = "https://docs.databricks.com/llms.txt"
+category = "data"
+kind = "docs"
+blurb = "Data engineering, analytics and machine learning on Databricks."

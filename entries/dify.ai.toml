@@ -1,0 +1,7 @@
+name = "Dify Docs"
+site = "https://docs.dify.ai"
+llms_txt_url = "https://docs.dify.ai/llms.txt"
+llms_full_txt_url = "https://docs.dify.ai/llms-full.txt"
+category = "ai-agents"
+kind = "docs"
+blurb = "An open-source platform for AI workflows and chat apps."
