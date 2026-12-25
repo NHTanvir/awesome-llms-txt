@@ -1,0 +1,7 @@
+name = "PostHog"
+site = "https://posthog.com"
+llms_txt_url = "https://posthog.com/llms.txt"
+llms_full_txt_url = "https://posthog.com/llms-full.txt"
+category = "coding-tools"
+kind = "product"
+blurb = "Product analytics, session replay, feature flags and experiments."

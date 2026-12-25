@@ -1,0 +1,7 @@
+name = "Prisma Docs"
+site = "https://www.prisma.io/docs"
+llms_txt_url = "https://www.prisma.io/docs/llms.txt"
+llms_full_txt_url = "https://www.prisma.io/docs/llms-full.txt"
+category = "databases"
+kind = "docs"
+blurb = "A TypeScript ORM and a managed PostgreSQL service."

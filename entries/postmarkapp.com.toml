@@ -1,0 +1,6 @@
+name = "Postmark"
+site = "https://postmarkapp.com"
+llms_txt_url = "https://postmarkapp.com/llms.txt"
+category = "services"
+kind = "docs"
+blurb = "Delivery of transactional and bulk email."

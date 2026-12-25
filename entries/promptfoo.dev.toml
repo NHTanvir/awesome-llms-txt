@@ -1,0 +1,7 @@
+name = "Promptfoo Docs"
+site = "https://www.promptfoo.dev"
+llms_txt_url = "https://www.promptfoo.dev/llms.txt"
+llms_full_txt_url = "https://www.promptfoo.dev/llms-full.txt"
+category = "ai-agents"
+kind = "docs"
+blurb = "Tests and red teaming for prompts, agents and retrieval apps."
