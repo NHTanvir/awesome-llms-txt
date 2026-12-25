@@ -1,0 +1,7 @@
+name = "Mistral Docs"
+site = "https://docs.mistral.ai"
+llms_txt_url = "https://docs.mistral.ai/llms.txt"
+llms_full_txt_url = "https://docs.mistral.ai/llms-full.txt"
+category = "ai-models"
+kind = "docs"
+blurb = "Mistral's models, API, agents and deployment options."

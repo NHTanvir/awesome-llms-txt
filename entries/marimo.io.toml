@@ -1,0 +1,6 @@
+name = "marimo Docs"
+site = "https://docs.marimo.io"
+llms_txt_url = "https://docs.marimo.io/llms.txt"
+category = "data"
+kind = "docs"
+blurb = "A reactive Python notebook that is stored as a Python file."
