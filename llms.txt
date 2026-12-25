@@ -1,0 +1,198 @@
+# awesome-llms-txt
+
+> A curated list of sites with a valid llms.txt file, re-fetched weekly and checked against the llmstxt.org spec v2.1, plus tools that make or read such files.
+
+Each link below goes straight to a site's llms.txt file. For size, link count, health and the llms-full.txt address, read https://raw.githubusercontent.com/NHTanvir/awesome-llms-txt/develop/data/sites.json. Prefer entries with health = "ok".
+
+## AI Models and Inference
+
+- [AssemblyAI Docs](https://www.assemblyai.com/docs/llms.txt): Speech-to-text, speaker detection and audio analysis APIs.
+- [Claude Platform Docs](https://platform.claude.com/llms.txt): Claude API reference, guides for tools and agents, and the client SDKs.
+- [Cohere Docs](https://docs.cohere.com/llms.txt): Text generation, embeddings and reranking with Cohere's API.
+- [Deepgram Docs](https://developers.deepgram.com/llms.txt): Speech recognition, speech synthesis and voice agent APIs.
+- [ElevenLabs Docs](https://elevenlabs.io/docs/llms.txt): Text to speech, voice cloning, transcription, sound effects and voice agents.
+- [fal Docs](https://fal.ai/docs/llms.txt): Hosted image, video and audio model APIs, and running your own model on fal.
+- [Fireworks AI Docs](https://docs.fireworks.ai/llms.txt): Inference, dedicated deployments and training of open models.
+- [Mistral Docs](https://docs.mistral.ai/llms.txt): Mistral's models, API, agents and deployment options.
+- [NVIDIA Docs](https://docs.nvidia.com/llms.txt): An index of llms.txt files for NVIDIA's technical product documentation.
+- [OpenAI Developers](https://developers.openai.com/llms.txt): OpenAI API guides, endpoint reference and developer tools.
+- [OpenRouter Docs](https://openrouter.ai/docs/llms.txt): One API for models from many providers, with routing and fallbacks.
+- [Perplexity API Docs](https://docs.perplexity.ai/llms.txt): Perplexity's web search and answer APIs.
+- [Unsloth Docs](https://unsloth.ai/docs/llms.txt): Fine-tuning and running open models with less memory.
+
+## Agents and AI Apps
+
+- [Apify Docs](https://docs.apify.com/llms.txt): Ready-made web scrapers called Actors, and the platform that runs them.
+- [Browser Use Docs](https://docs.browser-use.com/llms.txt): Browser automation for agents, as a library and as a cloud service.
+- [Composio Docs](https://docs.composio.dev/llms.txt): App connections, authentication and tool calls for agents.
+- [CrewAI Docs](https://docs.crewai.com/llms.txt): Crews, flows and tools for multi-agent apps in Python.
+- [Dify Docs](https://docs.dify.ai/llms.txt): An open-source platform for AI workflows and chat apps.
+- [Firecrawl Docs](https://docs.firecrawl.dev/llms.txt): Web search, scraping and crawling APIs that return clean text.
+- [LangChain Docs](https://docs.langchain.com/llms.txt): LangChain, LangGraph and LangSmith.
+- [Langfuse](https://langfuse.com/llms.txt): Open-source tracing, evaluation and prompt management for language model apps.
+- [LiteLLM Docs](https://docs.litellm.ai/llms.txt): A Python SDK and gateway that put many model providers behind one API.
+- [LiveKit Docs](https://docs.livekit.io/llms.txt): Real-time audio and video, and a framework for voice agents.
+- [LlamaIndex Docs](https://developers.llamaindex.ai/llms.txt): Document parsing with LlamaParse, and the LlamaIndex framework.
+- [Mastra Docs](https://mastra.ai/llms.txt): A TypeScript framework for agents, workflows and memory.
+- [n8n Docs](https://docs.n8n.io/llms.txt): Workflow automation with ready-made nodes, code and AI agents.
+- [Open WebUI Docs](https://docs.openwebui.com/llms.txt): A self-hosted chat interface for local and remote models.
+- [Opik Docs](https://www.comet.com/docs/opik/llms.txt): Tracing, evaluation and monitoring of language model apps with Opik.
+- [Pipecat Docs](https://docs.pipecat.ai/llms.txt): A Python framework for voice and multimodal agents in real time.
+- [Promptfoo Docs](https://www.promptfoo.dev/llms.txt): Tests and red teaming for prompts, agents and retrieval apps.
+- [Tavily Docs](https://docs.tavily.com/llms.txt): Search, extract, crawl and map APIs for agents.
+
+## Developer Tools
+
+- [CodeRabbit Docs](https://docs.coderabbit.ai/llms.txt): Automated code review in pull requests, the editor and the terminal.
+- [Cypress Docs](https://docs.cypress.io/llms.txt): End-to-end and component tests for web applications.
+- [Datadog Docs](https://docs.datadoghq.com/llms.txt): Infrastructure, application, log and security monitoring.
+- [Devin Docs](https://docs.devin.ai/llms.txt): The Devin coding agent: sessions, integrations and API.
+- [GitHub Docs](https://docs.github.com/llms.txt): Repositories, Actions, Copilot, security features and the GitHub API.
+- [Linear](https://linear.app/llms.txt): Issue tracking and product planning for software teams.
+- [Lovable Docs](https://docs.lovable.dev/llms.txt): Building web apps from plain-language descriptions.
+- [Mintlify Docs](https://www.mintlify.com/docs/llms.txt): A platform for building and hosting documentation sites.
+- [Nx Docs](https://nx.dev/llms.txt): Monorepo builds with caching, and CI that runs only what changed.
+- [PostHog](https://posthog.com/llms.txt): Product analytics, session replay, feature flags and experiments.
+- [Replit Docs](https://docs.replit.com/llms.txt): Building and hosting apps in the browser with Replit and its agent.
+- [Sentry Docs](https://docs.sentry.io/llms.txt): Error and performance monitoring, with an SDK for each platform.
+- [Storybook Docs](https://storybook.js.org/llms.txt): Building, documenting and testing interface components in isolation.
+
+## Frameworks and Libraries
+
+- [Expo Docs](https://docs.expo.dev/llms.txt): Tools and services for React Native apps on Android, iOS and the web.
+- [FastHTML Docs](https://www.fastht.ml/docs/llms.txt): Server-rendered web apps in Python with HTMX.
+- [Flutter Docs](https://docs.flutter.dev/llms.txt): Apps for several platforms from one Dart codebase.
+- [Hono Docs](https://hono.dev/llms.txt): A small web framework that runs on many JavaScript runtimes.
+- [Mantine Docs](https://mantine.dev/llms.txt): A library of React components and hooks.
+- [Motion Docs](https://motion.dev/llms.txt): Animation for JavaScript, React and Vue.
+- [NestJS Docs](https://docs.nestjs.com/llms.txt): Server-side Node.js applications built from modules and decorators.
+- [Next.js Docs](https://nextjs.org/docs/llms.txt): The React framework for full-stack web apps.
+- [Nuxt Docs](https://nuxt.com/llms.txt): The full-stack framework for Vue.
+- [React Docs](https://react.dev/llms.txt): Learning guides and API reference for React.
+- [React Native Docs](https://reactnative.dev/llms.txt): Native Android and iOS apps with React.
+- [Remotion Docs](https://www.remotion.dev/llms.txt): Videos made from React components.
+- [shadcn/ui Docs](https://ui.shadcn.com/llms.txt): React components that you copy into your project and change.
+- [Svelte Docs](https://svelte.dev/llms.txt): Svelte and SvelteKit, in full and shortened versions.
+- [TanStack Docs](https://tanstack.com/llms.txt): TypeScript libraries for routing, server state, tables, forms and more.
+- [tRPC Docs](https://trpc.io/llms.txt): Typed APIs between a TypeScript server and client.
+- [Vue.js Docs](https://vuejs.org/llms.txt): Vue's guide, API reference and style guide.
+- [Zod Docs](https://zod.dev/llms.txt): Schema validation for TypeScript with inferred types.
+
+## Runtimes and Build Tools
+
+- [Bun Docs](https://bun.com/llms.txt): A JavaScript runtime, package manager, bundler and test runner in one program.
+- [Oxc Docs](https://oxc.rs/llms.txt): A JavaScript parser, linter, formatter and other tools in Rust.
+- [Rolldown Docs](https://rolldown.rs/llms.txt): A JavaScript bundler in Rust with a Rollup-compatible API.
+- [Rspack Docs](https://rspack.rs/llms.txt): A web bundler in Rust with an API modelled on webpack.
+- [uv Docs](https://docs.astral.sh/uv/llms.txt): A Python package and project manager in Rust.
+- [Vite Docs](https://vite.dev/llms.txt): A development server and build tool for web projects.
+- [Vitest Docs](https://vitest.dev/llms.txt): A test runner that shares Vite's configuration.
+
+## Databases and Search
+
+- [ClickHouse Docs](https://clickhouse.com/docs/llms.txt): A column-oriented database for real-time analytics.
+- [Convex Docs](https://docs.convex.dev/llms.txt): A reactive database and backend with TypeScript functions.
+- [Drizzle ORM Docs](https://orm.drizzle.team/llms.txt): A lightweight TypeScript ORM for SQL databases.
+- [DuckDB Docs](https://duckdb.org/llms.txt): An analytical SQL database that runs inside your process.
+- [Elastic](https://www.elastic.co/llms.txt): Elasticsearch, Kibana and Elastic's observability and security products.
+- [Meilisearch Docs](https://www.meilisearch.com/docs/llms.txt): An open-source search engine with a REST API.
+- [MongoDB Docs](https://www.mongodb.com/docs/llms.txt): MongoDB Server, Atlas, drivers and tools.
+- [Neon Docs](https://neon.com/llms.txt): Serverless PostgreSQL with branches, and backend services around it.
+- [Pinecone Docs](https://docs.pinecone.io/llms.txt): A managed vector database and retrieval service.
+- [PlanetScale](https://planetscale.com/llms.txt): Managed relational databases on Vitess, Neki and PostgreSQL.
+- [Prisma Docs](https://www.prisma.io/docs/llms.txt): A TypeScript ORM and a managed PostgreSQL service.
+- [Qdrant Docs](https://qdrant.tech/llms.txt): A vector search engine and database written in Rust.
+- [Supabase Docs](https://supabase.com/llms.txt): A PostgreSQL platform with authentication, storage, realtime and edge functions.
+- [Upstash Docs](https://upstash.com/docs/llms.txt): Serverless Redis, vector search, message queues and workflows.
+
+## Cloud and Hosting
+
+- [AWS Docs](https://docs.aws.amazon.com/llms.txt): An index of the documentation for each AWS service.
+- [Cloudflare Developer Docs](https://developers.cloudflare.com/llms.txt): An index of llms.txt files, one for each Cloudflare developer product.
+- [DigitalOcean Docs](https://docs.digitalocean.com/llms.txt): Virtual machines, Kubernetes, databases, storage and app hosting.
+- [Docker Docs](https://docs.docker.com/llms.txt): Images, Compose, Docker Desktop, Hub and build tools.
+- [Fly.io Docs](https://fly.io/docs/llms.txt): Running apps in small virtual machines close to users.
+- [Modal Docs](https://modal.com/llms.txt): Serverless Python functions and GPUs for AI workloads.
+- [Netlify Docs](https://docs.netlify.com/llms.txt): Builds, hosting, functions and forms for web projects.
+- [Pulumi Docs](https://www.pulumi.com/llms.txt): Infrastructure as code in general-purpose languages.
+- [Railway Docs](https://docs.railway.com/llms.txt): Deploying apps and databases from a repository or an image.
+- [Render Docs](https://render.com/docs/llms.txt): Web services, databases, scheduled jobs and static sites.
+- [Temporal Docs](https://docs.temporal.io/llms.txt): Workflows that keep running through crashes and retries.
+- [Trigger.dev Docs](https://trigger.dev/docs/llms.txt): Long-running background jobs and AI agents in TypeScript.
+- [Vercel](https://vercel.com/llms.txt): Hosting, functions, storage and AI tools for web apps.
+
+## Data and Notebooks
+
+- [Airbyte Docs](https://docs.airbyte.com/llms.txt): Data pipelines and connectors between sources and warehouses.
+- [Databricks Docs](https://docs.databricks.com/llms.txt): Data engineering, analytics and machine learning on Databricks.
+- [dbt Docs](https://docs.getdbt.com/llms.txt): SQL transformations, tests and documentation for data warehouses.
+- [marimo Docs](https://docs.marimo.io/llms.txt): A reactive Python notebook that is stored as a Python file.
+- [Quarto Docs](https://quarto.org/llms.txt): Scientific and technical publishing from Markdown and notebooks.
+- [Snowflake Docs](https://docs.snowflake.com/llms.txt): A cloud data warehouse, data sharing and data apps.
+- [Streamlit Docs](https://docs.streamlit.io/llms.txt): Data apps written in Python.
+
+## Payments, Login and Messaging
+
+- [Auth0 Docs](https://auth0.com/docs/llms.txt): Login, tokens and access control with Auth0.
+- [Better Auth Docs](https://www.better-auth.com/llms.txt): An authentication framework for TypeScript.
+- [Clerk Docs](https://clerk.com/docs/llms.txt): Sign-in, user management and billing for web and mobile apps.
+- [Paddle Developer Docs](https://developer.paddle.com/llms.txt): Checkout, subscriptions and tax for software sold through Paddle.
+- [Plaid Docs](https://plaid.com/docs/llms.txt): Bank account connections, identity checks and money movement APIs.
+- [Postmark](https://postmarkapp.com/llms.txt): Delivery of transactional and bulk email.
+- [Shopify Developer Docs](https://shopify.dev/llms.txt): Shopify apps, themes, storefronts and APIs.
+- [Slack Developer Docs](https://docs.slack.dev/llms.txt): Apps, agents, workflows and integrations for Slack.
+- [Stripe Docs](https://docs.stripe.com/llms.txt): Payments, billing, Connect and the Stripe API.
+- [Twilio Docs](https://www.twilio.com/docs/llms.txt): SMS, voice, email and verification APIs.
+- [WorkOS Docs](https://workos.com/docs/llms.txt): Single sign-on, directory sync and user management for business software.
+
+## Content and Work Apps
+
+- [Answer.AI](https://www.answer.ai/llms.txt): The AI research and development lab behind the llms.txt proposal.
+- [ClickUp API Docs](https://developer.clickup.com/llms.txt): The ClickUp API for tasks, documents and webhooks.
+- [Figma Developer Docs](https://developers.figma.com/llms.txt): Figma's plugin, widget and REST APIs.
+- [Framer](https://www.framer.com/llms.txt): A website builder with a design canvas.
+- [HubSpot Developer Docs](https://developers.hubspot.com/docs/llms.txt): HubSpot's CRM APIs, apps and CMS development.
+- [llms.txt proposal](https://llmstxt.org/llms.txt): The proposal that defines the llms.txt format.
+- [Sanity](https://www.sanity.io/llms.txt): A structured content backend with an editing studio.
+- [Webflow Developer Docs](https://developers.webflow.com/llms.txt): Webflow's data API, apps and code components.
+- [Yoast SEO](https://yoast.com/llms.txt): An SEO plugin for WordPress and Shopify.
+- [Zapier Docs](https://docs.zapier.com/llms.txt): Building Zapier integrations, embedding Zapier, and its SDK and MCP server.
+
+## Generators
+
+- [astro-llms-md](https://github.com/tfmurad/astro-llms-md): Astro integration that writes llms.txt, llms-full.txt and Markdown pages at build time.
+- [docs.page](https://github.com/invertase/docs.page): Serves Markdown from a GitHub branch as a docs site with llms.txt.
+- [docusaurus-plugin-llms](https://github.com/rachfop/docusaurus-plugin-llms): Docusaurus plugin that writes llms.txt and llms-full.txt from your docs.
+- [Fumadocs](https://www.fumadocs.dev/docs/integrations/llms): React docs framework with a guide and helpers for llms.txt and Markdown routes.
+- [GitBook](https://gitbook.com/docs/getting-started/llm-ready-docs): Docs platform with an open-source site renderer that serves llms.txt and Markdown pages.
+- [llm-docs-builder](https://github.com/mensfeld/llm-docs-builder): Ruby tool that shortens Markdown docs for language models and writes llms.txt.
+- [llmstxt by dotenvx](https://github.com/dotenvx/llmstxt): Command line tool that turns a sitemap.xml into an llms.txt file.
+- [Mintlify](https://www.mintlify.com/docs/ai/llmstxt): Docs platform that builds llms.txt, llms-full.txt and a Markdown copy of each page for the sites it hosts.
+- [mkdocs-llmstxt](https://github.com/pawamoy/mkdocs-llmstxt): MkDocs plugin that writes /llms.txt from the pages you select.
+- [Nuxt LLMs](https://github.com/nuxt-content/nuxt-llms): Nuxt module that builds /llms.txt, with sections you set in the config.
+- [OpenGSO](https://github.com/sherwinvishesh/OpenGSO): Scores a site for agents and writes Markdown pages, robots.txt, llms.txt and a sitemap.
+- [ReadMe](https://docs.readme.com/main/docs/llmstxt): Docs platform with an llms.txt file for each developer hub.
+- [starlight-llms-txt](https://github.com/delucis/starlight-llms-txt): Plugin that adds llms.txt files to a Starlight docs site.
+- [Ultralytics MkDocs plugin](https://github.com/ultralytics/mkdocs): MkDocs plugin for SEO data and social cards that can also write llms.txt.
+- [vitepress-plugin-llms](https://github.com/okineadev/vitepress-plugin-llms): VitePress plugin that writes llms.txt files and Markdown pages for a docs site.
+- [Wix](https://support.wix.com/en/article/understanding-your-sites-llms-txt-file): Website builder that writes an llms.txt file for its sites.
+
+## CMS Plugins
+
+- [AIOSEO llms.txt generator](https://aioseo.com/features/llms-txt-generator/): WordPress SEO plugin that writes llms.txt and llms-full.txt from the content you choose.
+- [Drupal /llms.txt](https://www.drupal.org/project/llms_txt): Drupal module that adds an /llms.txt address with content you edit.
+- [Drupal LLM Support](https://www.drupal.org/project/llm_support): Drupal recipe that sets up llms.txt and Markdown versions of pages.
+- [LLMs.txt and LLMs-Full.txt Generator](https://wordpress.org/plugins/llms-full-txt-generator/): WordPress plugin that writes both files from posts, pages and custom post types.
+- [Rank Math llms.txt](https://rankmath.com/kb/llms-txt/): WordPress SEO plugin with an llms.txt module.
+- [Website LLMs.txt](https://wordpress.org/plugins/website-llms-txt/): WordPress plugin that generates and serves llms.txt.
+- [Yoast SEO llms.txt](https://yoast.com/features/llms-txt/): WordPress SEO plugin that keeps an llms.txt file up to date.
+
+## Validators
+
+- [Lighthouse llms.txt audit](https://developer.chrome.com/docs/lighthouse/agentic-browsing/llms-txt): Audit in Chrome's Lighthouse that reports on a site's llms.txt file.
+- [LLMs.txt Validator](https://llmstxtvalidator.dev/): Web page that checks llms.txt, llms-full.txt and ai.txt files against their formats.
+
+## Libraries
+
+- [llms-txt for Python](https://github.com/AnswerDotAI/llms-txt): Python parser and command line tool from the authors of the proposal.
+- [llms-txt-php](https://github.com/raphaelstolt/llms-txt-php): PHP library that creates, reads and validates llms.txt files.
