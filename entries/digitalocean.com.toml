@@ -1,0 +1,7 @@
+name = "DigitalOcean Docs"
+site = "https://docs.digitalocean.com"
+llms_txt_url = "https://docs.digitalocean.com/llms.txt"
+llms_full_txt_url = "https://docs.digitalocean.com/llms-full.txt"
+category = "cloud"
+kind = "docs"
+blurb = "Virtual machines, Kubernetes, databases, storage and app hosting."

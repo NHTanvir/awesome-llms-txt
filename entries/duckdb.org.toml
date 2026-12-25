@@ -1,0 +1,6 @@
+name = "DuckDB Docs"
+site = "https://duckdb.org"
+llms_txt_url = "https://duckdb.org/llms.txt"
+category = "databases"
+kind = "docs"
+blurb = "An analytical SQL database that runs inside your process."

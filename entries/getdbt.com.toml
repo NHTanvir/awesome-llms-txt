@@ -1,0 +1,7 @@
+name = "dbt Docs"
+site = "https://docs.getdbt.com"
+llms_txt_url = "https://docs.getdbt.com/llms.txt"
+llms_full_txt_url = "https://docs.getdbt.com/llms-full.txt"
+category = "data"
+kind = "docs"
+blurb = "SQL transformations, tests and documentation for data warehouses."

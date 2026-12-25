@@ -1,0 +1,7 @@
+name = "Firecrawl Docs"
+site = "https://docs.firecrawl.dev"
+llms_txt_url = "https://docs.firecrawl.dev/llms.txt"
+llms_full_txt_url = "https://docs.firecrawl.dev/llms-full.txt"
+category = "ai-agents"
+kind = "docs"
+blurb = "Web search, scraping and crawling APIs that return clean text."

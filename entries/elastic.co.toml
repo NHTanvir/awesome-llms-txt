@@ -1,0 +1,6 @@
+name = "Elastic"
+site = "https://www.elastic.co"
+llms_txt_url = "https://www.elastic.co/llms.txt"
+category = "databases"
+kind = "product"
+blurb = "Elasticsearch, Kibana and Elastic's observability and security products."

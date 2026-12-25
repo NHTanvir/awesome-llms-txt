@@ -1,0 +1,7 @@
+name = "fal Docs"
+site = "https://fal.ai/docs"
+llms_txt_url = "https://fal.ai/docs/llms.txt"
+llms_full_txt_url = "https://fal.ai/docs/llms-full.txt"
+category = "ai-models"
+kind = "docs"
+blurb = "Hosted image, video and audio model APIs, and running your own model on fal."

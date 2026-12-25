@@ -1,0 +1,7 @@
+name = "Fly.io Docs"
+site = "https://fly.io/docs"
+llms_txt_url = "https://fly.io/docs/llms.txt"
+llms_full_txt_url = "https://fly.io/docs/llms-full.txt"
+category = "cloud"
+kind = "docs"
+blurb = "Running apps in small virtual machines close to users."

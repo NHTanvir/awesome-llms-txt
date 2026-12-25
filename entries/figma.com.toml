@@ -1,0 +1,7 @@
+name = "Figma Developer Docs"
+site = "https://developers.figma.com"
+llms_txt_url = "https://developers.figma.com/llms.txt"
+llms_full_txt_url = "https://developers.figma.com/llms-full.txt"
+category = "work-apps"
+kind = "docs"
+blurb = "Figma's plugin, widget and REST APIs."

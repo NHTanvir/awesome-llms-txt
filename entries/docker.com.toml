@@ -1,0 +1,7 @@
+name = "Docker Docs"
+site = "https://docs.docker.com"
+llms_txt_url = "https://docs.docker.com/llms.txt"
+llms_full_txt_url = "https://docs.docker.com/llms-full.txt"
+category = "cloud"
+kind = "docs"
+blurb = "Images, Compose, Docker Desktop, Hub and build tools."

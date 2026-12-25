@@ -1,0 +1,7 @@
+name = "Flutter Docs"
+site = "https://docs.flutter.dev"
+llms_txt_url = "https://docs.flutter.dev/llms.txt"
+llms_full_txt_url = "https://docs.flutter.dev/llms-full.txt"
+category = "frameworks"
+kind = "docs"
+blurb = "Apps for several platforms from one Dart codebase."
