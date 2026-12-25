@@ -1,0 +1,7 @@
+name = "Expo Docs"
+site = "https://docs.expo.dev"
+llms_txt_url = "https://docs.expo.dev/llms.txt"
+llms_full_txt_url = "https://docs.expo.dev/llms-full.txt"
+category = "frameworks"
+kind = "docs"
+blurb = "Tools and services for React Native apps on Android, iOS and the web."

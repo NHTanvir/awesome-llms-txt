@@ -1,0 +1,6 @@
+name = "FastHTML Docs"
+site = "https://www.fastht.ml/docs"
+llms_txt_url = "https://www.fastht.ml/docs/llms.txt"
+category = "frameworks"
+kind = "docs"
+blurb = "Server-rendered web apps in Python with HTMX."

@@ -1,0 +1,7 @@
+name = "Drizzle ORM Docs"
+site = "https://orm.drizzle.team"
+llms_txt_url = "https://orm.drizzle.team/llms.txt"
+llms_full_txt_url = "https://orm.drizzle.team/llms-full.txt"
+category = "databases"
+kind = "docs"
+blurb = "A lightweight TypeScript ORM for SQL databases."
