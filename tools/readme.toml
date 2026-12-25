@@ -1,0 +1,5 @@
+name = "ReadMe"
+url = "https://docs.readme.com/main/docs/llmstxt"
+kind = "generator"
+open_source = false
+blurb = "Docs platform with an llms.txt file for each developer hub."

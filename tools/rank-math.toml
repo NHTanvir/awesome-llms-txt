@@ -1,0 +1,5 @@
+name = "Rank Math llms.txt"
+url = "https://rankmath.com/kb/llms-txt/"
+kind = "cms-plugin"
+open_source = true
+blurb = "WordPress SEO plugin with an llms.txt module."

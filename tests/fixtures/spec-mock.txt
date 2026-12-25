@@ -1,0 +1,21 @@
+# Title
+
+> Optional description goes here
+
+Base URL: https://example.com/docs/
+
+Optional details go here
+
+### Optional subheading
+
+More guidance goes here
+
+## Section name
+
+Optional short summary of what this section covers.
+
+- [Link title](page.md): Optional link details
+
+## External resources
+
+- [External title](https://other.example/guide.md)

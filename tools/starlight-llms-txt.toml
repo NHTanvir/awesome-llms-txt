@@ -1,0 +1,5 @@
+name = "starlight-llms-txt"
+url = "https://github.com/delucis/starlight-llms-txt"
+kind = "generator"
+open_source = true
+blurb = "Plugin that adds llms.txt files to a Starlight docs site."

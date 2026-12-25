@@ -1,0 +1,5 @@
+name = "OpenGSO"
+url = "https://github.com/sherwinvishesh/OpenGSO"
+kind = "generator"
+open_source = true
+blurb = "Scores a site for agents and writes Markdown pages, robots.txt, llms.txt and a sitemap."

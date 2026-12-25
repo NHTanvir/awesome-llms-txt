@@ -1,0 +1,5 @@
+name = "Website LLMs.txt"
+url = "https://wordpress.org/plugins/website-llms-txt/"
+kind = "cms-plugin"
+open_source = true
+blurb = "WordPress plugin that generates and serves llms.txt."

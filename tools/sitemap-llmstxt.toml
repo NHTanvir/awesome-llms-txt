@@ -1,0 +1,5 @@
+name = "llmstxt by dotenvx"
+url = "https://github.com/dotenvx/llmstxt"
+kind = "generator"
+open_source = true
+blurb = "Command line tool that turns a sitemap.xml into an llms.txt file."

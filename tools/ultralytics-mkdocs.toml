@@ -1,0 +1,5 @@
+name = "Ultralytics MkDocs plugin"
+url = "https://github.com/ultralytics/mkdocs"
+kind = "generator"
+open_source = true
+blurb = "MkDocs plugin for SEO data and social cards that can also write llms.txt."
