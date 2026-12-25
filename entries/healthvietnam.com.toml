@@ -1,0 +1,8 @@
+name = "Health Vietnam"
+site = "https://healthvietnam.com"
+llms_txt_url = "https://healthvietnam.com/llms.txt"
+llms_full_txt_url = "https://healthvietnam.com/llms-full.txt"
+category = "ai-agents"
+kind = "product"
+blurb = "15-locale health directory with 60 browser-private calculators, 52 quizzes, 134,700+ facilities, and a 12-tool read-only Remote MCP server."
+maintainer = false
