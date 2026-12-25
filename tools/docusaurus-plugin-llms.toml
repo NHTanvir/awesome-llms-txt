@@ -1,0 +1,5 @@
+name = "docusaurus-plugin-llms"
+url = "https://github.com/rachfop/docusaurus-plugin-llms"
+kind = "generator"
+open_source = true
+blurb = "Docusaurus plugin that writes llms.txt and llms-full.txt from your docs."
