@@ -1,0 +1,7 @@
+name = "Pinecone Docs"
+site = "https://docs.pinecone.io"
+llms_txt_url = "https://docs.pinecone.io/llms.txt"
+llms_full_txt_url = "https://docs.pinecone.io/llms-full.txt"
+category = "databases"
+kind = "docs"
+blurb = "A managed vector database and retrieval service."
