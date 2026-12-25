@@ -1,0 +1,6 @@
+name = "Unsloth Docs"
+site = "https://unsloth.ai/docs"
+llms_txt_url = "https://unsloth.ai/docs/llms.txt"
+category = "ai-models"
+kind = "docs"
+blurb = "Fine-tuning and running open models with less memory."

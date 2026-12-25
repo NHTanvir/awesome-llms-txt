@@ -1,0 +1,7 @@
+name = "Vite Docs"
+site = "https://vite.dev"
+llms_txt_url = "https://vite.dev/llms.txt"
+llms_full_txt_url = "https://vite.dev/llms-full.txt"
+category = "build-tools"
+kind = "docs"
+blurb = "A development server and build tool for web projects."

@@ -1,0 +1,6 @@
+name = "Vercel"
+site = "https://vercel.com"
+llms_txt_url = "https://vercel.com/llms.txt"
+category = "cloud"
+kind = "product"
+blurb = "Hosting, functions, storage and AI tools for web apps."

@@ -1,0 +1,7 @@
+name = "Trigger.dev Docs"
+site = "https://trigger.dev/docs"
+llms_txt_url = "https://trigger.dev/docs/llms.txt"
+llms_full_txt_url = "https://trigger.dev/docs/llms-full.txt"
+category = "cloud"
+kind = "docs"
+blurb = "Long-running background jobs and AI agents in TypeScript."
