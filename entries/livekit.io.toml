@@ -1,0 +1,7 @@
+name = "LiveKit Docs"
+site = "https://docs.livekit.io"
+llms_txt_url = "https://docs.livekit.io/llms.txt"
+llms_full_txt_url = "https://docs.livekit.io/llms-full.txt"
+category = "ai-agents"
+kind = "docs"
+blurb = "Real-time audio and video, and a framework for voice agents."

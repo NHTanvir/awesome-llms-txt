@@ -1,0 +1,7 @@
+name = "Nx Docs"
+site = "https://nx.dev"
+llms_txt_url = "https://nx.dev/llms.txt"
+llms_full_txt_url = "https://nx.dev/llms-full.txt"
+category = "coding-tools"
+kind = "docs"
+blurb = "Monorepo builds with caching, and CI that runs only what changed."

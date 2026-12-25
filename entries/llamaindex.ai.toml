@@ -1,0 +1,6 @@
+name = "LlamaIndex Docs"
+site = "https://developers.llamaindex.ai"
+llms_txt_url = "https://developers.llamaindex.ai/llms.txt"
+category = "ai-agents"
+kind = "docs"
+blurb = "Document parsing with LlamaParse, and the LlamaIndex framework."

@@ -1,0 +1,6 @@
+name = "MongoDB Docs"
+site = "https://www.mongodb.com/docs"
+llms_txt_url = "https://www.mongodb.com/docs/llms.txt"
+category = "databases"
+kind = "docs"
+blurb = "MongoDB Server, Atlas, drivers and tools."

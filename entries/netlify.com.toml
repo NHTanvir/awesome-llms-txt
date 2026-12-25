@@ -1,0 +1,6 @@
+name = "Netlify Docs"
+site = "https://docs.netlify.com"
+llms_txt_url = "https://docs.netlify.com/llms.txt"
+category = "cloud"
+kind = "docs"
+blurb = "Builds, hosting, functions and forms for web projects."

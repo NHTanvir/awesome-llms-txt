@@ -1,0 +1,7 @@
+name = "NestJS Docs"
+site = "https://docs.nestjs.com"
+llms_txt_url = "https://docs.nestjs.com/llms.txt"
+llms_full_txt_url = "https://docs.nestjs.com/llms-full.txt"
+category = "frameworks"
+kind = "docs"
+blurb = "Server-side Node.js applications built from modules and decorators."

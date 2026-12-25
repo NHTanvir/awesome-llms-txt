@@ -1,0 +1,7 @@
+name = "Nuxt Docs"
+site = "https://nuxt.com"
+llms_txt_url = "https://nuxt.com/llms.txt"
+llms_full_txt_url = "https://nuxt.com/llms-full.txt"
+category = "frameworks"
+kind = "docs"
+blurb = "The full-stack framework for Vue."

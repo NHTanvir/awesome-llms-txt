@@ -1,0 +1,7 @@
+name = "Modal Docs"
+site = "https://modal.com"
+llms_txt_url = "https://modal.com/llms.txt"
+llms_full_txt_url = "https://modal.com/llms-full.txt"
+category = "cloud"
+kind = "docs"
+blurb = "Serverless Python functions and GPUs for AI workloads."

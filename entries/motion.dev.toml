@@ -1,0 +1,7 @@
+name = "Motion Docs"
+site = "https://motion.dev"
+llms_txt_url = "https://motion.dev/llms.txt"
+llms_full_txt_url = "https://motion.dev/llms-full.txt"
+category = "frameworks"
+kind = "docs"
+blurb = "Animation for JavaScript, React and Vue."

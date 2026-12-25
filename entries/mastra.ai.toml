@@ -1,0 +1,7 @@
+name = "Mastra Docs"
+site = "https://mastra.ai"
+llms_txt_url = "https://mastra.ai/llms.txt"
+llms_full_txt_url = "https://mastra.ai/llms-full.txt"
+category = "ai-agents"
+kind = "docs"
+blurb = "A TypeScript framework for agents, workflows and memory."

@@ -1,0 +1,6 @@
+name = "NVIDIA Docs"
+site = "https://docs.nvidia.com"
+llms_txt_url = "https://docs.nvidia.com/llms.txt"
+category = "ai-models"
+kind = "docs"
+blurb = "An index of llms.txt files for NVIDIA's technical product documentation."

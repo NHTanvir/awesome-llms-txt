@@ -1,0 +1,7 @@
+name = "Lovable Docs"
+site = "https://docs.lovable.dev"
+llms_txt_url = "https://docs.lovable.dev/llms.txt"
+llms_full_txt_url = "https://docs.lovable.dev/llms-full.txt"
+category = "coding-tools"
+kind = "docs"
+blurb = "Building web apps from plain-language descriptions."

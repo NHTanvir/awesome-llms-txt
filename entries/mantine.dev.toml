@@ -1,0 +1,7 @@
+name = "Mantine Docs"
+site = "https://mantine.dev"
+llms_txt_url = "https://mantine.dev/llms.txt"
+llms_full_txt_url = "https://mantine.dev/llms-full.txt"
+category = "frameworks"
+kind = "docs"
+blurb = "A library of React components and hooks."

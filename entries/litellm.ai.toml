@@ -1,0 +1,7 @@
+name = "LiteLLM Docs"
+site = "https://docs.litellm.ai"
+llms_txt_url = "https://docs.litellm.ai/llms.txt"
+llms_full_txt_url = "https://docs.litellm.ai/llms-full.txt"
+category = "ai-agents"
+kind = "docs"
+blurb = "A Python SDK and gateway that put many model providers behind one API."
