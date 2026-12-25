@@ -1,0 +1,7 @@
+name = "Webflow Developer Docs"
+site = "https://developers.webflow.com"
+llms_txt_url = "https://developers.webflow.com/llms.txt"
+llms_full_txt_url = "https://developers.webflow.com/llms-full.txt"
+category = "work-apps"
+kind = "docs"
+blurb = "Webflow's data API, apps and code components."
