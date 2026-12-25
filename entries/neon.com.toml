@@ -1,0 +1,7 @@
+name = "Neon Docs"
+site = "https://neon.com"
+llms_txt_url = "https://neon.com/llms.txt"
+llms_full_txt_url = "https://neon.com/llms-full.txt"
+category = "databases"
+kind = "docs"
+blurb = "Serverless PostgreSQL with branches, and backend services around it."

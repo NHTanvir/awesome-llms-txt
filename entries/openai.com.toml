@@ -1,0 +1,7 @@
+name = "OpenAI Developers"
+site = "https://developers.openai.com"
+llms_txt_url = "https://developers.openai.com/llms.txt"
+llms_full_txt_url = "https://developers.openai.com/llms-full.txt"
+category = "ai-models"
+kind = "docs"
+blurb = "OpenAI API guides, endpoint reference and developer tools."

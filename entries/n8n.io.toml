@@ -1,0 +1,7 @@
+name = "n8n Docs"
+site = "https://docs.n8n.io"
+llms_txt_url = "https://docs.n8n.io/llms.txt"
+llms_full_txt_url = "https://docs.n8n.io/llms-full.txt"
+category = "ai-agents"
+kind = "docs"
+blurb = "Workflow automation with ready-made nodes, code and AI agents."
