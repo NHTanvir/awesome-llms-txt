@@ -1,0 +1,6 @@
+name = "shadcn/ui Docs"
+site = "https://ui.shadcn.com"
+llms_txt_url = "https://ui.shadcn.com/llms.txt"
+category = "frameworks"
+kind = "docs"
+blurb = "React components that you copy into your project and change."

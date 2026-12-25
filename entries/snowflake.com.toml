@@ -1,0 +1,7 @@
+name = "Snowflake Docs"
+site = "https://docs.snowflake.com"
+llms_txt_url = "https://docs.snowflake.com/llms.txt"
+llms_full_txt_url = "https://docs.snowflake.com/llms-full.txt"
+category = "data"
+kind = "docs"
+blurb = "A cloud data warehouse, data sharing and data apps."

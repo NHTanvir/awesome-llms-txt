@@ -1,0 +1,7 @@
+name = "Streamlit Docs"
+site = "https://docs.streamlit.io"
+llms_txt_url = "https://docs.streamlit.io/llms.txt"
+llms_full_txt_url = "https://docs.streamlit.io/llms-full.txt"
+category = "data"
+kind = "docs"
+blurb = "Data apps written in Python."

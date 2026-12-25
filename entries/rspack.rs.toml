@@ -1,0 +1,7 @@
+name = "Rspack Docs"
+site = "https://rspack.rs"
+llms_txt_url = "https://rspack.rs/llms.txt"
+llms_full_txt_url = "https://rspack.rs/llms-full.txt"
+category = "build-tools"
+kind = "docs"
+blurb = "A web bundler in Rust with an API modelled on webpack."

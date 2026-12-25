@@ -1,0 +1,7 @@
+name = "Supabase Docs"
+site = "https://supabase.com"
+llms_txt_url = "https://supabase.com/llms.txt"
+llms_full_txt_url = "https://supabase.com/llms-full.txt"
+category = "databases"
+kind = "docs"
+blurb = "A PostgreSQL platform with authentication, storage, realtime and edge functions."
