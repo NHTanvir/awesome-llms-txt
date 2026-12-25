@@ -1,0 +1,7 @@
+name = "Zod Docs"
+site = "https://zod.dev"
+llms_txt_url = "https://zod.dev/llms.txt"
+llms_full_txt_url = "https://zod.dev/llms-full.txt"
+category = "frameworks"
+kind = "docs"
+blurb = "Schema validation for TypeScript with inferred types."

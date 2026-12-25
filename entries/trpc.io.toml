@@ -1,0 +1,7 @@
+name = "tRPC Docs"
+site = "https://trpc.io"
+llms_txt_url = "https://trpc.io/llms.txt"
+llms_full_txt_url = "https://trpc.io/llms-full.txt"
+category = "frameworks"
+kind = "docs"
+blurb = "Typed APIs between a TypeScript server and client."

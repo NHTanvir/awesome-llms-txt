@@ -1,0 +1,7 @@
+name = "Svelte Docs"
+site = "https://svelte.dev"
+llms_txt_url = "https://svelte.dev/llms.txt"
+llms_full_txt_url = "https://svelte.dev/llms-full.txt"
+category = "frameworks"
+kind = "docs"
+blurb = "Svelte and SvelteKit, in full and shortened versions."

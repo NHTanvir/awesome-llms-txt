@@ -1,0 +1,7 @@
+name = "TanStack Docs"
+site = "https://tanstack.com"
+llms_txt_url = "https://tanstack.com/llms.txt"
+llms_full_txt_url = "https://tanstack.com/llms-full.txt"
+category = "frameworks"
+kind = "docs"
+blurb = "TypeScript libraries for routing, server state, tables, forms and more."

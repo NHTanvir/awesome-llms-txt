@@ -1,0 +1,6 @@
+name = "Twilio Docs"
+site = "https://www.twilio.com/docs"
+llms_txt_url = "https://www.twilio.com/docs/llms.txt"
+category = "services"
+kind = "docs"
+blurb = "SMS, voice, email and verification APIs."

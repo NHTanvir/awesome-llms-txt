@@ -1,0 +1,7 @@
+name = "Zapier Docs"
+site = "https://docs.zapier.com"
+llms_txt_url = "https://docs.zapier.com/llms.txt"
+llms_full_txt_url = "https://docs.zapier.com/llms-full.txt"
+category = "work-apps"
+kind = "docs"
+blurb = "Building Zapier integrations, embedding Zapier, and its SDK and MCP server."

@@ -1,0 +1,6 @@
+name = "Yoast SEO"
+site = "https://yoast.com"
+llms_txt_url = "https://yoast.com/llms.txt"
+category = "work-apps"
+kind = "product"
+blurb = "An SEO plugin for WordPress and Shopify."

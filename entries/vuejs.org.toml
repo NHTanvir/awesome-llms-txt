@@ -1,0 +1,7 @@
+name = "Vue.js Docs"
+site = "https://vuejs.org"
+llms_txt_url = "https://vuejs.org/llms.txt"
+llms_full_txt_url = "https://vuejs.org/llms-full.txt"
+category = "frameworks"
+kind = "docs"
+blurb = "Vue's guide, API reference and style guide."

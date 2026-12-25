@@ -1,0 +1,7 @@
+name = "Tavily Docs"
+site = "https://docs.tavily.com"
+llms_txt_url = "https://docs.tavily.com/llms.txt"
+llms_full_txt_url = "https://docs.tavily.com/llms-full.txt"
+category = "ai-agents"
+kind = "docs"
+blurb = "Search, extract, crawl and map APIs for agents."
