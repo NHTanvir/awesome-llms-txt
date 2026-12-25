@@ -1,0 +1,5 @@
+name = "llm-docs-builder"
+url = "https://github.com/mensfeld/llm-docs-builder"
+kind = "generator"
+open_source = true
+blurb = "Ruby tool that shortens Markdown docs for language models and writes llms.txt."

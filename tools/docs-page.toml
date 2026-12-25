@@ -1,0 +1,5 @@
+name = "docs.page"
+url = "https://github.com/invertase/docs.page"
+kind = "generator"
+open_source = true
+blurb = "Serves Markdown from a GitHub branch as a docs site with llms.txt."

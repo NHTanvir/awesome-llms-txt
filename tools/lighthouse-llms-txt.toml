@@ -1,0 +1,5 @@
+name = "Lighthouse llms.txt audit"
+url = "https://developer.chrome.com/docs/lighthouse/agentic-browsing/llms-txt"
+kind = "validator"
+open_source = true
+blurb = "Audit in Chrome's Lighthouse that reports on a site's llms.txt file."

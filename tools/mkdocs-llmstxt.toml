@@ -1,0 +1,5 @@
+name = "mkdocs-llmstxt"
+url = "https://github.com/pawamoy/mkdocs-llmstxt"
+kind = "generator"
+open_source = true
+blurb = "MkDocs plugin that writes /llms.txt from the pages you select."

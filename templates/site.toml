@@ -1,0 +1,8 @@
+name = ""                 # the site's own name, such as "Example Docs"
+site = ""                 # https address of the site, such as "https://docs.example.com"
+llms_txt_url = ""         # same domain as site, such as "https://docs.example.com/llms.txt"
+llms_full_txt_url = ""    # optional; delete the line if there is no such file
+category = ""             # an id from data/categories.toml
+kind = "docs"             # docs | product | blog | tool
+blurb = ""                # one factual sentence, at most 160 characters, ending with a period
+maintainer = false        # true only for sites run by the maintainer of this list

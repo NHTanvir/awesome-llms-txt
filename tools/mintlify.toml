@@ -1,0 +1,5 @@
+name = "Mintlify"
+url = "https://www.mintlify.com/docs/ai/llmstxt"
+kind = "generator"
+open_source = false
+blurb = "Docs platform that builds llms.txt, llms-full.txt and a Markdown copy of each page for the sites it hosts."

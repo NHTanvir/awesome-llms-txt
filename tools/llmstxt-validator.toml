@@ -1,0 +1,5 @@
+name = "LLMs.txt Validator"
+url = "https://llmstxtvalidator.dev/"
+kind = "validator"
+open_source = false
+blurb = "Web page that checks llms.txt, llms-full.txt and ai.txt files against their formats."

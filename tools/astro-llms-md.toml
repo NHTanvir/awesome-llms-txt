@@ -1,0 +1,5 @@
+name = "astro-llms-md"
+url = "https://github.com/tfmurad/astro-llms-md"
+kind = "generator"
+open_source = true
+blurb = "Astro integration that writes llms.txt, llms-full.txt and Markdown pages at build time."

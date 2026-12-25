@@ -1,0 +1,5 @@
+name = "GitBook"
+url = "https://gitbook.com/docs/getting-started/llm-ready-docs"
+kind = "generator"
+open_source = true
+blurb = "Docs platform with an open-source site renderer that serves llms.txt and Markdown pages."

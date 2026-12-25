@@ -1,0 +1,5 @@
+name = "AIOSEO llms.txt generator"
+url = "https://aioseo.com/features/llms-txt-generator/"
+kind = "cms-plugin"
+open_source = true
+blurb = "WordPress SEO plugin that writes llms.txt and llms-full.txt from the content you choose."

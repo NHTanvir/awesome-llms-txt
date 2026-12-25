@@ -1,0 +1,5 @@
+name = "llms-txt for Python"
+url = "https://github.com/AnswerDotAI/llms-txt"
+kind = "library"
+open_source = true
+blurb = "Python parser and command line tool from the authors of the proposal."

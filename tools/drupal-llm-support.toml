@@ -1,0 +1,5 @@
+name = "Drupal LLM Support"
+url = "https://www.drupal.org/project/llm_support"
+kind = "cms-plugin"
+open_source = true
+blurb = "Drupal recipe that sets up llms.txt and Markdown versions of pages."

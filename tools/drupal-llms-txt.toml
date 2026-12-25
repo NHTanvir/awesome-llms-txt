@@ -1,0 +1,5 @@
+name = "Drupal /llms.txt"
+url = "https://www.drupal.org/project/llms_txt"
+kind = "cms-plugin"
+open_source = true
+blurb = "Drupal module that adds an /llms.txt address with content you edit."

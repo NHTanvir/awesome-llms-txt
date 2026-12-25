@@ -1,0 +1,5 @@
+name = "Nuxt LLMs"
+url = "https://github.com/nuxt-content/nuxt-llms"
+kind = "generator"
+open_source = true
+blurb = "Nuxt module that builds /llms.txt, with sections you set in the config."
