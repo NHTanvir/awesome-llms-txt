@@ -1,0 +1,6 @@
+name = "uv Docs"
+site = "https://docs.astral.sh/uv"
+llms_txt_url = "https://docs.astral.sh/uv/llms.txt"
+category = "build-tools"
+kind = "docs"
+blurb = "A Python package and project manager in Rust."

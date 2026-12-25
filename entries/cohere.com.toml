@@ -1,0 +1,7 @@
+name = "Cohere Docs"
+site = "https://docs.cohere.com"
+llms_txt_url = "https://docs.cohere.com/llms.txt"
+llms_full_txt_url = "https://docs.cohere.com/llms-full.txt"
+category = "ai-models"
+kind = "docs"
+blurb = "Text generation, embeddings and reranking with Cohere's API."

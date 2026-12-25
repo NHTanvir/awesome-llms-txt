@@ -1,0 +1,7 @@
+name = "Cloudflare Developer Docs"
+site = "https://developers.cloudflare.com"
+llms_txt_url = "https://developers.cloudflare.com/llms.txt"
+llms_full_txt_url = "https://developers.cloudflare.com/llms-full.txt"
+category = "cloud"
+kind = "docs"
+blurb = "An index of llms.txt files, one for each Cloudflare developer product."

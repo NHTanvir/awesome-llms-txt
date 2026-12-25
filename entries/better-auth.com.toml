@@ -1,0 +1,6 @@
+name = "Better Auth Docs"
+site = "https://www.better-auth.com"
+llms_txt_url = "https://www.better-auth.com/llms.txt"
+category = "services"
+kind = "docs"
+blurb = "An authentication framework for TypeScript."

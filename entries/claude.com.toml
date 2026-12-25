@@ -1,0 +1,7 @@
+name = "Claude Platform Docs"
+site = "https://platform.claude.com"
+llms_txt_url = "https://platform.claude.com/llms.txt"
+llms_full_txt_url = "https://platform.claude.com/llms-full.txt"
+category = "ai-models"
+kind = "docs"
+blurb = "Claude API reference, guides for tools and agents, and the client SDKs."

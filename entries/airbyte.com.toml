@@ -1,0 +1,6 @@
+name = "Airbyte Docs"
+site = "https://docs.airbyte.com"
+llms_txt_url = "https://docs.airbyte.com/llms.txt"
+category = "data"
+kind = "docs"
+blurb = "Data pipelines and connectors between sources and warehouses."

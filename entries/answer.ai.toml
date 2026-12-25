@@ -1,0 +1,6 @@
+name = "Answer.AI"
+site = "https://www.answer.ai"
+llms_txt_url = "https://www.answer.ai/llms.txt"
+category = "work-apps"
+kind = "product"
+blurb = "The AI research and development lab behind the llms.txt proposal."

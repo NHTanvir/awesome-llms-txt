@@ -1,0 +1,7 @@
+name = "Browser Use Docs"
+site = "https://docs.browser-use.com"
+llms_txt_url = "https://docs.browser-use.com/llms.txt"
+llms_full_txt_url = "https://docs.browser-use.com/llms-full.txt"
+category = "ai-agents"
+kind = "docs"
+blurb = "Browser automation for agents, as a library and as a cloud service."
