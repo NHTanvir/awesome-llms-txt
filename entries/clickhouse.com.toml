@@ -1,0 +1,7 @@
+name = "ClickHouse Docs"
+site = "https://clickhouse.com/docs"
+llms_txt_url = "https://clickhouse.com/docs/llms.txt"
+llms_full_txt_url = "https://clickhouse.com/docs/llms-full.txt"
+category = "databases"
+kind = "docs"
+blurb = "A column-oriented database for real-time analytics."

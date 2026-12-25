@@ -1,0 +1,6 @@
+name = "ClickUp API Docs"
+site = "https://developer.clickup.com"
+llms_txt_url = "https://developer.clickup.com/llms.txt"
+category = "work-apps"
+kind = "docs"
+blurb = "The ClickUp API for tasks, documents and webhooks."

@@ -1,0 +1,7 @@
+name = "Devin Docs"
+site = "https://docs.devin.ai"
+llms_txt_url = "https://docs.devin.ai/llms.txt"
+llms_full_txt_url = "https://docs.devin.ai/llms-full.txt"
+category = "coding-tools"
+kind = "docs"
+blurb = "The Devin coding agent: sessions, integrations and API."

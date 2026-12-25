@@ -1,0 +1,7 @@
+name = "Bun Docs"
+site = "https://bun.com"
+llms_txt_url = "https://bun.com/llms.txt"
+llms_full_txt_url = "https://bun.com/llms-full.txt"
+category = "build-tools"
+kind = "docs"
+blurb = "A JavaScript runtime, package manager, bundler and test runner in one program."

@@ -1,0 +1,7 @@
+name = "AWS Docs"
+site = "https://docs.aws.amazon.com"
+llms_txt_url = "https://docs.aws.amazon.com/llms.txt"
+llms_full_txt_url = "https://docs.aws.amazon.com/llms-full.txt"
+category = "cloud"
+kind = "docs"
+blurb = "An index of the documentation for each AWS service."

@@ -1,0 +1,6 @@
+name = "Datadog Docs"
+site = "https://docs.datadoghq.com"
+llms_txt_url = "https://docs.datadoghq.com/llms.txt"
+category = "coding-tools"
+kind = "docs"
+blurb = "Infrastructure, application, log and security monitoring."

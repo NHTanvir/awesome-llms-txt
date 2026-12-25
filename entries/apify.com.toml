@@ -1,0 +1,7 @@
+name = "Apify Docs"
+site = "https://docs.apify.com"
+llms_txt_url = "https://docs.apify.com/llms.txt"
+llms_full_txt_url = "https://docs.apify.com/llms-full.txt"
+category = "ai-agents"
+kind = "docs"
+blurb = "Ready-made web scrapers called Actors, and the platform that runs them."

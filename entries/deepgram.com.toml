@@ -1,0 +1,7 @@
+name = "Deepgram Docs"
+site = "https://developers.deepgram.com"
+llms_txt_url = "https://developers.deepgram.com/llms.txt"
+llms_full_txt_url = "https://developers.deepgram.com/llms-full.txt"
+category = "ai-models"
+kind = "docs"
+blurb = "Speech recognition, speech synthesis and voice agent APIs."

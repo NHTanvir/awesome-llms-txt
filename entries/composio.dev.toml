@@ -1,0 +1,7 @@
+name = "Composio Docs"
+site = "https://docs.composio.dev"
+llms_txt_url = "https://docs.composio.dev/llms.txt"
+llms_full_txt_url = "https://docs.composio.dev/llms-full.txt"
+category = "ai-agents"
+kind = "docs"
+blurb = "App connections, authentication and tool calls for agents."

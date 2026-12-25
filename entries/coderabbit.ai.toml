@@ -1,0 +1,7 @@
+name = "CodeRabbit Docs"
+site = "https://docs.coderabbit.ai"
+llms_txt_url = "https://docs.coderabbit.ai/llms.txt"
+llms_full_txt_url = "https://docs.coderabbit.ai/llms-full.txt"
+category = "coding-tools"
+kind = "docs"
+blurb = "Automated code review in pull requests, the editor and the terminal."

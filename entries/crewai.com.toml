@@ -1,0 +1,7 @@
+name = "CrewAI Docs"
+site = "https://docs.crewai.com"
+llms_txt_url = "https://docs.crewai.com/llms.txt"
+llms_full_txt_url = "https://docs.crewai.com/llms-full.txt"
+category = "ai-agents"
+kind = "docs"
+blurb = "Crews, flows and tools for multi-agent apps in Python."

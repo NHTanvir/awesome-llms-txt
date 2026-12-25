@@ -1,0 +1,7 @@
+name = "Cypress Docs"
+site = "https://docs.cypress.io"
+llms_txt_url = "https://docs.cypress.io/llms.txt"
+llms_full_txt_url = "https://docs.cypress.io/llms-full.txt"
+category = "coding-tools"
+kind = "docs"
+blurb = "End-to-end and component tests for web applications."
