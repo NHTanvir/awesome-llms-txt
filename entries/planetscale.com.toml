@@ -1,0 +1,6 @@
+name = "PlanetScale"
+site = "https://planetscale.com"
+llms_txt_url = "https://planetscale.com/llms.txt"
+category = "databases"
+kind = "product"
+blurb = "Managed relational databases on Vitess, Neki and PostgreSQL."

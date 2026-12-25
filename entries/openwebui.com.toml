@@ -1,0 +1,7 @@
+name = "Open WebUI Docs"
+site = "https://docs.openwebui.com"
+llms_txt_url = "https://docs.openwebui.com/llms.txt"
+llms_full_txt_url = "https://docs.openwebui.com/llms-full.txt"
+category = "ai-agents"
+kind = "docs"
+blurb = "A self-hosted chat interface for local and remote models."

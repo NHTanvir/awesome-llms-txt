@@ -1,0 +1,7 @@
+name = "Oxc Docs"
+site = "https://oxc.rs"
+llms_txt_url = "https://oxc.rs/llms.txt"
+llms_full_txt_url = "https://oxc.rs/llms-full.txt"
+category = "build-tools"
+kind = "docs"
+blurb = "A JavaScript parser, linter, formatter and other tools in Rust."

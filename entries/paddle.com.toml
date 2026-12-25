@@ -1,0 +1,7 @@
+name = "Paddle Developer Docs"
+site = "https://developer.paddle.com"
+llms_txt_url = "https://developer.paddle.com/llms.txt"
+llms_full_txt_url = "https://developer.paddle.com/llms-full.txt"
+category = "services"
+kind = "docs"
+blurb = "Checkout, subscriptions and tax for software sold through Paddle."

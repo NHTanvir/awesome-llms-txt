@@ -1,0 +1,6 @@
+name = "Pulumi Docs"
+site = "https://www.pulumi.com"
+llms_txt_url = "https://www.pulumi.com/llms.txt"
+category = "cloud"
+kind = "docs"
+blurb = "Infrastructure as code in general-purpose languages."

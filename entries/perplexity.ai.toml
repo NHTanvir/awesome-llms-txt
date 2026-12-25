@@ -1,0 +1,7 @@
+name = "Perplexity API Docs"
+site = "https://docs.perplexity.ai"
+llms_txt_url = "https://docs.perplexity.ai/llms.txt"
+llms_full_txt_url = "https://docs.perplexity.ai/llms-full.txt"
+category = "ai-models"
+kind = "docs"
+blurb = "Perplexity's web search and answer APIs."
