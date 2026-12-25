@@ -1,0 +1,6 @@
+name = "React Docs"
+site = "https://react.dev"
+llms_txt_url = "https://react.dev/llms.txt"
+category = "frameworks"
+kind = "docs"
+blurb = "Learning guides and API reference for React."
