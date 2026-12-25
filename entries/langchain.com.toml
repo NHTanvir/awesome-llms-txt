@@ -1,0 +1,7 @@
+name = "LangChain Docs"
+site = "https://docs.langchain.com"
+llms_txt_url = "https://docs.langchain.com/llms.txt"
+llms_full_txt_url = "https://docs.langchain.com/llms-full.txt"
+category = "ai-agents"
+kind = "docs"
+blurb = "LangChain, LangGraph and LangSmith."

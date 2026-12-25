@@ -1,0 +1,6 @@
+name = "Langfuse"
+site = "https://langfuse.com"
+llms_txt_url = "https://langfuse.com/llms.txt"
+category = "ai-agents"
+kind = "docs"
+blurb = "Open-source tracing, evaluation and prompt management for language model apps."

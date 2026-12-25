@@ -1,0 +1,6 @@
+name = "llms.txt proposal"
+site = "https://llmstxt.org"
+llms_txt_url = "https://llmstxt.org/llms.txt"
+category = "work-apps"
+kind = "docs"
+blurb = "The proposal that defines the llms.txt format."

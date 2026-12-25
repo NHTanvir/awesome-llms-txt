@@ -1,0 +1,6 @@
+name = "Linear"
+site = "https://linear.app"
+llms_txt_url = "https://linear.app/llms.txt"
+category = "coding-tools"
+kind = "product"
+blurb = "Issue tracking and product planning for software teams."
