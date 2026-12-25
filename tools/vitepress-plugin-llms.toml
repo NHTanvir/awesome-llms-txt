@@ -1,0 +1,5 @@
+name = "vitepress-plugin-llms"
+url = "https://github.com/okineadev/vitepress-plugin-llms"
+kind = "generator"
+open_source = true
+blurb = "VitePress plugin that writes llms.txt files and Markdown pages for a docs site."

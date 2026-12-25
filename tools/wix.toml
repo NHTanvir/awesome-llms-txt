@@ -1,0 +1,5 @@
+name = "Wix"
+url = "https://support.wix.com/en/article/understanding-your-sites-llms-txt-file"
+kind = "generator"
+open_source = false
+blurb = "Website builder that writes an llms.txt file for its sites."

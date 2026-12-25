@@ -1,0 +1,5 @@
+name = "Yoast SEO llms.txt"
+url = "https://yoast.com/features/llms-txt/"
+kind = "cms-plugin"
+open_source = true
+blurb = "WordPress SEO plugin that keeps an llms.txt file up to date."
