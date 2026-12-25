@@ -1,0 +1,7 @@
+name = "Temporal Docs"
+site = "https://docs.temporal.io"
+llms_txt_url = "https://docs.temporal.io/llms.txt"
+llms_full_txt_url = "https://docs.temporal.io/llms-full.txt"
+category = "cloud"
+kind = "docs"
+blurb = "Workflows that keep running through crashes and retries."
