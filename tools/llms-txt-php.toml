@@ -1,0 +1,5 @@
+name = "llms-txt-php"
+url = "https://github.com/raphaelstolt/llms-txt-php"
+kind = "library"
+open_source = true
+blurb = "PHP library that creates, reads and validates llms.txt files."

@@ -1,0 +1,5 @@
+name = "Fumadocs"
+url = "https://www.fumadocs.dev/docs/integrations/llms"
+kind = "generator"
+open_source = true
+blurb = "React docs framework with a guide and helpers for llms.txt and Markdown routes."
