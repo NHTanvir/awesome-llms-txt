@@ -1,0 +1,7 @@
+name = "Railway Docs"
+site = "https://docs.railway.com"
+llms_txt_url = "https://docs.railway.com/llms.txt"
+llms_full_txt_url = "https://docs.railway.com/llms-full.txt"
+category = "cloud"
+kind = "docs"
+blurb = "Deploying apps and databases from a repository or an image."

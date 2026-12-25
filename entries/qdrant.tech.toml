@@ -1,0 +1,7 @@
+name = "Qdrant Docs"
+site = "https://qdrant.tech"
+llms_txt_url = "https://qdrant.tech/llms.txt"
+llms_full_txt_url = "https://qdrant.tech/llms-full.txt"
+category = "databases"
+kind = "docs"
+blurb = "A vector search engine and database written in Rust."

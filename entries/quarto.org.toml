@@ -1,0 +1,6 @@
+name = "Quarto Docs"
+site = "https://quarto.org"
+llms_txt_url = "https://quarto.org/llms.txt"
+category = "data"
+kind = "docs"
+blurb = "Scientific and technical publishing from Markdown and notebooks."
