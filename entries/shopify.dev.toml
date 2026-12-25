@@ -1,0 +1,7 @@
+name = "Shopify Developer Docs"
+site = "https://shopify.dev"
+llms_txt_url = "https://shopify.dev/llms.txt"
+llms_full_txt_url = "https://shopify.dev/llms-full.txt"
+category = "services"
+kind = "docs"
+blurb = "Shopify apps, themes, storefronts and APIs."

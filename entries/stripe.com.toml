@@ -1,0 +1,6 @@
+name = "Stripe Docs"
+site = "https://docs.stripe.com"
+llms_txt_url = "https://docs.stripe.com/llms.txt"
+category = "services"
+kind = "docs"
+blurb = "Payments, billing, Connect and the Stripe API."

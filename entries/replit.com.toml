@@ -1,0 +1,7 @@
+name = "Replit Docs"
+site = "https://docs.replit.com"
+llms_txt_url = "https://docs.replit.com/llms.txt"
+llms_full_txt_url = "https://docs.replit.com/llms-full.txt"
+category = "coding-tools"
+kind = "docs"
+blurb = "Building and hosting apps in the browser with Replit and its agent."

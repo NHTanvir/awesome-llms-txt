@@ -1,0 +1,7 @@
+name = "Rolldown Docs"
+site = "https://rolldown.rs"
+llms_txt_url = "https://rolldown.rs/llms.txt"
+llms_full_txt_url = "https://rolldown.rs/llms-full.txt"
+category = "build-tools"
+kind = "docs"
+blurb = "A JavaScript bundler in Rust with a Rollup-compatible API."

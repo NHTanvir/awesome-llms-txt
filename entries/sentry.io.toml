@@ -1,0 +1,6 @@
+name = "Sentry Docs"
+site = "https://docs.sentry.io"
+llms_txt_url = "https://docs.sentry.io/llms.txt"
+category = "coding-tools"
+kind = "docs"
+blurb = "Error and performance monitoring, with an SDK for each platform."

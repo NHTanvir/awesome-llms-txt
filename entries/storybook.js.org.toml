@@ -1,0 +1,7 @@
+name = "Storybook Docs"
+site = "https://storybook.js.org"
+llms_txt_url = "https://storybook.js.org/llms.txt"
+llms_full_txt_url = "https://storybook.js.org/llms-full.txt"
+category = "coding-tools"
+kind = "docs"
+blurb = "Building, documenting and testing interface components in isolation."

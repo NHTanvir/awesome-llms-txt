@@ -1,0 +1,6 @@
+name = "Sanity"
+site = "https://www.sanity.io"
+llms_txt_url = "https://www.sanity.io/llms.txt"
+category = "work-apps"
+kind = "docs"
+blurb = "A structured content backend with an editing studio."

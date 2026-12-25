@@ -1,0 +1,7 @@
+name = "Slack Developer Docs"
+site = "https://docs.slack.dev"
+llms_txt_url = "https://docs.slack.dev/llms.txt"
+llms_full_txt_url = "https://docs.slack.dev/llms-full.txt"
+category = "services"
+kind = "docs"
+blurb = "Apps, agents, workflows and integrations for Slack."

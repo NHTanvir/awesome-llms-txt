@@ -1,0 +1,6 @@
+name = "Remotion Docs"
+site = "https://www.remotion.dev"
+llms_txt_url = "https://www.remotion.dev/llms.txt"
+category = "frameworks"
+kind = "docs"
+blurb = "Videos made from React components."

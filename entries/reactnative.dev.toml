@@ -1,0 +1,7 @@
+name = "React Native Docs"
+site = "https://reactnative.dev"
+llms_txt_url = "https://reactnative.dev/llms.txt"
+llms_full_txt_url = "https://reactnative.dev/llms-full.txt"
+category = "frameworks"
+kind = "docs"
+blurb = "Native Android and iOS apps with React."
