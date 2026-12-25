@@ -1,0 +1,6 @@
+name = "GitHub Docs"
+site = "https://docs.github.com"
+llms_txt_url = "https://docs.github.com/llms.txt"
+category = "coding-tools"
+kind = "docs"
+blurb = "Repositories, Actions, Copilot, security features and the GitHub API."

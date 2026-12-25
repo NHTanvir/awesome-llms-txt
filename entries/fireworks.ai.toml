@@ -1,0 +1,7 @@
+name = "Fireworks AI Docs"
+site = "https://docs.fireworks.ai"
+llms_txt_url = "https://docs.fireworks.ai/llms.txt"
+llms_full_txt_url = "https://docs.fireworks.ai/llms-full.txt"
+category = "ai-models"
+kind = "docs"
+blurb = "Inference, dedicated deployments and training of open models."

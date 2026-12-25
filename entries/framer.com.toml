@@ -1,0 +1,6 @@
+name = "Framer"
+site = "https://www.framer.com"
+llms_txt_url = "https://www.framer.com/llms.txt"
+category = "work-apps"
+kind = "product"
+blurb = "A website builder with a design canvas."
