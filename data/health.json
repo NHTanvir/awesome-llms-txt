@@ -1,0 +1,755 @@
+{
+  "checked": "2026-12-23",
+  "sites": {
+    "airbyte.com": {
+      "size_bytes": 450056,
+      "last_modified": "Wed, 23 Dec 2026 09:06:40 GMT",
+      "link_count": 1377,
+      "state": "ok"
+    },
+    "amazon.com": {
+      "size_bytes": 383045,
+      "last_modified": "Wed, 23 Dec 2026 07:23:06 GMT",
+      "link_count": 1137,
+      "state": "ok"
+    },
+    "answer.ai": {
+      "size_bytes": 760,
+      "last_modified": "Tue, 17 Nov 2026 04:48:55 GMT",
+      "link_count": 3,
+      "state": "ok"
+    },
+    "apify.com": {
+      "size_bytes": 27196,
+      "last_modified": "Tue, 22 Dec 2026 18:16:18 GMT",
+      "link_count": 138,
+      "state": "ok"
+    },
+    "assemblyai.com": {
+      "size_bytes": 60490,
+      "last_modified": "Wed, 23 Dec 2026 09:14:13 GMT",
+      "link_count": 366,
+      "state": "ok"
+    },
+    "astral.sh": {
+      "size_bytes": 5145,
+      "link_count": 55,
+      "state": "ok"
+    },
+    "auth0.com": {
+      "size_bytes": 41993,
+      "link_count": 139,
+      "state": "ok"
+    },
+    "better-auth.com": {
+      "size_bytes": 880,
+      "link_count": 5,
+      "state": "ok"
+    },
+    "browser-use.com": {
+      "size_bytes": 16446,
+      "last_modified": "Wed, 23 Dec 2026 09:14:12 GMT",
+      "link_count": 226,
+      "state": "ok"
+    },
+    "bun.com": {
+      "size_bytes": 33834,
+      "last_modified": "Wed, 23 Dec 2026 09:14:13 GMT",
+      "link_count": 321,
+      "state": "ok"
+    },
+    "claude.com": {
+      "size_bytes": 162593,
+      "link_count": 936,
+      "state": "ok"
+    },
+    "clerk.com": {
+      "size_bytes": 9992,
+      "link_count": 46,
+      "state": "ok"
+    },
+    "clickhouse.com": {
+      "size_bytes": 101213,
+      "link_count": 171,
+      "state": "ok"
+    },
+    "clickup.com": {
+      "size_bytes": 48925,
+      "link_count": 249,
+      "state": "ok"
+    },
+    "cloudflare.com": {
+      "size_bytes": 17051,
+      "link_count": 113,
+      "state": "ok"
+    },
+    "coderabbit.ai": {
+      "size_bytes": 43085,
+      "link_count": 186,
+      "state": "ok"
+    },
+    "cohere.com": {
+      "size_bytes": 6007,
+      "link_count": 45,
+      "state": "ok"
+    },
+    "comet.com": {
+      "size_bytes": 15464,
+      "link_count": 101,
+      "state": "ok"
+    },
+    "composio.dev": {
+      "size_bytes": 7251,
+      "link_count": 36,
+      "state": "ok"
+    },
+    "convex.dev": {
+      "size_bytes": 60031,
+      "last_modified": "Wed, 23 Dec 2026 07:01:06 GMT",
+      "link_count": 517,
+      "state": "ok"
+    },
+    "crewai.com": {
+      "size_bytes": 110843,
+      "link_count": 791,
+      "state": "ok"
+    },
+    "cypress.io": {
+      "size_bytes": 74888,
+      "link_count": 348,
+      "state": "ok"
+    },
+    "databricks.com": {
+      "size_bytes": 57840,
+      "last_modified": "Tue, 22 Dec 2026 22:49:23 GMT",
+      "link_count": 286,
+      "state": "ok"
+    },
+    "datadoghq.com": {
+      "size_bytes": 12790,
+      "last_modified": "Tue, 22 Dec 2026 09:02:27 GMT",
+      "link_count": 78,
+      "state": "ok"
+    },
+    "deepgram.com": {
+      "size_bytes": 15007,
+      "link_count": 107,
+      "state": "ok"
+    },
+    "devin.ai": {
+      "size_bytes": 31365,
+      "link_count": 157,
+      "state": "ok"
+    },
+    "dify.ai": {
+      "size_bytes": 2202,
+      "link_count": 13,
+      "state": "ok"
+    },
+    "digitalocean.com": {
+      "size_bytes": 29323,
+      "last_modified": "Wed, 23 Dec 2026 05:46:13 GMT",
+      "link_count": 87,
+      "state": "ok"
+    },
+    "docker.com": {
+      "size_bytes": 8824,
+      "last_modified": "Mon, 21 Dec 2026 16:57:55 GMT",
+      "link_count": 47,
+      "state": "ok"
+    },
+    "drizzle.team": {
+      "size_bytes": 41692,
+      "link_count": 471,
+      "state": "ok"
+    },
+    "duckdb.org": {
+      "size_bytes": 3371,
+      "link_count": 12,
+      "state": "ok"
+    },
+    "elastic.co": {
+      "size_bytes": 14936,
+      "link_count": 195,
+      "state": "ok"
+    },
+    "elevenlabs.io": {
+      "size_bytes": 8582,
+      "link_count": 79,
+      "state": "ok"
+    },
+    "expo.dev": {
+      "size_bytes": 65106,
+      "link_count": 643,
+      "state": "ok"
+    },
+    "fal.ai": {
+      "size_bytes": 42925,
+      "link_count": 194,
+      "state": "ok"
+    },
+    "fastht.ml": {
+      "size_bytes": 6472,
+      "last_modified": "Wed, 02 Dec 2026 03:32:03 GMT",
+      "link_count": 44,
+      "state": "ok"
+    },
+    "figma.com": {
+      "size_bytes": 16430,
+      "last_modified": "Wed, 16 Dec 2026 17:42:32 GMT",
+      "link_count": 96,
+      "state": "ok"
+    },
+    "firecrawl.dev": {
+      "size_bytes": 3717,
+      "link_count": 28,
+      "state": "ok"
+    },
+    "fireworks.ai": {
+      "size_bytes": 71713,
+      "link_count": 7,
+      "state": "ok"
+    },
+    "flutter.dev": {
+      "size_bytes": 19967,
+      "last_modified": "Wed, 23 Dec 2026 00:34:59 GMT",
+      "link_count": 119,
+      "state": "ok"
+    },
+    "fly.io": {
+      "size_bytes": 25417,
+      "link_count": 125,
+      "state": "ok"
+    },
+    "framer.com": {
+      "size_bytes": 9831,
+      "last_modified": "Thu, 22 Oct 2026 10:19:44 GMT",
+      "link_count": 61,
+      "state": "ok"
+    },
+    "getdbt.com": {
+      "size_bytes": 243677,
+      "last_modified": "Tue, 22 Dec 2026 22:55:40 GMT",
+      "link_count": 1366,
+      "state": "ok"
+    },
+    "github.com": {
+      "size_bytes": 28642,
+      "link_count": 117,
+      "state": "ok"
+    },
+    "hono.dev": {
+      "size_bytes": 6255,
+      "link_count": 98,
+      "state": "ok"
+    },
+    "hubspot.com": {
+      "size_bytes": 16643,
+      "link_count": 84,
+      "state": "ok"
+    },
+    "langchain.com": {
+      "size_bytes": 9372,
+      "link_count": 18,
+      "state": "ok"
+    },
+    "langfuse.com": {
+      "size_bytes": 14974,
+      "last_modified": "Wed, 23 Dec 2026 09:06:44 GMT",
+      "link_count": 49,
+      "state": "ok"
+    },
+    "linear.app": {
+      "size_bytes": 18253,
+      "link_count": 186,
+      "state": "ok"
+    },
+    "litellm.ai": {
+      "size_bytes": 186862,
+      "last_modified": "Wed, 23 Dec 2026 09:06:42 GMT",
+      "link_count": 714,
+      "state": "ok"
+    },
+    "livekit.io": {
+      "size_bytes": 8404,
+      "link_count": 23,
+      "state": "ok"
+    },
+    "llamaindex.ai": {
+      "size_bytes": 13273,
+      "last_modified": "Wed, 23 Dec 2026 07:40:44 GMT",
+      "link_count": 67,
+      "state": "ok"
+    },
+    "llmstxt.org": {
+      "size_bytes": 632,
+      "last_modified": "Mon, 21 Dec 2026 05:02:55 GMT",
+      "link_count": 3,
+      "state": "ok"
+    },
+    "lovable.dev": {
+      "size_bytes": 13168,
+      "link_count": 76,
+      "state": "ok"
+    },
+    "mantine.dev": {
+      "size_bytes": 48388,
+      "last_modified": "Thu, 10 Dec 2026 14:34:54 GMT",
+      "link_count": 470,
+      "state": "ok"
+    },
+    "marimo.io": {
+      "size_bytes": 28929,
+      "last_modified": "Wed, 23 Dec 2026 09:06:42 GMT",
+      "link_count": 199,
+      "state": "ok"
+    },
+    "mastra.ai": {
+      "size_bytes": 67908,
+      "last_modified": "Wed, 23 Dec 2026 06:29:09 GMT",
+      "link_count": 846,
+      "state": "ok"
+    },
+    "meilisearch.com": {
+      "size_bytes": 17900,
+      "link_count": 127,
+      "state": "ok"
+    },
+    "mintlify.com": {
+      "size_bytes": 26228,
+      "link_count": 100,
+      "state": "ok"
+    },
+    "mistral.ai": {
+      "size_bytes": 168222,
+      "link_count": 1004,
+      "state": "ok"
+    },
+    "modal.com": {
+      "size_bytes": 33225,
+      "link_count": 407,
+      "state": "ok"
+    },
+    "mongodb.com": {
+      "size_bytes": 11390,
+      "last_modified": "Mon, 14 Dec 2026 14:46:01 GMT",
+      "link_count": 87,
+      "state": "ok"
+    },
+    "motion.dev": {
+      "size_bytes": 68113,
+      "link_count": 318,
+      "state": "ok"
+    },
+    "n8n.io": {
+      "size_bytes": 87819,
+      "link_count": 504,
+      "state": "ok"
+    },
+    "neon.com": {
+      "size_bytes": 32990,
+      "last_modified": "Wed, 23 Dec 2026 00:54:10 GMT",
+      "link_count": 192,
+      "state": "ok"
+    },
+    "nestjs.com": {
+      "size_bytes": 52260,
+      "link_count": 192,
+      "state": "ok"
+    },
+    "netlify.com": {
+      "size_bytes": 25081,
+      "link_count": 105,
+      "state": "ok"
+    },
+    "nextjs.org": {
+      "size_bytes": 54247,
+      "link_count": 313,
+      "state": "ok"
+    },
+    "nuxt.com": {
+      "size_bytes": 75090,
+      "link_count": 465,
+      "state": "ok"
+    },
+    "nvidia.com": {
+      "size_bytes": 26991,
+      "last_modified": "Tue, 22 Dec 2026 17:06:44 GMT",
+      "link_count": 109,
+      "state": "ok"
+    },
+    "nx.dev": {
+      "size_bytes": 21475,
+      "link_count": 103,
+      "state": "ok"
+    },
+    "openai.com": {
+      "size_bytes": 6785,
+      "last_modified": "Wed, 23 Dec 2026 08:44:38 GMT",
+      "link_count": 45,
+      "state": "ok"
+    },
+    "openrouter.ai": {
+      "size_bytes": 22303,
+      "link_count": 106,
+      "state": "ok"
+    },
+    "openwebui.com": {
+      "size_bytes": 71437,
+      "last_modified": "Wed, 23 Dec 2026 05:19:46 GMT",
+      "link_count": 320,
+      "state": "ok"
+    },
+    "oxc.rs": {
+      "size_bytes": 9749,
+      "link_count": 96,
+      "state": "ok"
+    },
+    "paddle.com": {
+      "size_bytes": 13245,
+      "link_count": 12,
+      "state": "ok"
+    },
+    "perplexity.ai": {
+      "size_bytes": 53106,
+      "link_count": 7,
+      "state": "ok"
+    },
+    "pinecone.io": {
+      "size_bytes": 44054,
+      "link_count": 218,
+      "state": "ok"
+    },
+    "pipecat.ai": {
+      "size_bytes": 143086,
+      "last_modified": "Wed, 23 Dec 2026 09:14:14 GMT",
+      "link_count": 653,
+      "state": "ok"
+    },
+    "plaid.com": {
+      "size_bytes": 43669,
+      "last_modified": "Sat, 19 Dec 2026 00:39:54 GMT",
+      "link_count": 239,
+      "state": "ok"
+    },
+    "planetscale.com": {
+      "size_bytes": 31765,
+      "link_count": 184,
+      "state": "ok"
+    },
+    "posthog.com": {
+      "size_bytes": 33583,
+      "last_modified": "Wed, 23 Dec 2026 09:10:45 GMT",
+      "link_count": 63,
+      "state": "ok"
+    },
+    "postmarkapp.com": {
+      "size_bytes": 28808,
+      "last_modified": "Fri, 11 Dec 2026 20:57:24 GMT",
+      "link_count": 23,
+      "state": "ok"
+    },
+    "prisma.io": {
+      "size_bytes": 10759,
+      "link_count": 42,
+      "state": "ok"
+    },
+    "promptfoo.dev": {
+      "size_bytes": 19710,
+      "link_count": 394,
+      "state": "ok"
+    },
+    "pulumi.com": {
+      "size_bytes": 26048,
+      "last_modified": "Wed, 23 Dec 2026 07:09:07 GMT",
+      "link_count": 124,
+      "state": "ok"
+    },
+    "qdrant.tech": {
+      "size_bytes": 32175,
+      "link_count": 108,
+      "state": "ok"
+    },
+    "quarto.org": {
+      "size_bytes": 26537,
+      "link_count": 337,
+      "state": "ok"
+    },
+    "railway.com": {
+      "size_bytes": 51880,
+      "link_count": 342,
+      "state": "ok"
+    },
+    "react.dev": {
+      "size_bytes": 14651,
+      "link_count": 181,
+      "state": "ok"
+    },
+    "reactnative.dev": {
+      "size_bytes": 105304,
+      "link_count": 287,
+      "state": "ok"
+    },
+    "remotion.dev": {
+      "size_bytes": 4045,
+      "last_modified": "Wed, 23 Dec 2026 09:06:45 GMT",
+      "link_count": 47,
+      "state": "ok"
+    },
+    "render.com": {
+      "size_bytes": 35879,
+      "link_count": 277,
+      "state": "ok"
+    },
+    "replit.com": {
+      "size_bytes": 68262,
+      "link_count": 263,
+      "state": "ok"
+    },
+    "rolldown.rs": {
+      "size_bytes": 21413,
+      "link_count": 334,
+      "state": "ok"
+    },
+    "rspack.rs": {
+      "size_bytes": 35494,
+      "link_count": 189,
+      "state": "ok"
+    },
+    "sanity.io": {
+      "size_bytes": 37964,
+      "link_count": 179,
+      "state": "ok"
+    },
+    "sentry.io": {
+      "size_bytes": 26597,
+      "last_modified": "Wed, 23 Dec 2026 08:44:27 GMT",
+      "link_count": 235,
+      "state": "ok"
+    },
+    "shadcn.com": {
+      "size_bytes": 12260,
+      "last_modified": "Mon, 21 Dec 2026 03:43:33 GMT",
+      "link_count": 111,
+      "state": "ok"
+    },
+    "shopify.dev": {
+      "size_bytes": 33902,
+      "link_count": 167,
+      "state": "ok"
+    },
+    "slack.dev": {
+      "size_bytes": 5153,
+      "last_modified": "Mon, 21 Dec 2026 20:58:06 GMT",
+      "link_count": 34,
+      "state": "ok"
+    },
+    "snowflake.com": {
+      "size_bytes": 10060,
+      "last_modified": "Sat, 19 Dec 2026 02:54:40 GMT",
+      "link_count": 63,
+      "state": "ok"
+    },
+    "storybook.js.org": {
+      "size_bytes": 8897,
+      "link_count": 8,
+      "state": "ok"
+    },
+    "streamlit.io": {
+      "size_bytes": 91388,
+      "link_count": 382,
+      "state": "ok"
+    },
+    "stripe.com": {
+      "size_bytes": 101053,
+      "link_count": 485,
+      "state": "ok"
+    },
+    "supabase.com": {
+      "size_bytes": 99508,
+      "link_count": 966,
+      "state": "ok"
+    },
+    "svelte.dev": {
+      "size_bytes": 2129,
+      "last_modified": "Wed, 23 Dec 2026 08:54:37 GMT",
+      "link_count": 7,
+      "state": "ok"
+    },
+    "tanstack.com": {
+      "size_bytes": 13263,
+      "link_count": 38,
+      "state": "ok"
+    },
+    "tavily.com": {
+      "size_bytes": 24540,
+      "last_modified": "Wed, 23 Dec 2026 09:14:14 GMT",
+      "link_count": 127,
+      "state": "ok"
+    },
+    "temporal.io": {
+      "size_bytes": 18557,
+      "last_modified": "Wed, 23 Dec 2026 05:15:03 GMT",
+      "link_count": 149,
+      "state": "ok"
+    },
+    "trigger.dev": {
+      "size_bytes": 98711,
+      "link_count": 451,
+      "state": "ok"
+    },
+    "trpc.io": {
+      "size_bytes": 9844,
+      "last_modified": "Tue, 22 Dec 2026 03:37:50 GMT",
+      "link_count": 92,
+      "state": "ok"
+    },
+    "twilio.com": {
+      "size_bytes": 383525,
+      "last_modified": "Tue, 22 Dec 2026 23:04:54 GMT",
+      "link_count": 1777,
+      "state": "ok"
+    },
+    "unsloth.ai": {
+      "size_bytes": 41657,
+      "link_count": 234,
+      "state": "ok"
+    },
+    "upstash.com": {
+      "size_bytes": 188833,
+      "link_count": 1512,
+      "state": "ok"
+    },
+    "vercel.com": {
+      "size_bytes": 15689,
+      "link_count": 85,
+      "state": "ok"
+    },
+    "vite.dev": {
+      "size_bytes": 3528,
+      "link_count": 43,
+      "state": "ok"
+    },
+    "vitest.dev": {
+      "size_bytes": 11919,
+      "link_count": 217,
+      "state": "ok"
+    },
+    "vuejs.org": {
+      "size_bytes": 7415,
+      "link_count": 94,
+      "state": "ok"
+    },
+    "webflow.com": {
+      "size_bytes": 6621,
+      "link_count": 68,
+      "state": "ok"
+    },
+    "workos.com": {
+      "size_bytes": 107965,
+      "last_modified": "Wed, 23 Dec 2026 01:20:52 GMT",
+      "link_count": 911,
+      "state": "ok"
+    },
+    "yoast.com": {
+      "size_bytes": 7682,
+      "last_modified": "Wed, 25 Feb 2026 08:01:33 GMT",
+      "link_count": 62,
+      "state": "ok"
+    },
+    "zapier.com": {
+      "size_bytes": 71625,
+      "last_modified": "Wed, 23 Dec 2026 09:14:15 GMT",
+      "link_count": 404,
+      "state": "ok"
+    },
+    "zod.dev": {
+      "size_bytes": 22105,
+      "link_count": 326,
+      "state": "ok"
+    }
+  },
+  "tools": {
+    "aioseo": {
+      "state": "ok"
+    },
+    "astro-llms-md": {
+      "state": "ok"
+    },
+    "docs-page": {
+      "state": "ok"
+    },
+    "docusaurus-plugin-llms": {
+      "state": "ok"
+    },
+    "drupal-llm-support": {
+      "state": "ok"
+    },
+    "drupal-llms-txt": {
+      "state": "ok"
+    },
+    "fumadocs": {
+      "state": "ok"
+    },
+    "gitbook": {
+      "state": "ok"
+    },
+    "lighthouse-llms-txt": {
+      "state": "ok"
+    },
+    "llm-docs-builder": {
+      "state": "ok"
+    },
+    "llms-full-txt-generator": {
+      "state": "ok"
+    },
+    "llms-txt-php": {
+      "state": "ok"
+    },
+    "llms-txt-python": {
+      "state": "ok"
+    },
+    "llmstxt-validator": {
+      "state": "ok"
+    },
+    "mintlify": {
+      "state": "ok"
+    },
+    "mkdocs-llmstxt": {
+      "state": "ok"
+    },
+    "nuxt-llms": {
+      "state": "ok"
+    },
+    "opengso": {
+      "state": "ok"
+    },
+    "rank-math": {
+      "state": "ok"
+    },
+    "readme": {
+      "state": "ok"
+    },
+    "sitemap-llmstxt": {
+      "state": "ok"
+    },
+    "starlight-llms-txt": {
+      "state": "ok"
+    },
+    "ultralytics-mkdocs": {
+      "state": "ok"
+    },
+    "vitepress-plugin-llms": {
+      "state": "ok"
+    },
+    "website-llms-txt": {
+      "state": "ok"
+    },
+    "wix": {
+      "state": "ok"
+    },
+    "yoast-seo": {
+      "state": "ok"
+    }
+  }
+}

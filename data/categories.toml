@@ -1,0 +1,50 @@
+# Category ids in README order. Every entries/*.toml file uses one of these ids.
+[[category]]
+id = "ai-models"
+title = "AI Models and Inference"
+intro = "Companies that serve language, speech and image models."
+
+[[category]]
+id = "ai-agents"
+title = "Agents and AI Apps"
+intro = "Frameworks for agents, tools they call, and ways to test and trace them."
+
+[[category]]
+id = "coding-tools"
+title = "Developer Tools"
+intro = "Coding agents, repositories, monitoring, testing and docs platforms."
+
+[[category]]
+id = "frameworks"
+title = "Frameworks and Libraries"
+intro = "Web, mobile and interface libraries."
+
+[[category]]
+id = "build-tools"
+title = "Runtimes and Build Tools"
+intro = "Run, bundle, test and package code."
+
+[[category]]
+id = "databases"
+title = "Databases and Search"
+intro = "Relational, analytical, vector and search databases."
+
+[[category]]
+id = "cloud"
+title = "Cloud and Hosting"
+intro = "Places to run code, and tools to describe that infrastructure."
+
+[[category]]
+id = "data"
+title = "Data and Notebooks"
+intro = "Warehouses, pipelines, notebooks and data apps."
+
+[[category]]
+id = "services"
+title = "Payments, Login and Messaging"
+intro = "APIs that an app calls to charge, identify or reach its users."
+
+[[category]]
+id = "work-apps"
+title = "Content and Work Apps"
+intro = "Content systems, website builders and team apps, and the llms.txt project itself."
