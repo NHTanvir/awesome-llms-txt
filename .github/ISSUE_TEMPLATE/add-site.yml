@@ -1,0 +1,60 @@
+name: Add a site
+description: Suggest a site with a valid llms.txt file (if you cannot open a PR)
+title: "Add: "
+labels: [add-site]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name of the site
+    validations:
+      required: true
+  - type: input
+    id: llms_txt_url
+    attributes:
+      label: Address of the llms.txt file
+      placeholder: https://docs.example.com/llms.txt
+    validations:
+      required: true
+  - type: input
+    id: llms_full_txt_url
+    attributes:
+      label: Address of the llms-full.txt file (if there is one)
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - ai-models
+        - ai-agents
+        - coding-tools
+        - frameworks
+        - build-tools
+        - databases
+        - cloud
+        - data
+        - services
+        - work-apps
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options: [docs, product, blog, tool]
+    validations:
+      required: true
+  - type: input
+    id: blurb
+    attributes:
+      label: What the site covers (one factual sentence, at most 160 characters)
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: Line 1 of the file is "# Name", and at least three links stand below an H2.
+          required: true
+        - label: I run this site.
