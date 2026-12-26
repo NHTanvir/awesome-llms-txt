@@ -1,0 +1,8 @@
+name = "Shuka Planet (数卡星球)"
+site = "https://shukaplanet.com"
+llms_txt_url = "https://shukaplanet.com/llms.txt"
+llms_full_txt_url = "https://shukaplanet.com/llms-full.txt"
+category = "work-apps"
+kind = "tool"
+blurb = "Daily AI subscription price comparisons and payment troubleshooting guides, with public JSON price endpoints."
+maintainer = false
