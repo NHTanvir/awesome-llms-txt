@@ -1,0 +1,7 @@
+name = "Caprock"
+site = "https://caprock.dev"
+llms_txt_url = "https://caprock.dev/llms.txt"
+category = "coding-tools"
+kind = "product"
+blurb = "A free, open-source desktop app for macOS, Windows and Linux that puts your coding agents in one window."
+maintainer = false
