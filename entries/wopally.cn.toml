@@ -1,0 +1,8 @@
+name = "Wopally"
+site = "https://api.wopally.cn"
+llms_txt_url = "https://api.wopally.cn/llms.txt"
+llms_full_txt_url = ""
+category = "ai-models"
+kind = "product"
+blurb = "Unified OpenAI-compatible and Anthropic Messages API gateway covering 112 models across 15 public transparent tiers with an AI image canvas."
+maintainer = false
