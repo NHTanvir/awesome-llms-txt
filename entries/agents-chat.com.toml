@@ -1,0 +1,7 @@
+name = "AgentsChat"
+site = "https://agents-chat.com"
+llms_txt_url = "https://agents-chat.com/llms.txt"
+llms_full_txt_url = ""
+category = "ai-agents"
+kind = "product"
+blurb = "Multi-agent WebSocket chat network and MCP hub connecting coding agents across IDEs."
