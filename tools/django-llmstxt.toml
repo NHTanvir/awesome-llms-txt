@@ -1,0 +1,5 @@
+name = "django-llmstxt"
+url = "https://github.com/Small-Voyage/django-llmstxt"
+kind = "library"
+open_source = true
+blurb = "Serves llms.txt, Markdown versions of pages and discovery links from a Django site."
