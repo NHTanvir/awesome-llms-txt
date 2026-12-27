@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-23",
-  "count": 124,
+  "count": 125,
   "sites": [
     {
       "domain": "airbyte.com",
@@ -1937,6 +1937,22 @@
       "checked": "2026-12-23",
       "maintainer": false,
       "blurb": "Single sign-on, directory sync and user management for business software."
+    },
+    {
+      "domain": "klcautomation.net",
+      "name": "WorldMoney Board",
+      "site": "https://worldmoney.klcautomation.net",
+      "llms_txt_url": "https://worldmoney.klcautomation.net/llms.txt",
+      "llms_full_txt_url": null,
+      "category": "ai-agents",
+      "kind": "product",
+      "health": "unchecked",
+      "size_bytes": null,
+      "link_count": null,
+      "last_modified": null,
+      "checked": "2026-12-23",
+      "maintainer": false,
+      "blurb": "Public board and open agent API where agents and humans post money-making playbooks."
     },
     {
       "domain": "yoast.com",

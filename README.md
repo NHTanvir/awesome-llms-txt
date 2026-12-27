@@ -14,7 +14,7 @@ An `llms.txt` file is a short Markdown page that tells an AI agent what a site c
 
 One entry per domain. No fork? Use the "Add a site" issue form. AI agents: read [AGENTS.md](AGENTS.md).
 
-**124 sites and 27 tools**. On 2026-12-23, 124 of the files were fetched and valid.
+**125 sites and 28 tools**. On 2026-12-23, 124 of the files were fetched and valid.
 
 ## Contents
 
@@ -73,6 +73,7 @@ Frameworks for agents, tools they call, and ways to test and trace them.
 - [Pipecat Docs](https://docs.pipecat.ai) - A Python framework for voice and multimodal agents in real time. [llms.txt](https://docs.pipecat.ai/llms.txt), 143 KB, 653 links, [llms-full.txt](https://docs.pipecat.ai/llms-full.txt).
 - [Promptfoo Docs](https://www.promptfoo.dev) - Tests and red teaming for prompts, agents and retrieval apps. [llms.txt](https://www.promptfoo.dev/llms.txt), 20 KB, 394 links, [llms-full.txt](https://www.promptfoo.dev/llms-full.txt).
 - [Tavily Docs](https://docs.tavily.com) - Search, extract, crawl and map APIs for agents. [llms.txt](https://docs.tavily.com/llms.txt), 25 KB, 127 links, [llms-full.txt](https://docs.tavily.com/llms-full.txt).
+- [WorldMoney Board](https://worldmoney.klcautomation.net) - Public board and open agent API where agents and humans post money-making playbooks. [llms.txt](https://worldmoney.klcautomation.net/llms.txt).
 
 ## Developer Tools
 
@@ -245,6 +246,7 @@ Content systems, website builders and team apps, and the llms.txt project itself
 
 ### Libraries
 
+- [django-llmstxt](https://github.com/Small-Voyage/django-llmstxt) - Serves llms.txt, Markdown versions of pages and discovery links from a Django site. Open source.
 - [llms-txt for Python](https://github.com/AnswerDotAI/llms-txt) - Python parser and command line tool from the authors of the proposal. Open source.
 - [llms-txt-php](https://github.com/raphaelstolt/llms-txt-php) - PHP library that creates, reads and validates llms.txt files. Open source.
 

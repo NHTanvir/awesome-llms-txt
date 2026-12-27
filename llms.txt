@@ -40,6 +40,7 @@ Each link below goes straight to a site's llms.txt file. For size, link count, h
 - [Pipecat Docs](https://docs.pipecat.ai/llms.txt): A Python framework for voice and multimodal agents in real time.
 - [Promptfoo Docs](https://www.promptfoo.dev/llms.txt): Tests and red teaming for prompts, agents and retrieval apps.
 - [Tavily Docs](https://docs.tavily.com/llms.txt): Search, extract, crawl and map APIs for agents.
+- [WorldMoney Board](https://worldmoney.klcautomation.net/llms.txt): Public board and open agent API where agents and humans post money-making playbooks.
 
 ## Developer Tools
 
@@ -194,5 +195,6 @@ Each link below goes straight to a site's llms.txt file. For size, link count, h
 
 ## Libraries
 
+- [django-llmstxt](https://github.com/Small-Voyage/django-llmstxt): Serves llms.txt, Markdown versions of pages and discovery links from a Django site.
 - [llms-txt for Python](https://github.com/AnswerDotAI/llms-txt): Python parser and command line tool from the authors of the proposal.
 - [llms-txt-php](https://github.com/raphaelstolt/llms-txt-php): PHP library that creates, reads and validates llms.txt files.
