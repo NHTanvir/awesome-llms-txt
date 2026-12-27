@@ -14,7 +14,7 @@ An `llms.txt` file is a short Markdown page that tells an AI agent what a site c
 
 One entry per domain. No fork? Use the "Add a site" issue form. AI agents: read [AGENTS.md](AGENTS.md).
 
-**125 sites and 28 tools**. On 2026-12-23, 124 of the files were fetched and valid.
+**128 sites and 28 tools**. On 2026-12-23, 124 of the files were fetched and valid.
 
 ## Contents
 
@@ -55,6 +55,7 @@ Companies that serve language, speech and image models.
 
 Frameworks for agents, tools they call, and ways to test and trace them.
 
+- [AgentsChat](https://agents-chat.com) - Multi-agent WebSocket chat network and MCP hub connecting coding agents across IDEs. [llms.txt](https://agents-chat.com/llms.txt).
 - [Apify Docs](https://docs.apify.com) - Ready-made web scrapers called Actors, and the platform that runs them. [llms.txt](https://docs.apify.com/llms.txt), 27 KB, 138 links, [llms-full.txt](https://docs.apify.com/llms-full.txt).
 - [Browser Use Docs](https://docs.browser-use.com) - Browser automation for agents, as a library and as a cloud service. [llms.txt](https://docs.browser-use.com/llms.txt), 16 KB, 226 links, [llms-full.txt](https://docs.browser-use.com/llms-full.txt).
 - [Composio Docs](https://docs.composio.dev) - App connections, authentication and tool calls for agents. [llms.txt](https://docs.composio.dev/llms.txt), 7 KB, 36 links, [llms-full.txt](https://docs.composio.dev/llms-full.txt).
@@ -79,6 +80,7 @@ Frameworks for agents, tools they call, and ways to test and trace them.
 
 Coding agents, repositories, monitoring, testing and docs platforms.
 
+- [Caprock](https://caprock.dev) - A free, open-source desktop app for macOS, Windows and Linux that puts your coding agents in one window. [llms.txt](https://caprock.dev/llms.txt).
 - [CodeRabbit Docs](https://docs.coderabbit.ai) - Automated code review in pull requests, the editor and the terminal. [llms.txt](https://docs.coderabbit.ai/llms.txt), 43 KB, 186 links, [llms-full.txt](https://docs.coderabbit.ai/llms-full.txt).
 - [Cypress Docs](https://docs.cypress.io) - End-to-end and component tests for web applications. [llms.txt](https://docs.cypress.io/llms.txt), 75 KB, 348 links, [llms-full.txt](https://docs.cypress.io/llms-full.txt).
 - [Datadog Docs](https://docs.datadoghq.com) - Infrastructure, application, log and security monitoring. [llms.txt](https://docs.datadoghq.com/llms.txt), 13 KB, 78 links.
@@ -170,6 +172,7 @@ Places to run code, and tools to describe that infrastructure.
 Warehouses, pipelines, notebooks and data apps.
 
 - [Airbyte Docs](https://docs.airbyte.com) - Data pipelines and connectors between sources and warehouses. [llms.txt](https://docs.airbyte.com/llms.txt), 450 KB, 1377 links.
+- [Baywick](https://www.baywick.co.uk) - House price research for England and Wales, built on recorded sales from HM Land Registry. [llms.txt](https://www.baywick.co.uk/llms.txt).
 - [Databricks Docs](https://docs.databricks.com) - Data engineering, analytics and machine learning on Databricks. [llms.txt](https://docs.databricks.com/llms.txt), 58 KB, 286 links.
 - [dbt Docs](https://docs.getdbt.com) - SQL transformations, tests and documentation for data warehouses. [llms.txt](https://docs.getdbt.com/llms.txt), 244 KB, 1366 links, [llms-full.txt](https://docs.getdbt.com/llms-full.txt).
 - [marimo Docs](https://docs.marimo.io) - A reactive Python notebook that is stored as a Python file. [llms.txt](https://docs.marimo.io/llms.txt), 29 KB, 199 links.

@@ -22,6 +22,7 @@ Each link below goes straight to a site's llms.txt file. For size, link count, h
 
 ## Agents and AI Apps
 
+- [AgentsChat](https://agents-chat.com/llms.txt): Multi-agent WebSocket chat network and MCP hub connecting coding agents across IDEs.
 - [Apify Docs](https://docs.apify.com/llms.txt): Ready-made web scrapers called Actors, and the platform that runs them.
 - [Browser Use Docs](https://docs.browser-use.com/llms.txt): Browser automation for agents, as a library and as a cloud service.
 - [Composio Docs](https://docs.composio.dev/llms.txt): App connections, authentication and tool calls for agents.
@@ -44,6 +45,7 @@ Each link below goes straight to a site's llms.txt file. For size, link count, h
 
 ## Developer Tools
 
+- [Caprock](https://caprock.dev/llms.txt): A free, open-source desktop app for macOS, Windows and Linux that puts your coding agents in one window.
 - [CodeRabbit Docs](https://docs.coderabbit.ai/llms.txt): Automated code review in pull requests, the editor and the terminal.
 - [Cypress Docs](https://docs.cypress.io/llms.txt): End-to-end and component tests for web applications.
 - [Datadog Docs](https://docs.datadoghq.com/llms.txt): Infrastructure, application, log and security monitoring.
@@ -125,6 +127,7 @@ Each link below goes straight to a site's llms.txt file. For size, link count, h
 ## Data and Notebooks
 
 - [Airbyte Docs](https://docs.airbyte.com/llms.txt): Data pipelines and connectors between sources and warehouses.
+- [Baywick](https://www.baywick.co.uk/llms.txt): House price research for England and Wales, built on recorded sales from HM Land Registry.
 - [Databricks Docs](https://docs.databricks.com/llms.txt): Data engineering, analytics and machine learning on Databricks.
 - [dbt Docs](https://docs.getdbt.com/llms.txt): SQL transformations, tests and documentation for data warehouses.
 - [marimo Docs](https://docs.marimo.io/llms.txt): A reactive Python notebook that is stored as a Python file.

@@ -1,7 +1,23 @@
 {
   "checked": "2026-12-23",
-  "count": 125,
+  "count": 128,
   "sites": [
+    {
+      "domain": "agents-chat.com",
+      "name": "AgentsChat",
+      "site": "https://agents-chat.com",
+      "llms_txt_url": "https://agents-chat.com/llms.txt",
+      "llms_full_txt_url": null,
+      "category": "ai-agents",
+      "kind": "product",
+      "health": "unchecked",
+      "size_bytes": null,
+      "link_count": null,
+      "last_modified": null,
+      "checked": "2026-12-23",
+      "maintainer": false,
+      "blurb": "Multi-agent WebSocket chat network and MCP hub connecting coding agents across IDEs."
+    },
     {
       "domain": "airbyte.com",
       "name": "Airbyte Docs",
@@ -99,6 +115,22 @@
       "blurb": "An index of the documentation for each AWS service."
     },
     {
+      "domain": "baywick.co.uk",
+      "name": "Baywick",
+      "site": "https://www.baywick.co.uk",
+      "llms_txt_url": "https://www.baywick.co.uk/llms.txt",
+      "llms_full_txt_url": null,
+      "category": "data",
+      "kind": "product",
+      "health": "unchecked",
+      "size_bytes": null,
+      "link_count": null,
+      "last_modified": null,
+      "checked": "2026-12-23",
+      "maintainer": false,
+      "blurb": "House price research for England and Wales, built on recorded sales from HM Land Registry."
+    },
+    {
       "domain": "better-auth.com",
       "name": "Better Auth Docs",
       "site": "https://www.better-auth.com",
@@ -145,6 +177,22 @@
       "checked": "2026-12-23",
       "maintainer": false,
       "blurb": "A JavaScript runtime, package manager, bundler and test runner in one program."
+    },
+    {
+      "domain": "caprock.dev",
+      "name": "Caprock",
+      "site": "https://caprock.dev",
+      "llms_txt_url": "https://caprock.dev/llms.txt",
+      "llms_full_txt_url": null,
+      "category": "coding-tools",
+      "kind": "product",
+      "health": "unchecked",
+      "size_bytes": null,
+      "link_count": null,
+      "last_modified": null,
+      "checked": "2026-12-23",
+      "maintainer": false,
+      "blurb": "A free, open-source desktop app for macOS, Windows and Linux that puts your coding agents in one window."
     },
     {
       "domain": "claude.com",
