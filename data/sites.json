@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-23",
-  "count": 128,
+  "count": 129,
   "sites": [
     {
       "domain": "agents-chat.com",
@@ -721,6 +721,22 @@
       "checked": "2026-12-23",
       "maintainer": false,
       "blurb": "Repositories, Actions, Copilot, security features and the GitHub API."
+    },
+    {
+      "domain": "healthvietnam.com",
+      "name": "Health Vietnam",
+      "site": "https://healthvietnam.com",
+      "llms_txt_url": "https://healthvietnam.com/llms.txt",
+      "llms_full_txt_url": "https://healthvietnam.com/llms-full.txt",
+      "category": "ai-agents",
+      "kind": "product",
+      "health": "unchecked",
+      "size_bytes": null,
+      "link_count": null,
+      "last_modified": null,
+      "checked": "2026-12-23",
+      "maintainer": false,
+      "blurb": "15-locale health directory with 60 browser-private calculators, 52 quizzes, 134,700+ facilities, and a 12-tool read-only Remote MCP server."
     },
     {
       "domain": "hono.dev",

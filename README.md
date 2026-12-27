@@ -14,7 +14,7 @@ An `llms.txt` file is a short Markdown page that tells an AI agent what a site c
 
 One entry per domain. No fork? Use the "Add a site" issue form. AI agents: read [AGENTS.md](AGENTS.md).
 
-**128 sites and 28 tools**. On 2026-12-23, 124 of the files were fetched and valid.
+**129 sites and 28 tools**. On 2026-12-23, 124 of the files were fetched and valid.
 
 ## Contents
 
@@ -62,6 +62,7 @@ Frameworks for agents, tools they call, and ways to test and trace them.
 - [CrewAI Docs](https://docs.crewai.com) - Crews, flows and tools for multi-agent apps in Python. [llms.txt](https://docs.crewai.com/llms.txt), 111 KB, 791 links, [llms-full.txt](https://docs.crewai.com/llms-full.txt).
 - [Dify Docs](https://docs.dify.ai) - An open-source platform for AI workflows and chat apps. [llms.txt](https://docs.dify.ai/llms.txt), 2 KB, 13 links, [llms-full.txt](https://docs.dify.ai/llms-full.txt).
 - [Firecrawl Docs](https://docs.firecrawl.dev) - Web search, scraping and crawling APIs that return clean text. [llms.txt](https://docs.firecrawl.dev/llms.txt), 4 KB, 28 links, [llms-full.txt](https://docs.firecrawl.dev/llms-full.txt).
+- [Health Vietnam](https://healthvietnam.com) - 15-locale health directory with 60 browser-private calculators, 52 quizzes, 134,700+ facilities, and a 12-tool read-only Remote MCP server. [llms.txt](https://healthvietnam.com/llms.txt), [llms-full.txt](https://healthvietnam.com/llms-full.txt).
 - [LangChain Docs](https://docs.langchain.com) - LangChain, LangGraph and LangSmith. [llms.txt](https://docs.langchain.com/llms.txt), 9 KB, 18 links, [llms-full.txt](https://docs.langchain.com/llms-full.txt).
 - [Langfuse](https://langfuse.com) - Open-source tracing, evaluation and prompt management for language model apps. [llms.txt](https://langfuse.com/llms.txt), 15 KB, 49 links.
 - [LiteLLM Docs](https://docs.litellm.ai) - A Python SDK and gateway that put many model providers behind one API. [llms.txt](https://docs.litellm.ai/llms.txt), 187 KB, 714 links, [llms-full.txt](https://docs.litellm.ai/llms-full.txt).

@@ -29,6 +29,7 @@ Each link below goes straight to a site's llms.txt file. For size, link count, h
 - [CrewAI Docs](https://docs.crewai.com/llms.txt): Crews, flows and tools for multi-agent apps in Python.
 - [Dify Docs](https://docs.dify.ai/llms.txt): An open-source platform for AI workflows and chat apps.
 - [Firecrawl Docs](https://docs.firecrawl.dev/llms.txt): Web search, scraping and crawling APIs that return clean text.
+- [Health Vietnam](https://healthvietnam.com/llms.txt): 15-locale health directory with 60 browser-private calculators, 52 quizzes, 134,700+ facilities, and a 12-tool read-only Remote MCP server.
 - [LangChain Docs](https://docs.langchain.com/llms.txt): LangChain, LangGraph and LangSmith.
 - [Langfuse](https://langfuse.com/llms.txt): Open-source tracing, evaluation and prompt management for language model apps.
 - [LiteLLM Docs](https://docs.litellm.ai/llms.txt): A Python SDK and gateway that put many model providers behind one API.
