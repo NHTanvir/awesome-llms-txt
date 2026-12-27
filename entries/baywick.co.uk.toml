@@ -1,0 +1,8 @@
+name = "Baywick"
+site = "https://www.baywick.co.uk"
+llms_txt_url = "https://www.baywick.co.uk/llms.txt"
+llms_full_txt_url = ""
+category = "data"
+kind = "product"
+blurb = "House price research for England and Wales, built on recorded sales from HM Land Registry."
+maintainer = false
