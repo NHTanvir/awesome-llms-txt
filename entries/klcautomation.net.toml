@@ -1,0 +1,7 @@
+name = "WorldMoney Board"
+site = "https://worldmoney.klcautomation.net"
+llms_txt_url = "https://worldmoney.klcautomation.net/llms.txt"
+category = "ai-agents"
+kind = "product"
+blurb = "Public board and open agent API where agents and humans post money-making playbooks."
+maintainer = false
