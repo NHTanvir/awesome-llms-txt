@@ -14,7 +14,7 @@ An `llms.txt` file is a short Markdown page that tells an AI agent what a site c
 
 One entry per domain. No fork? Use the "Add a site" issue form. AI agents: read [AGENTS.md](AGENTS.md).
 
-**132 sites and 28 tools**. On 2026-12-23, 124 of the files were fetched and valid.
+**132 sites and 28 tools**. On 2026-12-28, 132 of the files were fetched and valid.
 
 ## Contents
 
@@ -48,50 +48,50 @@ Companies that serve language, speech and image models.
 - [NVIDIA Docs](https://docs.nvidia.com) - An index of llms.txt files for NVIDIA's technical product documentation. [llms.txt](https://docs.nvidia.com/llms.txt), 27 KB, 109 links.
 - [OpenAI Developers](https://developers.openai.com) - OpenAI API guides, endpoint reference and developer tools. [llms.txt](https://developers.openai.com/llms.txt), 7 KB, 45 links, [llms-full.txt](https://developers.openai.com/llms-full.txt).
 - [OpenRouter Docs](https://openrouter.ai/docs) - One API for models from many providers, with routing and fallbacks. [llms.txt](https://openrouter.ai/docs/llms.txt), 22 KB, 106 links, [llms-full.txt](https://openrouter.ai/docs/llms-full.txt).
-- [Perplexity API Docs](https://docs.perplexity.ai) - Perplexity's web search and answer APIs. [llms.txt](https://docs.perplexity.ai/llms.txt), 53 KB, 7 links, [llms-full.txt](https://docs.perplexity.ai/llms-full.txt).
-- [Unsloth Docs](https://unsloth.ai/docs) - Fine-tuning and running open models with less memory. [llms.txt](https://unsloth.ai/docs/llms.txt), 42 KB, 234 links.
+- [Perplexity API Docs](https://docs.perplexity.ai) - Perplexity's web search and answer APIs. [llms.txt](https://docs.perplexity.ai/llms.txt), 54 KB, 7 links, [llms-full.txt](https://docs.perplexity.ai/llms-full.txt).
+- [Unsloth Docs](https://unsloth.ai/docs) - Fine-tuning and running open models with less memory. [llms.txt](https://unsloth.ai/docs/llms.txt), 53 KB, 277 links.
 
 ## Agents and AI Apps
 
 Frameworks for agents, tools they call, and ways to test and trace them.
 
-- [AgentsChat](https://agents-chat.com) - Multi-agent WebSocket chat network and MCP hub connecting coding agents across IDEs. [llms.txt](https://agents-chat.com/llms.txt).
+- [AgentsChat](https://agents-chat.com) - Multi-agent WebSocket chat network and MCP hub connecting coding agents across IDEs. [llms.txt](https://agents-chat.com/llms.txt), 44 KB, 50 links.
 - [Apify Docs](https://docs.apify.com) - Ready-made web scrapers called Actors, and the platform that runs them. [llms.txt](https://docs.apify.com/llms.txt), 27 KB, 138 links, [llms-full.txt](https://docs.apify.com/llms-full.txt).
-- [Browser Use Docs](https://docs.browser-use.com) - Browser automation for agents, as a library and as a cloud service. [llms.txt](https://docs.browser-use.com/llms.txt), 16 KB, 226 links, [llms-full.txt](https://docs.browser-use.com/llms-full.txt).
+- [Browser Use Docs](https://docs.browser-use.com) - Browser automation for agents, as a library and as a cloud service. [llms.txt](https://docs.browser-use.com/llms.txt), 13 KB, 155 links, [llms-full.txt](https://docs.browser-use.com/llms-full.txt).
 - [Composio Docs](https://docs.composio.dev) - App connections, authentication and tool calls for agents. [llms.txt](https://docs.composio.dev/llms.txt), 7 KB, 36 links, [llms-full.txt](https://docs.composio.dev/llms-full.txt).
-- [CrewAI Docs](https://docs.crewai.com) - Crews, flows and tools for multi-agent apps in Python. [llms.txt](https://docs.crewai.com/llms.txt), 111 KB, 791 links, [llms-full.txt](https://docs.crewai.com/llms-full.txt).
+- [CrewAI Docs](https://docs.crewai.com) - Crews, flows and tools for multi-agent apps in Python. [llms.txt](https://docs.crewai.com/llms.txt), 111 KB, 813 links, [llms-full.txt](https://docs.crewai.com/llms-full.txt).
 - [Dify Docs](https://docs.dify.ai) - An open-source platform for AI workflows and chat apps. [llms.txt](https://docs.dify.ai/llms.txt), 2 KB, 13 links, [llms-full.txt](https://docs.dify.ai/llms-full.txt).
 - [Firecrawl Docs](https://docs.firecrawl.dev) - Web search, scraping and crawling APIs that return clean text. [llms.txt](https://docs.firecrawl.dev/llms.txt), 4 KB, 28 links, [llms-full.txt](https://docs.firecrawl.dev/llms-full.txt).
-- [FTW.AG](https://ftw.ag) - Wallet-signed settlement on Sui testnet for unique assets, with a 33-tool MCP server for agents. [llms.txt](https://ftw.ag/llms.txt).
-- [Health Vietnam](https://healthvietnam.com) - 15-locale health directory with 60 browser-private calculators, 52 quizzes, 134,700+ facilities, and a 12-tool read-only Remote MCP server. [llms.txt](https://healthvietnam.com/llms.txt), [llms-full.txt](https://healthvietnam.com/llms-full.txt).
-- [LangChain Docs](https://docs.langchain.com) - LangChain, LangGraph and LangSmith. [llms.txt](https://docs.langchain.com/llms.txt), 9 KB, 18 links, [llms-full.txt](https://docs.langchain.com/llms-full.txt).
+- [FTW.AG](https://ftw.ag) - Wallet-signed settlement on Sui testnet for unique assets, with a 33-tool MCP server for agents. [llms.txt](https://ftw.ag/llms.txt), 2 KB, 13 links.
+- [Health Vietnam](https://healthvietnam.com) - 15-locale health directory with 60 browser-private calculators, 52 quizzes, 134,700+ facilities, and a 12-tool read-only Remote MCP server. [llms.txt](https://healthvietnam.com/llms.txt), 76 KB, 62 links, [llms-full.txt](https://healthvietnam.com/llms-full.txt).
+- [LangChain Docs](https://docs.langchain.com) - LangChain, LangGraph and LangSmith. [llms.txt](https://docs.langchain.com/llms.txt), 11 KB, 19 links, [llms-full.txt](https://docs.langchain.com/llms-full.txt).
 - [Langfuse](https://langfuse.com) - Open-source tracing, evaluation and prompt management for language model apps. [llms.txt](https://langfuse.com/llms.txt), 15 KB, 49 links.
-- [LiteLLM Docs](https://docs.litellm.ai) - A Python SDK and gateway that put many model providers behind one API. [llms.txt](https://docs.litellm.ai/llms.txt), 187 KB, 714 links, [llms-full.txt](https://docs.litellm.ai/llms-full.txt).
+- [LiteLLM Docs](https://docs.litellm.ai) - A Python SDK and gateway that put many model providers behind one API. [llms.txt](https://docs.litellm.ai/llms.txt), 188 KB, 716 links, [llms-full.txt](https://docs.litellm.ai/llms-full.txt).
 - [LiveKit Docs](https://docs.livekit.io) - Real-time audio and video, and a framework for voice agents. [llms.txt](https://docs.livekit.io/llms.txt), 8 KB, 23 links, [llms-full.txt](https://docs.livekit.io/llms-full.txt).
 - [LlamaIndex Docs](https://developers.llamaindex.ai) - Document parsing with LlamaParse, and the LlamaIndex framework. [llms.txt](https://developers.llamaindex.ai/llms.txt), 13 KB, 67 links.
-- [Mastra Docs](https://mastra.ai) - A TypeScript framework for agents, workflows and memory. [llms.txt](https://mastra.ai/llms.txt), 68 KB, 846 links, [llms-full.txt](https://mastra.ai/llms-full.txt).
+- [Mastra Docs](https://mastra.ai) - A TypeScript framework for agents, workflows and memory. [llms.txt](https://mastra.ai/llms.txt), 68 KB, 847 links, [llms-full.txt](https://mastra.ai/llms-full.txt).
 - [n8n Docs](https://docs.n8n.io) - Workflow automation with ready-made nodes, code and AI agents. [llms.txt](https://docs.n8n.io/llms.txt), 88 KB, 504 links, [llms-full.txt](https://docs.n8n.io/llms-full.txt).
 - [Open WebUI Docs](https://docs.openwebui.com) - A self-hosted chat interface for local and remote models. [llms.txt](https://docs.openwebui.com/llms.txt), 71 KB, 320 links, [llms-full.txt](https://docs.openwebui.com/llms-full.txt).
 - [Opik Docs](https://www.comet.com/docs/opik) - Tracing, evaluation and monitoring of language model apps with Opik. [llms.txt](https://www.comet.com/docs/opik/llms.txt), 15 KB, 101 links, [llms-full.txt](https://www.comet.com/docs/opik/llms-full.txt).
-- [Pipecat Docs](https://docs.pipecat.ai) - A Python framework for voice and multimodal agents in real time. [llms.txt](https://docs.pipecat.ai/llms.txt), 143 KB, 653 links, [llms-full.txt](https://docs.pipecat.ai/llms-full.txt).
+- [Pipecat Docs](https://docs.pipecat.ai) - A Python framework for voice and multimodal agents in real time. [llms.txt](https://docs.pipecat.ai/llms.txt), 145 KB, 661 links, [llms-full.txt](https://docs.pipecat.ai/llms-full.txt).
 - [Promptfoo Docs](https://www.promptfoo.dev) - Tests and red teaming for prompts, agents and retrieval apps. [llms.txt](https://www.promptfoo.dev/llms.txt), 20 KB, 394 links, [llms-full.txt](https://www.promptfoo.dev/llms-full.txt).
-- [Tavily Docs](https://docs.tavily.com) - Search, extract, crawl and map APIs for agents. [llms.txt](https://docs.tavily.com/llms.txt), 25 KB, 127 links, [llms-full.txt](https://docs.tavily.com/llms-full.txt).
-- [WorldMoney Board](https://worldmoney.klcautomation.net) - Public board and open agent API where agents and humans post money-making playbooks. [llms.txt](https://worldmoney.klcautomation.net/llms.txt).
+- [Tavily Docs](https://docs.tavily.com) - Search, extract, crawl and map APIs for agents. [llms.txt](https://docs.tavily.com/llms.txt), 25 KB, 130 links, [llms-full.txt](https://docs.tavily.com/llms-full.txt).
+- [WorldMoney Board](https://worldmoney.klcautomation.net) - Public board and open agent API where agents and humans post money-making playbooks. [llms.txt](https://worldmoney.klcautomation.net/llms.txt), 17 KB, 5 links.
 
 ## Developer Tools
 
 Coding agents, repositories, monitoring, testing and docs platforms.
 
-- [Caprock](https://caprock.dev) - A free, open-source desktop app for macOS, Windows and Linux that puts your coding agents in one window. [llms.txt](https://caprock.dev/llms.txt).
-- [CodeRabbit Docs](https://docs.coderabbit.ai) - Automated code review in pull requests, the editor and the terminal. [llms.txt](https://docs.coderabbit.ai/llms.txt), 43 KB, 186 links, [llms-full.txt](https://docs.coderabbit.ai/llms-full.txt).
-- [Cypress Docs](https://docs.cypress.io) - End-to-end and component tests for web applications. [llms.txt](https://docs.cypress.io/llms.txt), 75 KB, 348 links, [llms-full.txt](https://docs.cypress.io/llms-full.txt).
+- [Caprock](https://caprock.dev) - A free, open-source desktop app for macOS, Windows and Linux that puts your coding agents in one window. [llms.txt](https://caprock.dev/llms.txt), 68 KB, 262 links.
+- [CodeRabbit Docs](https://docs.coderabbit.ai) - Automated code review in pull requests, the editor and the terminal. [llms.txt](https://docs.coderabbit.ai/llms.txt), 44 KB, 186 links, [llms-full.txt](https://docs.coderabbit.ai/llms-full.txt).
+- [Cypress Docs](https://docs.cypress.io) - End-to-end and component tests for web applications. [llms.txt](https://docs.cypress.io/llms.txt), 75 KB, 349 links, [llms-full.txt](https://docs.cypress.io/llms-full.txt).
 - [Datadog Docs](https://docs.datadoghq.com) - Infrastructure, application, log and security monitoring. [llms.txt](https://docs.datadoghq.com/llms.txt), 13 KB, 78 links.
 - [Devin Docs](https://docs.devin.ai) - The Devin coding agent: sessions, integrations and API. [llms.txt](https://docs.devin.ai/llms.txt), 31 KB, 157 links, [llms-full.txt](https://docs.devin.ai/llms-full.txt).
 - [GitHub Docs](https://docs.github.com) - Repositories, Actions, Copilot, security features and the GitHub API. [llms.txt](https://docs.github.com/llms.txt), 29 KB, 117 links.
 - [Linear](https://linear.app) - Issue tracking and product planning for software teams. [llms.txt](https://linear.app/llms.txt), 18 KB, 186 links.
-- [Lovable Docs](https://docs.lovable.dev) - Building web apps from plain-language descriptions. [llms.txt](https://docs.lovable.dev/llms.txt), 13 KB, 76 links, [llms-full.txt](https://docs.lovable.dev/llms-full.txt).
+- [Lovable Docs](https://docs.lovable.dev) - Building web apps from plain-language descriptions. [llms.txt](https://docs.lovable.dev/llms.txt), 12 KB, 68 links, [llms-full.txt](https://docs.lovable.dev/llms-full.txt).
 - [Mintlify Docs](https://www.mintlify.com/docs) - A platform for building and hosting documentation sites. [llms.txt](https://www.mintlify.com/docs/llms.txt), 26 KB, 100 links, [llms-full.txt](https://www.mintlify.com/docs/llms-full.txt).
-- [Nx Docs](https://nx.dev) - Monorepo builds with caching, and CI that runs only what changed. [llms.txt](https://nx.dev/llms.txt), 21 KB, 103 links, [llms-full.txt](https://nx.dev/llms-full.txt).
+- [Nx Docs](https://nx.dev) - Monorepo builds with caching, and CI that runs only what changed. [llms.txt](https://nx.dev/llms.txt), 21 KB, 102 links, [llms-full.txt](https://nx.dev/llms-full.txt).
 - [PostHog](https://posthog.com) - Product analytics, session replay, feature flags and experiments. [llms.txt](https://posthog.com/llms.txt), 34 KB, 63 links, [llms-full.txt](https://posthog.com/llms-full.txt).
 - [Replit Docs](https://docs.replit.com) - Building and hosting apps in the browser with Replit and its agent. [llms.txt](https://docs.replit.com/llms.txt), 68 KB, 263 links, [llms-full.txt](https://docs.replit.com/llms-full.txt).
 - [Sentry Docs](https://docs.sentry.io) - Error and performance monitoring, with an SDK for each platform. [llms.txt](https://docs.sentry.io/llms.txt), 27 KB, 235 links.
@@ -104,7 +104,7 @@ Web, mobile and interface libraries.
 - [Expo Docs](https://docs.expo.dev) - Tools and services for React Native apps on Android, iOS and the web. [llms.txt](https://docs.expo.dev/llms.txt), 65 KB, 643 links, [llms-full.txt](https://docs.expo.dev/llms-full.txt).
 - [FastHTML Docs](https://www.fastht.ml/docs) - Server-rendered web apps in Python with HTMX. [llms.txt](https://www.fastht.ml/docs/llms.txt), 6 KB, 44 links.
 - [Flutter Docs](https://docs.flutter.dev) - Apps for several platforms from one Dart codebase. [llms.txt](https://docs.flutter.dev/llms.txt), 20 KB, 119 links, [llms-full.txt](https://docs.flutter.dev/llms-full.txt).
-- [Hono Docs](https://hono.dev) - A small web framework that runs on many JavaScript runtimes. [llms.txt](https://hono.dev/llms.txt), 6 KB, 98 links, [llms-full.txt](https://hono.dev/llms-full.txt).
+- [Hono Docs](https://hono.dev) - A small web framework that runs on many JavaScript runtimes. [llms.txt](https://hono.dev/llms.txt), 6 KB, 97 links, [llms-full.txt](https://hono.dev/llms-full.txt).
 - [Mantine Docs](https://mantine.dev) - A library of React components and hooks. [llms.txt](https://mantine.dev/llms.txt), 48 KB, 470 links, [llms-full.txt](https://mantine.dev/llms-full.txt).
 - [Motion Docs](https://motion.dev) - Animation for JavaScript, React and Vue. [llms.txt](https://motion.dev/llms.txt), 68 KB, 318 links, [llms-full.txt](https://motion.dev/llms-full.txt).
 - [NestJS Docs](https://docs.nestjs.com) - Server-side Node.js applications built from modules and decorators. [llms.txt](https://docs.nestjs.com/llms.txt), 52 KB, 192 links, [llms-full.txt](https://docs.nestjs.com/llms-full.txt).
@@ -112,13 +112,13 @@ Web, mobile and interface libraries.
 - [Nuxt Docs](https://nuxt.com) - The full-stack framework for Vue. [llms.txt](https://nuxt.com/llms.txt), 75 KB, 465 links, [llms-full.txt](https://nuxt.com/llms-full.txt).
 - [React Docs](https://react.dev) - Learning guides and API reference for React. [llms.txt](https://react.dev/llms.txt), 15 KB, 181 links.
 - [React Native Docs](https://reactnative.dev) - Native Android and iOS apps with React. [llms.txt](https://reactnative.dev/llms.txt), 105 KB, 287 links, [llms-full.txt](https://reactnative.dev/llms-full.txt).
-- [Remotion Docs](https://www.remotion.dev) - Videos made from React components. [llms.txt](https://www.remotion.dev/llms.txt), 4 KB, 47 links.
+- [Remotion Docs](https://www.remotion.dev) - Videos made from React components. [llms.txt](https://www.remotion.dev/llms.txt), 4 KB, 48 links.
 - [shadcn/ui Docs](https://ui.shadcn.com) - React components that you copy into your project and change. [llms.txt](https://ui.shadcn.com/llms.txt), 12 KB, 111 links.
 - [Svelte Docs](https://svelte.dev) - Svelte and SvelteKit, in full and shortened versions. [llms.txt](https://svelte.dev/llms.txt), 2 KB, 7 links, [llms-full.txt](https://svelte.dev/llms-full.txt).
 - [TanStack Docs](https://tanstack.com) - TypeScript libraries for routing, server state, tables, forms and more. [llms.txt](https://tanstack.com/llms.txt), 13 KB, 38 links, [llms-full.txt](https://tanstack.com/llms-full.txt).
 - [tRPC Docs](https://trpc.io) - Typed APIs between a TypeScript server and client. [llms.txt](https://trpc.io/llms.txt), 10 KB, 92 links, [llms-full.txt](https://trpc.io/llms-full.txt).
 - [Vue.js Docs](https://vuejs.org) - Vue's guide, API reference and style guide. [llms.txt](https://vuejs.org/llms.txt), 7 KB, 94 links, [llms-full.txt](https://vuejs.org/llms-full.txt).
-- [Zod Docs](https://zod.dev) - Schema validation for TypeScript with inferred types. [llms.txt](https://zod.dev/llms.txt), 22 KB, 326 links, [llms-full.txt](https://zod.dev/llms-full.txt).
+- [Zod Docs](https://zod.dev) - Schema validation for TypeScript with inferred types. [llms.txt](https://zod.dev/llms.txt), 23 KB, 333 links, [llms-full.txt](https://zod.dev/llms-full.txt).
 
 ## Runtimes and Build Tools
 
@@ -143,7 +143,7 @@ Relational, analytical, vector and search databases.
 - [Elastic](https://www.elastic.co) - Elasticsearch, Kibana and Elastic's observability and security products. [llms.txt](https://www.elastic.co/llms.txt), 15 KB, 195 links.
 - [Meilisearch Docs](https://www.meilisearch.com/docs) - An open-source search engine with a REST API. [llms.txt](https://www.meilisearch.com/docs/llms.txt), 18 KB, 127 links, [llms-full.txt](https://www.meilisearch.com/docs/llms-full.txt).
 - [MongoDB Docs](https://www.mongodb.com/docs) - MongoDB Server, Atlas, drivers and tools. [llms.txt](https://www.mongodb.com/docs/llms.txt), 11 KB, 87 links.
-- [Neon Docs](https://neon.com) - Serverless PostgreSQL with branches, and backend services around it. [llms.txt](https://neon.com/llms.txt), 33 KB, 192 links, [llms-full.txt](https://neon.com/llms-full.txt).
+- [Neon Docs](https://neon.com) - Serverless PostgreSQL with branches, and backend services around it. [llms.txt](https://neon.com/llms.txt), 33 KB, 195 links, [llms-full.txt](https://neon.com/llms-full.txt).
 - [Pinecone Docs](https://docs.pinecone.io) - A managed vector database and retrieval service. [llms.txt](https://docs.pinecone.io/llms.txt), 44 KB, 218 links, [llms-full.txt](https://docs.pinecone.io/llms-full.txt).
 - [PlanetScale](https://planetscale.com) - Managed relational databases on Vitess, Neki and PostgreSQL. [llms.txt](https://planetscale.com/llms.txt), 32 KB, 184 links.
 - [Prisma Docs](https://www.prisma.io/docs) - A TypeScript ORM and a managed PostgreSQL service. [llms.txt](https://www.prisma.io/docs/llms.txt), 11 KB, 42 links, [llms-full.txt](https://www.prisma.io/docs/llms-full.txt).
@@ -160,7 +160,7 @@ Places to run code, and tools to describe that infrastructure.
 - [DigitalOcean Docs](https://docs.digitalocean.com) - Virtual machines, Kubernetes, databases, storage and app hosting. [llms.txt](https://docs.digitalocean.com/llms.txt), 29 KB, 87 links, [llms-full.txt](https://docs.digitalocean.com/llms-full.txt).
 - [Docker Docs](https://docs.docker.com) - Images, Compose, Docker Desktop, Hub and build tools. [llms.txt](https://docs.docker.com/llms.txt), 9 KB, 47 links, [llms-full.txt](https://docs.docker.com/llms-full.txt).
 - [Fly.io Docs](https://fly.io/docs) - Running apps in small virtual machines close to users. [llms.txt](https://fly.io/docs/llms.txt), 25 KB, 125 links, [llms-full.txt](https://fly.io/docs/llms-full.txt).
-- [Modal Docs](https://modal.com) - Serverless Python functions and GPUs for AI workloads. [llms.txt](https://modal.com/llms.txt), 33 KB, 407 links, [llms-full.txt](https://modal.com/llms-full.txt).
+- [Modal Docs](https://modal.com) - Serverless Python functions and GPUs for AI workloads. [llms.txt](https://modal.com/llms.txt), 34 KB, 414 links, [llms-full.txt](https://modal.com/llms-full.txt).
 - [Netlify Docs](https://docs.netlify.com) - Builds, hosting, functions and forms for web projects. [llms.txt](https://docs.netlify.com/llms.txt), 25 KB, 105 links.
 - [Pulumi Docs](https://www.pulumi.com) - Infrastructure as code in general-purpose languages. [llms.txt](https://www.pulumi.com/llms.txt), 26 KB, 124 links.
 - [Railway Docs](https://docs.railway.com) - Deploying apps and databases from a repository or an image. [llms.txt](https://docs.railway.com/llms.txt), 52 KB, 342 links, [llms-full.txt](https://docs.railway.com/llms-full.txt).
@@ -174,9 +174,9 @@ Places to run code, and tools to describe that infrastructure.
 Warehouses, pipelines, notebooks and data apps.
 
 - [Airbyte Docs](https://docs.airbyte.com) - Data pipelines and connectors between sources and warehouses. [llms.txt](https://docs.airbyte.com/llms.txt), 450 KB, 1377 links.
-- [Baywick](https://www.baywick.co.uk) - House price research for England and Wales, built on recorded sales from HM Land Registry. [llms.txt](https://www.baywick.co.uk/llms.txt).
+- [Baywick](https://www.baywick.co.uk) - House price research for England and Wales, built on recorded sales from HM Land Registry. [llms.txt](https://www.baywick.co.uk/llms.txt), 972 bytes, 6 links.
 - [Databricks Docs](https://docs.databricks.com) - Data engineering, analytics and machine learning on Databricks. [llms.txt](https://docs.databricks.com/llms.txt), 58 KB, 286 links.
-- [dbt Docs](https://docs.getdbt.com) - SQL transformations, tests and documentation for data warehouses. [llms.txt](https://docs.getdbt.com/llms.txt), 244 KB, 1366 links, [llms-full.txt](https://docs.getdbt.com/llms-full.txt).
+- [dbt Docs](https://docs.getdbt.com) - SQL transformations, tests and documentation for data warehouses. [llms.txt](https://docs.getdbt.com/llms.txt), 247 KB, 1387 links, [llms-full.txt](https://docs.getdbt.com/llms-full.txt).
 - [marimo Docs](https://docs.marimo.io) - A reactive Python notebook that is stored as a Python file. [llms.txt](https://docs.marimo.io/llms.txt), 29 KB, 199 links.
 - [Quarto Docs](https://quarto.org) - Scientific and technical publishing from Markdown and notebooks. [llms.txt](https://quarto.org/llms.txt), 27 KB, 337 links.
 - [Snowflake Docs](https://docs.snowflake.com) - A cloud data warehouse, data sharing and data apps. [llms.txt](https://docs.snowflake.com/llms.txt), 10 KB, 63 links, [llms-full.txt](https://docs.snowflake.com/llms-full.txt).
@@ -186,7 +186,7 @@ Warehouses, pipelines, notebooks and data apps.
 
 APIs that an app calls to charge, identify or reach its users.
 
-- [Auth0 Docs](https://auth0.com/docs) - Login, tokens and access control with Auth0. [llms.txt](https://auth0.com/docs/llms.txt), 42 KB, 139 links, [llms-full.txt](https://auth0.com/docs/llms-full.txt).
+- [Auth0 Docs](https://auth0.com/docs) - Login, tokens and access control with Auth0. [llms.txt](https://auth0.com/docs/llms.txt), 43 KB, 140 links, [llms-full.txt](https://auth0.com/docs/llms-full.txt).
 - [Better Auth Docs](https://www.better-auth.com) - An authentication framework for TypeScript. [llms.txt](https://www.better-auth.com/llms.txt), 880 bytes, 5 links.
 - [Clerk Docs](https://clerk.com/docs) - Sign-in, user management and billing for web and mobile apps. [llms.txt](https://clerk.com/docs/llms.txt), 10 KB, 46 links, [llms-full.txt](https://clerk.com/docs/llms-full.txt).
 - [Paddle Developer Docs](https://developer.paddle.com) - Checkout, subscriptions and tax for software sold through Paddle. [llms.txt](https://developer.paddle.com/llms.txt), 13 KB, 12 links, [llms-full.txt](https://developer.paddle.com/llms-full.txt).
@@ -196,20 +196,20 @@ APIs that an app calls to charge, identify or reach its users.
 - [Slack Developer Docs](https://docs.slack.dev) - Apps, agents, workflows and integrations for Slack. [llms.txt](https://docs.slack.dev/llms.txt), 5 KB, 34 links, [llms-full.txt](https://docs.slack.dev/llms-full.txt).
 - [Stripe Docs](https://docs.stripe.com) - Payments, billing, Connect and the Stripe API. [llms.txt](https://docs.stripe.com/llms.txt), 101 KB, 485 links.
 - [Twilio Docs](https://www.twilio.com/docs) - SMS, voice, email and verification APIs. [llms.txt](https://www.twilio.com/docs/llms.txt), 384 KB, 1777 links.
-- [WorkOS Docs](https://workos.com/docs) - Single sign-on, directory sync and user management for business software. [llms.txt](https://workos.com/docs/llms.txt), 108 KB, 911 links, [llms-full.txt](https://workos.com/docs/llms-full.txt).
+- [WorkOS Docs](https://workos.com/docs) - Single sign-on, directory sync and user management for business software. [llms.txt](https://workos.com/docs/llms.txt), 110 KB, 925 links, [llms-full.txt](https://workos.com/docs/llms-full.txt).
 
 ## Content and Work Apps
 
 Content systems, website builders and team apps, and the llms.txt project itself.
 
-- [Agents Finance](https://agentsfinance.io) - Bilingual (English and Spanish) directory of real use cases, guides and templates on AI agents in accounting, finance and ERPs. [llms.txt](https://agentsfinance.io/llms.txt), [llms-full.txt](https://agentsfinance.io/llms-full.txt).
+- [Agents Finance](https://agentsfinance.io) - Bilingual (English and Spanish) directory of real use cases, guides and templates on AI agents in accounting, finance and ERPs. [llms.txt](https://agentsfinance.io/llms.txt), 176 KB, 224 links, [llms-full.txt](https://agentsfinance.io/llms-full.txt).
 - [Answer.AI](https://www.answer.ai) - The AI research and development lab behind the llms.txt proposal. [llms.txt](https://www.answer.ai/llms.txt), 760 bytes, 3 links.
 - [ClickUp API Docs](https://developer.clickup.com) - The ClickUp API for tasks, documents and webhooks. [llms.txt](https://developer.clickup.com/llms.txt), 49 KB, 249 links.
 - [Figma Developer Docs](https://developers.figma.com) - Figma's plugin, widget and REST APIs. [llms.txt](https://developers.figma.com/llms.txt), 16 KB, 96 links, [llms-full.txt](https://developers.figma.com/llms-full.txt).
 - [Framer](https://www.framer.com) - A website builder with a design canvas. [llms.txt](https://www.framer.com/llms.txt), 10 KB, 61 links.
 - [HubSpot Developer Docs](https://developers.hubspot.com/docs) - HubSpot's CRM APIs, apps and CMS development. [llms.txt](https://developers.hubspot.com/docs/llms.txt), 17 KB, 84 links, [llms-full.txt](https://developers.hubspot.com/docs/llms-full.txt).
 - [llms.txt proposal](https://llmstxt.org) - The proposal that defines the llms.txt format. [llms.txt](https://llmstxt.org/llms.txt), 632 bytes, 3 links.
-- [Malta Kings](https://www.maltakings.com) - Discovery platform and interactive map of Malta and Gozo businesses, stays, events, and marketplace items. [llms.txt](https://www.maltakings.com/llms.txt), [llms-full.txt](https://www.maltakings.com/llms-full.txt).
+- [Malta Kings](https://www.maltakings.com) - Discovery platform and interactive map of Malta and Gozo businesses, stays, events, and marketplace items. [llms.txt](https://www.maltakings.com/llms.txt), 10 KB, 61 links, [llms-full.txt](https://www.maltakings.com/llms-full.txt).
 - [Sanity](https://www.sanity.io) - A structured content backend with an editing studio. [llms.txt](https://www.sanity.io/llms.txt), 38 KB, 179 links.
 - [Webflow Developer Docs](https://developers.webflow.com) - Webflow's data API, apps and code components. [llms.txt](https://developers.webflow.com/llms.txt), 7 KB, 68 links, [llms-full.txt](https://developers.webflow.com/llms-full.txt).
 - [Yoast SEO](https://yoast.com) - An SEO plugin for WordPress and Shopify. [llms.txt](https://yoast.com/llms.txt), 8 KB, 62 links.

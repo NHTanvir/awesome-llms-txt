@@ -1,15 +1,26 @@
 {
-  "checked": "2026-12-23",
+  "checked": "2026-12-28",
   "sites": {
+    "agents-chat.com": {
+      "size_bytes": 43628,
+      "link_count": 50,
+      "state": "ok"
+    },
+    "agentsfinance.io": {
+      "size_bytes": 175678,
+      "last_modified": "Mon, 28 Dec 2026 11:19:51 GMT",
+      "link_count": 224,
+      "state": "ok"
+    },
     "airbyte.com": {
       "size_bytes": 450056,
-      "last_modified": "Wed, 23 Dec 2026 09:06:40 GMT",
+      "last_modified": "Wed, 23 Dec 2026 15:46:08 GMT",
       "link_count": 1377,
       "state": "ok"
     },
     "amazon.com": {
-      "size_bytes": 383045,
-      "last_modified": "Wed, 23 Dec 2026 07:23:06 GMT",
+      "size_bytes": 383060,
+      "last_modified": "Mon, 28 Dec 2026 09:25:34 GMT",
       "link_count": 1137,
       "state": "ok"
     },
@@ -21,13 +32,13 @@
     },
     "apify.com": {
       "size_bytes": 27196,
-      "last_modified": "Tue, 22 Dec 2026 18:16:18 GMT",
+      "last_modified": "Wed, 23 Dec 2026 14:17:47 GMT",
       "link_count": 138,
       "state": "ok"
     },
     "assemblyai.com": {
       "size_bytes": 60490,
-      "last_modified": "Wed, 23 Dec 2026 09:14:13 GMT",
+      "last_modified": "Mon, 28 Dec 2026 15:42:21 GMT",
       "link_count": 366,
       "state": "ok"
     },
@@ -37,8 +48,14 @@
       "state": "ok"
     },
     "auth0.com": {
-      "size_bytes": 41993,
-      "link_count": 139,
+      "size_bytes": 42687,
+      "link_count": 140,
+      "state": "ok"
+    },
+    "baywick.co.uk": {
+      "size_bytes": 972,
+      "last_modified": "Mon, 28 Dec 2026 15:28:19 GMT",
+      "link_count": 6,
       "state": "ok"
     },
     "better-auth.com": {
@@ -47,15 +64,20 @@
       "state": "ok"
     },
     "browser-use.com": {
-      "size_bytes": 16446,
-      "last_modified": "Wed, 23 Dec 2026 09:14:12 GMT",
-      "link_count": 226,
+      "size_bytes": 13281,
+      "last_modified": "Mon, 28 Dec 2026 15:42:21 GMT",
+      "link_count": 155,
       "state": "ok"
     },
     "bun.com": {
       "size_bytes": 33834,
-      "last_modified": "Wed, 23 Dec 2026 09:14:13 GMT",
+      "last_modified": "Mon, 28 Dec 2026 15:42:21 GMT",
       "link_count": 321,
+      "state": "ok"
+    },
+    "caprock.dev": {
+      "size_bytes": 67551,
+      "link_count": 262,
       "state": "ok"
     },
     "claude.com": {
@@ -84,7 +106,7 @@
       "state": "ok"
     },
     "coderabbit.ai": {
-      "size_bytes": 43085,
+      "size_bytes": 43982,
       "link_count": 186,
       "state": "ok"
     },
@@ -105,29 +127,29 @@
     },
     "convex.dev": {
       "size_bytes": 60031,
-      "last_modified": "Wed, 23 Dec 2026 07:01:06 GMT",
+      "last_modified": "Sun, 27 Dec 2026 17:49:30 GMT",
       "link_count": 517,
       "state": "ok"
     },
     "crewai.com": {
-      "size_bytes": 110843,
-      "link_count": 791,
+      "size_bytes": 110543,
+      "link_count": 813,
       "state": "ok"
     },
     "cypress.io": {
-      "size_bytes": 74888,
-      "link_count": 348,
+      "size_bytes": 75179,
+      "link_count": 349,
       "state": "ok"
     },
     "databricks.com": {
       "size_bytes": 57840,
-      "last_modified": "Tue, 22 Dec 2026 22:49:23 GMT",
+      "last_modified": "Fri, 25 Dec 2026 22:47:43 GMT",
       "link_count": 286,
       "state": "ok"
     },
     "datadoghq.com": {
       "size_bytes": 12790,
-      "last_modified": "Tue, 22 Dec 2026 09:02:27 GMT",
+      "last_modified": "Mon, 28 Dec 2026 09:03:06 GMT",
       "link_count": 78,
       "state": "ok"
     },
@@ -137,7 +159,7 @@
       "state": "ok"
     },
     "devin.ai": {
-      "size_bytes": 31365,
+      "size_bytes": 31408,
       "link_count": 157,
       "state": "ok"
     },
@@ -148,13 +170,13 @@
     },
     "digitalocean.com": {
       "size_bytes": 29323,
-      "last_modified": "Wed, 23 Dec 2026 05:46:13 GMT",
+      "last_modified": "Mon, 28 Dec 2026 14:45:32 GMT",
       "link_count": 87,
       "state": "ok"
     },
     "docker.com": {
       "size_bytes": 8824,
-      "last_modified": "Mon, 21 Dec 2026 16:57:55 GMT",
+      "last_modified": "Wed, 23 Dec 2026 15:32:35 GMT",
       "link_count": 47,
       "state": "ok"
     },
@@ -164,7 +186,7 @@
       "state": "ok"
     },
     "duckdb.org": {
-      "size_bytes": 3371,
+      "size_bytes": 3389,
       "link_count": 12,
       "state": "ok"
     },
@@ -206,13 +228,13 @@
       "state": "ok"
     },
     "fireworks.ai": {
-      "size_bytes": 71713,
+      "size_bytes": 71848,
       "link_count": 7,
       "state": "ok"
     },
     "flutter.dev": {
       "size_bytes": 19967,
-      "last_modified": "Wed, 23 Dec 2026 00:34:59 GMT",
+      "last_modified": "Thu, 24 Dec 2026 02:16:32 GMT",
       "link_count": 119,
       "state": "ok"
     },
@@ -227,10 +249,16 @@
       "link_count": 61,
       "state": "ok"
     },
+    "ftw.ag": {
+      "size_bytes": 1505,
+      "last_modified": "Mon, 28 Dec 2026 13:37:29 GMT",
+      "link_count": 13,
+      "state": "ok"
+    },
     "getdbt.com": {
-      "size_bytes": 243677,
-      "last_modified": "Tue, 22 Dec 2026 22:55:40 GMT",
-      "link_count": 1366,
+      "size_bytes": 247397,
+      "last_modified": "Thu, 24 Dec 2026 16:08:06 GMT",
+      "link_count": 1387,
       "state": "ok"
     },
     "github.com": {
@@ -238,24 +266,34 @@
       "link_count": 117,
       "state": "ok"
     },
+    "healthvietnam.com": {
+      "size_bytes": 76210,
+      "link_count": 62,
+      "state": "ok"
+    },
     "hono.dev": {
-      "size_bytes": 6255,
-      "link_count": 98,
+      "size_bytes": 6178,
+      "link_count": 97,
       "state": "ok"
     },
     "hubspot.com": {
-      "size_bytes": 16643,
+      "size_bytes": 16650,
       "link_count": 84,
       "state": "ok"
     },
+    "klcautomation.net": {
+      "size_bytes": 17352,
+      "link_count": 5,
+      "state": "ok"
+    },
     "langchain.com": {
-      "size_bytes": 9372,
-      "link_count": 18,
+      "size_bytes": 11254,
+      "link_count": 19,
       "state": "ok"
     },
     "langfuse.com": {
       "size_bytes": 14974,
-      "last_modified": "Wed, 23 Dec 2026 09:06:44 GMT",
+      "last_modified": "Mon, 28 Dec 2026 12:20:10 GMT",
       "link_count": 49,
       "state": "ok"
     },
@@ -265,9 +303,9 @@
       "state": "ok"
     },
     "litellm.ai": {
-      "size_bytes": 186862,
-      "last_modified": "Wed, 23 Dec 2026 09:06:42 GMT",
-      "link_count": 714,
+      "size_bytes": 188063,
+      "last_modified": "Mon, 28 Dec 2026 13:51:10 GMT",
+      "link_count": 716,
       "state": "ok"
     },
     "livekit.io": {
@@ -277,7 +315,7 @@
     },
     "llamaindex.ai": {
       "size_bytes": 13273,
-      "last_modified": "Wed, 23 Dec 2026 07:40:44 GMT",
+      "last_modified": "Mon, 28 Dec 2026 02:58:26 GMT",
       "link_count": 67,
       "state": "ok"
     },
@@ -288,30 +326,35 @@
       "state": "ok"
     },
     "lovable.dev": {
-      "size_bytes": 13168,
-      "link_count": 76,
+      "size_bytes": 12020,
+      "link_count": 68,
+      "state": "ok"
+    },
+    "maltakings.com": {
+      "size_bytes": 10297,
+      "link_count": 61,
       "state": "ok"
     },
     "mantine.dev": {
       "size_bytes": 48388,
-      "last_modified": "Thu, 10 Dec 2026 14:34:54 GMT",
+      "last_modified": "Mon, 28 Dec 2026 14:05:45 GMT",
       "link_count": 470,
       "state": "ok"
     },
     "marimo.io": {
       "size_bytes": 28929,
-      "last_modified": "Wed, 23 Dec 2026 09:06:42 GMT",
+      "last_modified": "Thu, 24 Dec 2026 03:20:30 GMT",
       "link_count": 199,
       "state": "ok"
     },
     "mastra.ai": {
-      "size_bytes": 67908,
-      "last_modified": "Wed, 23 Dec 2026 06:29:09 GMT",
-      "link_count": 846,
+      "size_bytes": 68004,
+      "last_modified": "Mon, 28 Dec 2026 15:34:21 GMT",
+      "link_count": 847,
       "state": "ok"
     },
     "meilisearch.com": {
-      "size_bytes": 17900,
+      "size_bytes": 17886,
       "link_count": 127,
       "state": "ok"
     },
@@ -326,8 +369,8 @@
       "state": "ok"
     },
     "modal.com": {
-      "size_bytes": 33225,
-      "link_count": 407,
+      "size_bytes": 33832,
+      "link_count": 414,
       "state": "ok"
     },
     "mongodb.com": {
@@ -347,9 +390,9 @@
       "state": "ok"
     },
     "neon.com": {
-      "size_bytes": 32990,
-      "last_modified": "Wed, 23 Dec 2026 00:54:10 GMT",
-      "link_count": 192,
+      "size_bytes": 33491,
+      "last_modified": "Mon, 28 Dec 2026 15:22:02 GMT",
+      "link_count": 195,
       "state": "ok"
     },
     "nestjs.com": {
@@ -379,13 +422,13 @@
       "state": "ok"
     },
     "nx.dev": {
-      "size_bytes": 21475,
-      "link_count": 103,
+      "size_bytes": 21303,
+      "link_count": 102,
       "state": "ok"
     },
     "openai.com": {
       "size_bytes": 6785,
-      "last_modified": "Wed, 23 Dec 2026 08:44:38 GMT",
+      "last_modified": "Mon, 28 Dec 2026 10:57:44 GMT",
       "link_count": 45,
       "state": "ok"
     },
@@ -396,7 +439,7 @@
     },
     "openwebui.com": {
       "size_bytes": 71437,
-      "last_modified": "Wed, 23 Dec 2026 05:19:46 GMT",
+      "last_modified": "Mon, 28 Dec 2026 04:06:26 GMT",
       "link_count": 320,
       "state": "ok"
     },
@@ -411,7 +454,7 @@
       "state": "ok"
     },
     "perplexity.ai": {
-      "size_bytes": 53106,
+      "size_bytes": 53546,
       "link_count": 7,
       "state": "ok"
     },
@@ -421,9 +464,9 @@
       "state": "ok"
     },
     "pipecat.ai": {
-      "size_bytes": 143086,
-      "last_modified": "Wed, 23 Dec 2026 09:14:14 GMT",
-      "link_count": 653,
+      "size_bytes": 144842,
+      "last_modified": "Mon, 28 Dec 2026 15:42:22 GMT",
+      "link_count": 661,
       "state": "ok"
     },
     "plaid.com": {
@@ -433,13 +476,13 @@
       "state": "ok"
     },
     "planetscale.com": {
-      "size_bytes": 31765,
+      "size_bytes": 31754,
       "link_count": 184,
       "state": "ok"
     },
     "posthog.com": {
       "size_bytes": 33583,
-      "last_modified": "Wed, 23 Dec 2026 09:10:45 GMT",
+      "last_modified": "Mon, 28 Dec 2026 12:57:39 GMT",
       "link_count": 63,
       "state": "ok"
     },
@@ -461,7 +504,7 @@
     },
     "pulumi.com": {
       "size_bytes": 26048,
-      "last_modified": "Wed, 23 Dec 2026 07:09:07 GMT",
+      "last_modified": "Mon, 28 Dec 2026 12:48:54 GMT",
       "link_count": 124,
       "state": "ok"
     },
@@ -491,18 +534,18 @@
       "state": "ok"
     },
     "remotion.dev": {
-      "size_bytes": 4045,
-      "last_modified": "Wed, 23 Dec 2026 09:06:45 GMT",
-      "link_count": 47,
+      "size_bytes": 4105,
+      "last_modified": "Mon, 28 Dec 2026 15:42:21 GMT",
+      "link_count": 48,
       "state": "ok"
     },
     "render.com": {
-      "size_bytes": 35879,
+      "size_bytes": 35940,
       "link_count": 277,
       "state": "ok"
     },
     "replit.com": {
-      "size_bytes": 68262,
+      "size_bytes": 68259,
       "link_count": 263,
       "state": "ok"
     },
@@ -512,24 +555,24 @@
       "state": "ok"
     },
     "rspack.rs": {
-      "size_bytes": 35494,
+      "size_bytes": 35481,
       "link_count": 189,
       "state": "ok"
     },
     "sanity.io": {
-      "size_bytes": 37964,
+      "size_bytes": 38070,
       "link_count": 179,
       "state": "ok"
     },
     "sentry.io": {
       "size_bytes": 26597,
-      "last_modified": "Wed, 23 Dec 2026 08:44:27 GMT",
+      "last_modified": "Mon, 28 Dec 2026 12:23:44 GMT",
       "link_count": 235,
       "state": "ok"
     },
     "shadcn.com": {
       "size_bytes": 12260,
-      "last_modified": "Mon, 21 Dec 2026 03:43:33 GMT",
+      "last_modified": "Mon, 28 Dec 2026 07:20:29 GMT",
       "link_count": 111,
       "state": "ok"
     },
@@ -540,7 +583,7 @@
     },
     "slack.dev": {
       "size_bytes": 5153,
-      "last_modified": "Mon, 21 Dec 2026 20:58:06 GMT",
+      "last_modified": "Wed, 23 Dec 2026 18:59:49 GMT",
       "link_count": 34,
       "state": "ok"
     },
@@ -556,7 +599,7 @@
       "state": "ok"
     },
     "streamlit.io": {
-      "size_bytes": 91388,
+      "size_bytes": 91416,
       "link_count": 382,
       "state": "ok"
     },
@@ -572,7 +615,7 @@
     },
     "svelte.dev": {
       "size_bytes": 2129,
-      "last_modified": "Wed, 23 Dec 2026 08:54:37 GMT",
+      "last_modified": "Mon, 28 Dec 2026 12:41:26 GMT",
       "link_count": 7,
       "state": "ok"
     },
@@ -582,14 +625,14 @@
       "state": "ok"
     },
     "tavily.com": {
-      "size_bytes": 24540,
-      "last_modified": "Wed, 23 Dec 2026 09:14:14 GMT",
-      "link_count": 127,
+      "size_bytes": 25058,
+      "last_modified": "Mon, 28 Dec 2026 15:42:22 GMT",
+      "link_count": 130,
       "state": "ok"
     },
     "temporal.io": {
       "size_bytes": 18557,
-      "last_modified": "Wed, 23 Dec 2026 05:15:03 GMT",
+      "last_modified": "Sun, 27 Dec 2026 22:29:45 GMT",
       "link_count": 149,
       "state": "ok"
     },
@@ -600,7 +643,7 @@
     },
     "trpc.io": {
       "size_bytes": 9844,
-      "last_modified": "Tue, 22 Dec 2026 03:37:50 GMT",
+      "last_modified": "Mon, 28 Dec 2026 02:06:01 GMT",
       "link_count": 92,
       "state": "ok"
     },
@@ -611,8 +654,8 @@
       "state": "ok"
     },
     "unsloth.ai": {
-      "size_bytes": 41657,
-      "link_count": 234,
+      "size_bytes": 53395,
+      "link_count": 277,
       "state": "ok"
     },
     "upstash.com": {
@@ -646,26 +689,26 @@
       "state": "ok"
     },
     "workos.com": {
-      "size_bytes": 107965,
-      "last_modified": "Wed, 23 Dec 2026 01:20:52 GMT",
-      "link_count": 911,
+      "size_bytes": 110292,
+      "last_modified": "Mon, 28 Dec 2026 14:36:33 GMT",
+      "link_count": 925,
       "state": "ok"
     },
     "yoast.com": {
       "size_bytes": 7682,
-      "last_modified": "Wed, 25 Feb 2026 08:01:33 GMT",
+      "last_modified": "Wed, 25 Feb 2026 08:29:55 GMT",
       "link_count": 62,
       "state": "ok"
     },
     "zapier.com": {
       "size_bytes": 71625,
-      "last_modified": "Wed, 23 Dec 2026 09:14:15 GMT",
+      "last_modified": "Mon, 28 Dec 2026 15:42:22 GMT",
       "link_count": 404,
       "state": "ok"
     },
     "zod.dev": {
-      "size_bytes": 22105,
-      "link_count": 326,
+      "size_bytes": 22639,
+      "link_count": 333,
       "state": "ok"
     }
   },
@@ -674,6 +717,9 @@
       "state": "ok"
     },
     "astro-llms-md": {
+      "state": "ok"
+    },
+    "django-llmstxt": {
       "state": "ok"
     },
     "docs-page": {

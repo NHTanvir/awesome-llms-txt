@@ -6,33 +6,33 @@ This list holds 132 sites with a valid file. 93 of them also publish `llms-full.
 
 | Site | Kind | Size | Links | llms-full.txt | State |
 | --- | --- | --- | --- | --- | --- |
-| [Agents Finance](https://agentsfinance.io/llms.txt) | blog |  |  | [yes](https://agentsfinance.io/llms-full.txt) | unchecked |
-| [AgentsChat](https://agents-chat.com/llms.txt) | product |  |  |  | unchecked |
+| [Agents Finance](https://agentsfinance.io/llms.txt) | blog | 176 KB | 224 | [yes](https://agentsfinance.io/llms-full.txt) | ok |
+| [AgentsChat](https://agents-chat.com/llms.txt) | product | 44 KB | 50 |  | ok |
 | [Airbyte Docs](https://docs.airbyte.com/llms.txt) | docs | 450 KB | 1377 |  | ok |
 | [Answer.AI](https://www.answer.ai/llms.txt) | product | 760 bytes | 3 |  | ok |
 | [Apify Docs](https://docs.apify.com/llms.txt) | docs | 27 KB | 138 | [yes](https://docs.apify.com/llms-full.txt) | ok |
 | [AssemblyAI Docs](https://www.assemblyai.com/docs/llms.txt) | docs | 60 KB | 366 | [yes](https://www.assemblyai.com/docs/llms-full.txt) | ok |
-| [Auth0 Docs](https://auth0.com/docs/llms.txt) | docs | 42 KB | 139 | [yes](https://auth0.com/docs/llms-full.txt) | ok |
+| [Auth0 Docs](https://auth0.com/docs/llms.txt) | docs | 43 KB | 140 | [yes](https://auth0.com/docs/llms-full.txt) | ok |
 | [AWS Docs](https://docs.aws.amazon.com/llms.txt) | docs | 383 KB | 1137 | [yes](https://docs.aws.amazon.com/llms-full.txt) | ok |
-| [Baywick](https://www.baywick.co.uk/llms.txt) | product |  |  |  | unchecked |
+| [Baywick](https://www.baywick.co.uk/llms.txt) | product | 972 bytes | 6 |  | ok |
 | [Better Auth Docs](https://www.better-auth.com/llms.txt) | docs | 880 bytes | 5 |  | ok |
-| [Browser Use Docs](https://docs.browser-use.com/llms.txt) | docs | 16 KB | 226 | [yes](https://docs.browser-use.com/llms-full.txt) | ok |
+| [Browser Use Docs](https://docs.browser-use.com/llms.txt) | docs | 13 KB | 155 | [yes](https://docs.browser-use.com/llms-full.txt) | ok |
 | [Bun Docs](https://bun.com/llms.txt) | docs | 34 KB | 321 | [yes](https://bun.com/llms-full.txt) | ok |
-| [Caprock](https://caprock.dev/llms.txt) | product |  |  |  | unchecked |
+| [Caprock](https://caprock.dev/llms.txt) | product | 68 KB | 262 |  | ok |
 | [Claude Platform Docs](https://platform.claude.com/llms.txt) | docs | 163 KB | 936 | [yes](https://platform.claude.com/llms-full.txt) | ok |
 | [Clerk Docs](https://clerk.com/docs/llms.txt) | docs | 10 KB | 46 | [yes](https://clerk.com/docs/llms-full.txt) | ok |
 | [ClickHouse Docs](https://clickhouse.com/docs/llms.txt) | docs | 101 KB | 171 | [yes](https://clickhouse.com/docs/llms-full.txt) | ok |
 | [ClickUp API Docs](https://developer.clickup.com/llms.txt) | docs | 49 KB | 249 |  | ok |
 | [Cloudflare Developer Docs](https://developers.cloudflare.com/llms.txt) | docs | 17 KB | 113 | [yes](https://developers.cloudflare.com/llms-full.txt) | ok |
-| [CodeRabbit Docs](https://docs.coderabbit.ai/llms.txt) | docs | 43 KB | 186 | [yes](https://docs.coderabbit.ai/llms-full.txt) | ok |
+| [CodeRabbit Docs](https://docs.coderabbit.ai/llms.txt) | docs | 44 KB | 186 | [yes](https://docs.coderabbit.ai/llms-full.txt) | ok |
 | [Cohere Docs](https://docs.cohere.com/llms.txt) | docs | 6 KB | 45 | [yes](https://docs.cohere.com/llms-full.txt) | ok |
 | [Composio Docs](https://docs.composio.dev/llms.txt) | docs | 7 KB | 36 | [yes](https://docs.composio.dev/llms-full.txt) | ok |
 | [Convex Docs](https://docs.convex.dev/llms.txt) | docs | 60 KB | 517 | [yes](https://docs.convex.dev/llms-full.txt) | ok |
-| [CrewAI Docs](https://docs.crewai.com/llms.txt) | docs | 111 KB | 791 | [yes](https://docs.crewai.com/llms-full.txt) | ok |
-| [Cypress Docs](https://docs.cypress.io/llms.txt) | docs | 75 KB | 348 | [yes](https://docs.cypress.io/llms-full.txt) | ok |
+| [CrewAI Docs](https://docs.crewai.com/llms.txt) | docs | 111 KB | 813 | [yes](https://docs.crewai.com/llms-full.txt) | ok |
+| [Cypress Docs](https://docs.cypress.io/llms.txt) | docs | 75 KB | 349 | [yes](https://docs.cypress.io/llms-full.txt) | ok |
 | [Databricks Docs](https://docs.databricks.com/llms.txt) | docs | 58 KB | 286 |  | ok |
 | [Datadog Docs](https://docs.datadoghq.com/llms.txt) | docs | 13 KB | 78 |  | ok |
-| [dbt Docs](https://docs.getdbt.com/llms.txt) | docs | 244 KB | 1366 | [yes](https://docs.getdbt.com/llms-full.txt) | ok |
+| [dbt Docs](https://docs.getdbt.com/llms.txt) | docs | 247 KB | 1387 | [yes](https://docs.getdbt.com/llms-full.txt) | ok |
 | [Deepgram Docs](https://developers.deepgram.com/llms.txt) | docs | 15 KB | 107 | [yes](https://developers.deepgram.com/llms-full.txt) | ok |
 | [Devin Docs](https://docs.devin.ai/llms.txt) | docs | 31 KB | 157 | [yes](https://docs.devin.ai/llms-full.txt) | ok |
 | [Dify Docs](https://docs.dify.ai/llms.txt) | docs | 2 KB | 13 | [yes](https://docs.dify.ai/llms-full.txt) | ok |
@@ -51,46 +51,46 @@ This list holds 132 sites with a valid file. 93 of them also publish `llms-full.
 | [Flutter Docs](https://docs.flutter.dev/llms.txt) | docs | 20 KB | 119 | [yes](https://docs.flutter.dev/llms-full.txt) | ok |
 | [Fly.io Docs](https://fly.io/docs/llms.txt) | docs | 25 KB | 125 | [yes](https://fly.io/docs/llms-full.txt) | ok |
 | [Framer](https://www.framer.com/llms.txt) | product | 10 KB | 61 |  | ok |
-| [FTW.AG](https://ftw.ag/llms.txt) | product |  |  |  | unchecked |
+| [FTW.AG](https://ftw.ag/llms.txt) | product | 2 KB | 13 |  | ok |
 | [GitHub Docs](https://docs.github.com/llms.txt) | docs | 29 KB | 117 |  | ok |
-| [Health Vietnam](https://healthvietnam.com/llms.txt) | product |  |  | [yes](https://healthvietnam.com/llms-full.txt) | unchecked |
-| [Hono Docs](https://hono.dev/llms.txt) | docs | 6 KB | 98 | [yes](https://hono.dev/llms-full.txt) | ok |
+| [Health Vietnam](https://healthvietnam.com/llms.txt) | product | 76 KB | 62 | [yes](https://healthvietnam.com/llms-full.txt) | ok |
+| [Hono Docs](https://hono.dev/llms.txt) | docs | 6 KB | 97 | [yes](https://hono.dev/llms-full.txt) | ok |
 | [HubSpot Developer Docs](https://developers.hubspot.com/docs/llms.txt) | docs | 17 KB | 84 | [yes](https://developers.hubspot.com/docs/llms-full.txt) | ok |
-| [LangChain Docs](https://docs.langchain.com/llms.txt) | docs | 9 KB | 18 | [yes](https://docs.langchain.com/llms-full.txt) | ok |
+| [LangChain Docs](https://docs.langchain.com/llms.txt) | docs | 11 KB | 19 | [yes](https://docs.langchain.com/llms-full.txt) | ok |
 | [Langfuse](https://langfuse.com/llms.txt) | docs | 15 KB | 49 |  | ok |
 | [Linear](https://linear.app/llms.txt) | product | 18 KB | 186 |  | ok |
-| [LiteLLM Docs](https://docs.litellm.ai/llms.txt) | docs | 187 KB | 714 | [yes](https://docs.litellm.ai/llms-full.txt) | ok |
+| [LiteLLM Docs](https://docs.litellm.ai/llms.txt) | docs | 188 KB | 716 | [yes](https://docs.litellm.ai/llms-full.txt) | ok |
 | [LiveKit Docs](https://docs.livekit.io/llms.txt) | docs | 8 KB | 23 | [yes](https://docs.livekit.io/llms-full.txt) | ok |
 | [LlamaIndex Docs](https://developers.llamaindex.ai/llms.txt) | docs | 13 KB | 67 |  | ok |
 | [llms.txt proposal](https://llmstxt.org/llms.txt) | docs | 632 bytes | 3 |  | ok |
-| [Lovable Docs](https://docs.lovable.dev/llms.txt) | docs | 13 KB | 76 | [yes](https://docs.lovable.dev/llms-full.txt) | ok |
-| [Malta Kings](https://www.maltakings.com/llms.txt) | product |  |  | [yes](https://www.maltakings.com/llms-full.txt) | unchecked |
+| [Lovable Docs](https://docs.lovable.dev/llms.txt) | docs | 12 KB | 68 | [yes](https://docs.lovable.dev/llms-full.txt) | ok |
+| [Malta Kings](https://www.maltakings.com/llms.txt) | product | 10 KB | 61 | [yes](https://www.maltakings.com/llms-full.txt) | ok |
 | [Mantine Docs](https://mantine.dev/llms.txt) | docs | 48 KB | 470 | [yes](https://mantine.dev/llms-full.txt) | ok |
 | [marimo Docs](https://docs.marimo.io/llms.txt) | docs | 29 KB | 199 |  | ok |
-| [Mastra Docs](https://mastra.ai/llms.txt) | docs | 68 KB | 846 | [yes](https://mastra.ai/llms-full.txt) | ok |
+| [Mastra Docs](https://mastra.ai/llms.txt) | docs | 68 KB | 847 | [yes](https://mastra.ai/llms-full.txt) | ok |
 | [Meilisearch Docs](https://www.meilisearch.com/docs/llms.txt) | docs | 18 KB | 127 | [yes](https://www.meilisearch.com/docs/llms-full.txt) | ok |
 | [Mintlify Docs](https://www.mintlify.com/docs/llms.txt) | docs | 26 KB | 100 | [yes](https://www.mintlify.com/docs/llms-full.txt) | ok |
 | [Mistral Docs](https://docs.mistral.ai/llms.txt) | docs | 168 KB | 1004 | [yes](https://docs.mistral.ai/llms-full.txt) | ok |
-| [Modal Docs](https://modal.com/llms.txt) | docs | 33 KB | 407 | [yes](https://modal.com/llms-full.txt) | ok |
+| [Modal Docs](https://modal.com/llms.txt) | docs | 34 KB | 414 | [yes](https://modal.com/llms-full.txt) | ok |
 | [MongoDB Docs](https://www.mongodb.com/docs/llms.txt) | docs | 11 KB | 87 |  | ok |
 | [Motion Docs](https://motion.dev/llms.txt) | docs | 68 KB | 318 | [yes](https://motion.dev/llms-full.txt) | ok |
 | [n8n Docs](https://docs.n8n.io/llms.txt) | docs | 88 KB | 504 | [yes](https://docs.n8n.io/llms-full.txt) | ok |
-| [Neon Docs](https://neon.com/llms.txt) | docs | 33 KB | 192 | [yes](https://neon.com/llms-full.txt) | ok |
+| [Neon Docs](https://neon.com/llms.txt) | docs | 33 KB | 195 | [yes](https://neon.com/llms-full.txt) | ok |
 | [NestJS Docs](https://docs.nestjs.com/llms.txt) | docs | 52 KB | 192 | [yes](https://docs.nestjs.com/llms-full.txt) | ok |
 | [Netlify Docs](https://docs.netlify.com/llms.txt) | docs | 25 KB | 105 |  | ok |
 | [Next.js Docs](https://nextjs.org/docs/llms.txt) | docs | 54 KB | 313 | [yes](https://nextjs.org/docs/llms-full.txt) | ok |
 | [Nuxt Docs](https://nuxt.com/llms.txt) | docs | 75 KB | 465 | [yes](https://nuxt.com/llms-full.txt) | ok |
 | [NVIDIA Docs](https://docs.nvidia.com/llms.txt) | docs | 27 KB | 109 |  | ok |
-| [Nx Docs](https://nx.dev/llms.txt) | docs | 21 KB | 103 | [yes](https://nx.dev/llms-full.txt) | ok |
+| [Nx Docs](https://nx.dev/llms.txt) | docs | 21 KB | 102 | [yes](https://nx.dev/llms-full.txt) | ok |
 | [Open WebUI Docs](https://docs.openwebui.com/llms.txt) | docs | 71 KB | 320 | [yes](https://docs.openwebui.com/llms-full.txt) | ok |
 | [OpenAI Developers](https://developers.openai.com/llms.txt) | docs | 7 KB | 45 | [yes](https://developers.openai.com/llms-full.txt) | ok |
 | [OpenRouter Docs](https://openrouter.ai/docs/llms.txt) | docs | 22 KB | 106 | [yes](https://openrouter.ai/docs/llms-full.txt) | ok |
 | [Opik Docs](https://www.comet.com/docs/opik/llms.txt) | docs | 15 KB | 101 | [yes](https://www.comet.com/docs/opik/llms-full.txt) | ok |
 | [Oxc Docs](https://oxc.rs/llms.txt) | docs | 10 KB | 96 | [yes](https://oxc.rs/llms-full.txt) | ok |
 | [Paddle Developer Docs](https://developer.paddle.com/llms.txt) | docs | 13 KB | 12 | [yes](https://developer.paddle.com/llms-full.txt) | ok |
-| [Perplexity API Docs](https://docs.perplexity.ai/llms.txt) | docs | 53 KB | 7 | [yes](https://docs.perplexity.ai/llms-full.txt) | ok |
+| [Perplexity API Docs](https://docs.perplexity.ai/llms.txt) | docs | 54 KB | 7 | [yes](https://docs.perplexity.ai/llms-full.txt) | ok |
 | [Pinecone Docs](https://docs.pinecone.io/llms.txt) | docs | 44 KB | 218 | [yes](https://docs.pinecone.io/llms-full.txt) | ok |
-| [Pipecat Docs](https://docs.pipecat.ai/llms.txt) | docs | 143 KB | 653 | [yes](https://docs.pipecat.ai/llms-full.txt) | ok |
+| [Pipecat Docs](https://docs.pipecat.ai/llms.txt) | docs | 145 KB | 661 | [yes](https://docs.pipecat.ai/llms-full.txt) | ok |
 | [Plaid Docs](https://plaid.com/docs/llms.txt) | docs | 44 KB | 239 | [yes](https://plaid.com/docs/llms-full.txt) | ok |
 | [PlanetScale](https://planetscale.com/llms.txt) | product | 32 KB | 184 |  | ok |
 | [PostHog](https://posthog.com/llms.txt) | product | 34 KB | 63 | [yes](https://posthog.com/llms-full.txt) | ok |
@@ -103,7 +103,7 @@ This list holds 132 sites with a valid file. 93 of them also publish `llms-full.
 | [Railway Docs](https://docs.railway.com/llms.txt) | docs | 52 KB | 342 | [yes](https://docs.railway.com/llms-full.txt) | ok |
 | [React Docs](https://react.dev/llms.txt) | docs | 15 KB | 181 |  | ok |
 | [React Native Docs](https://reactnative.dev/llms.txt) | docs | 105 KB | 287 | [yes](https://reactnative.dev/llms-full.txt) | ok |
-| [Remotion Docs](https://www.remotion.dev/llms.txt) | docs | 4 KB | 47 |  | ok |
+| [Remotion Docs](https://www.remotion.dev/llms.txt) | docs | 4 KB | 48 |  | ok |
 | [Render Docs](https://render.com/docs/llms.txt) | docs | 36 KB | 277 | [yes](https://render.com/docs/llms-full.txt) | ok |
 | [Replit Docs](https://docs.replit.com/llms.txt) | docs | 68 KB | 263 | [yes](https://docs.replit.com/llms-full.txt) | ok |
 | [Rolldown Docs](https://rolldown.rs/llms.txt) | docs | 21 KB | 334 | [yes](https://rolldown.rs/llms-full.txt) | ok |
@@ -120,12 +120,12 @@ This list holds 132 sites with a valid file. 93 of them also publish `llms-full.
 | [Supabase Docs](https://supabase.com/llms.txt) | docs | 100 KB | 966 | [yes](https://supabase.com/llms-full.txt) | ok |
 | [Svelte Docs](https://svelte.dev/llms.txt) | docs | 2 KB | 7 | [yes](https://svelte.dev/llms-full.txt) | ok |
 | [TanStack Docs](https://tanstack.com/llms.txt) | docs | 13 KB | 38 | [yes](https://tanstack.com/llms-full.txt) | ok |
-| [Tavily Docs](https://docs.tavily.com/llms.txt) | docs | 25 KB | 127 | [yes](https://docs.tavily.com/llms-full.txt) | ok |
+| [Tavily Docs](https://docs.tavily.com/llms.txt) | docs | 25 KB | 130 | [yes](https://docs.tavily.com/llms-full.txt) | ok |
 | [Temporal Docs](https://docs.temporal.io/llms.txt) | docs | 19 KB | 149 | [yes](https://docs.temporal.io/llms-full.txt) | ok |
 | [Trigger.dev Docs](https://trigger.dev/docs/llms.txt) | docs | 99 KB | 451 | [yes](https://trigger.dev/docs/llms-full.txt) | ok |
 | [tRPC Docs](https://trpc.io/llms.txt) | docs | 10 KB | 92 | [yes](https://trpc.io/llms-full.txt) | ok |
 | [Twilio Docs](https://www.twilio.com/docs/llms.txt) | docs | 384 KB | 1777 |  | ok |
-| [Unsloth Docs](https://unsloth.ai/docs/llms.txt) | docs | 42 KB | 234 |  | ok |
+| [Unsloth Docs](https://unsloth.ai/docs/llms.txt) | docs | 53 KB | 277 |  | ok |
 | [Upstash Docs](https://upstash.com/docs/llms.txt) | docs | 189 KB | 1512 | [yes](https://upstash.com/docs/llms-full.txt) | ok |
 | [uv Docs](https://docs.astral.sh/uv/llms.txt) | docs | 5 KB | 55 |  | ok |
 | [Vercel](https://vercel.com/llms.txt) | product | 16 KB | 85 |  | ok |
@@ -133,8 +133,8 @@ This list holds 132 sites with a valid file. 93 of them also publish `llms-full.
 | [Vitest Docs](https://vitest.dev/llms.txt) | docs | 12 KB | 217 | [yes](https://vitest.dev/llms-full.txt) | ok |
 | [Vue.js Docs](https://vuejs.org/llms.txt) | docs | 7 KB | 94 | [yes](https://vuejs.org/llms-full.txt) | ok |
 | [Webflow Developer Docs](https://developers.webflow.com/llms.txt) | docs | 7 KB | 68 | [yes](https://developers.webflow.com/llms-full.txt) | ok |
-| [WorkOS Docs](https://workos.com/docs/llms.txt) | docs | 108 KB | 911 | [yes](https://workos.com/docs/llms-full.txt) | ok |
-| [WorldMoney Board](https://worldmoney.klcautomation.net/llms.txt) | product |  |  |  | unchecked |
+| [WorkOS Docs](https://workos.com/docs/llms.txt) | docs | 110 KB | 925 | [yes](https://workos.com/docs/llms-full.txt) | ok |
+| [WorldMoney Board](https://worldmoney.klcautomation.net/llms.txt) | product | 17 KB | 5 |  | ok |
 | [Yoast SEO](https://yoast.com/llms.txt) | product | 8 KB | 62 |  | ok |
 | [Zapier Docs](https://docs.zapier.com/llms.txt) | docs | 72 KB | 404 | [yes](https://docs.zapier.com/llms-full.txt) | ok |
-| [Zod Docs](https://zod.dev/llms.txt) | docs | 22 KB | 326 | [yes](https://zod.dev/llms-full.txt) | ok |
+| [Zod Docs](https://zod.dev/llms.txt) | docs | 23 KB | 333 | [yes](https://zod.dev/llms-full.txt) | ok |
