@@ -1,0 +1,8 @@
+name = "Agents Finance"
+site = "https://agentsfinance.io"
+llms_txt_url = "https://agentsfinance.io/llms.txt"
+llms_full_txt_url = "https://agentsfinance.io/llms-full.txt"
+category = "work-apps"
+kind = "blog"
+blurb = "Bilingual (English and Spanish) directory of real use cases, guides and templates on AI agents in accounting, finance and ERPs."
+maintainer = false
