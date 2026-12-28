@@ -1,0 +1,7 @@
+name = "Staila"
+site = "https://staila.app"
+llms_txt_url = "https://staila.app/llms.txt"
+category = "work-apps"
+kind = "product"
+blurb = "Checks how often ChatGPT, Gemini and Claude name a brand, with free checkers and guides on AI search."
+maintainer = false
