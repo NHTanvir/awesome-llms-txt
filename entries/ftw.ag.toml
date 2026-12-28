@@ -1,0 +1,8 @@
+name = "FTW.AG"
+site = "https://ftw.ag"
+llms_txt_url = "https://ftw.ag/llms.txt"
+llms_full_txt_url = ""
+category = "ai-agents"
+kind = "product"
+blurb = "Wallet-signed settlement on Sui testnet for unique assets, with a 33-tool MCP server for agents."
+maintainer = false
