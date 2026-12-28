@@ -1,7 +1,23 @@
 {
   "checked": "2026-12-23",
-  "count": 129,
+  "count": 132,
   "sites": [
+    {
+      "domain": "agentsfinance.io",
+      "name": "Agents Finance",
+      "site": "https://agentsfinance.io",
+      "llms_txt_url": "https://agentsfinance.io/llms.txt",
+      "llms_full_txt_url": "https://agentsfinance.io/llms-full.txt",
+      "category": "work-apps",
+      "kind": "blog",
+      "health": "unchecked",
+      "size_bytes": null,
+      "link_count": null,
+      "last_modified": null,
+      "checked": "2026-12-23",
+      "maintainer": false,
+      "blurb": "Bilingual (English and Spanish) directory of real use cases, guides and templates on AI agents in accounting, finance and ERPs."
+    },
     {
       "domain": "agents-chat.com",
       "name": "AgentsChat",
@@ -707,6 +723,22 @@
       "blurb": "A website builder with a design canvas."
     },
     {
+      "domain": "ftw.ag",
+      "name": "FTW.AG",
+      "site": "https://ftw.ag",
+      "llms_txt_url": "https://ftw.ag/llms.txt",
+      "llms_full_txt_url": null,
+      "category": "ai-agents",
+      "kind": "product",
+      "health": "unchecked",
+      "size_bytes": null,
+      "link_count": null,
+      "last_modified": null,
+      "checked": "2026-12-23",
+      "maintainer": false,
+      "blurb": "Wallet-signed settlement on Sui testnet for unique assets, with a 33-tool MCP server for agents."
+    },
+    {
       "domain": "github.com",
       "name": "GitHub Docs",
       "site": "https://docs.github.com",
@@ -897,6 +929,22 @@
       "checked": "2026-12-23",
       "maintainer": false,
       "blurb": "Building web apps from plain-language descriptions."
+    },
+    {
+      "domain": "maltakings.com",
+      "name": "Malta Kings",
+      "site": "https://www.maltakings.com",
+      "llms_txt_url": "https://www.maltakings.com/llms.txt",
+      "llms_full_txt_url": "https://www.maltakings.com/llms-full.txt",
+      "category": "work-apps",
+      "kind": "product",
+      "health": "unchecked",
+      "size_bytes": null,
+      "link_count": null,
+      "last_modified": null,
+      "checked": "2026-12-23",
+      "maintainer": false,
+      "blurb": "Discovery platform and interactive map of Malta and Gozo businesses, stays, events, and marketplace items."
     },
     {
       "domain": "mantine.dev",

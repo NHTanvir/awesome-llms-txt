@@ -29,6 +29,7 @@ Each link below goes straight to a site's llms.txt file. For size, link count, h
 - [CrewAI Docs](https://docs.crewai.com/llms.txt): Crews, flows and tools for multi-agent apps in Python.
 - [Dify Docs](https://docs.dify.ai/llms.txt): An open-source platform for AI workflows and chat apps.
 - [Firecrawl Docs](https://docs.firecrawl.dev/llms.txt): Web search, scraping and crawling APIs that return clean text.
+- [FTW.AG](https://ftw.ag/llms.txt): Wallet-signed settlement on Sui testnet for unique assets, with a 33-tool MCP server for agents.
 - [Health Vietnam](https://healthvietnam.com/llms.txt): 15-locale health directory with 60 browser-private calculators, 52 quizzes, 134,700+ facilities, and a 12-tool read-only Remote MCP server.
 - [LangChain Docs](https://docs.langchain.com/llms.txt): LangChain, LangGraph and LangSmith.
 - [Langfuse](https://langfuse.com/llms.txt): Open-source tracing, evaluation and prompt management for language model apps.
@@ -152,12 +153,14 @@ Each link below goes straight to a site's llms.txt file. For size, link count, h
 
 ## Content and Work Apps
 
+- [Agents Finance](https://agentsfinance.io/llms.txt): Bilingual (English and Spanish) directory of real use cases, guides and templates on AI agents in accounting, finance and ERPs.
 - [Answer.AI](https://www.answer.ai/llms.txt): The AI research and development lab behind the llms.txt proposal.
 - [ClickUp API Docs](https://developer.clickup.com/llms.txt): The ClickUp API for tasks, documents and webhooks.
 - [Figma Developer Docs](https://developers.figma.com/llms.txt): Figma's plugin, widget and REST APIs.
 - [Framer](https://www.framer.com/llms.txt): A website builder with a design canvas.
 - [HubSpot Developer Docs](https://developers.hubspot.com/docs/llms.txt): HubSpot's CRM APIs, apps and CMS development.
 - [llms.txt proposal](https://llmstxt.org/llms.txt): The proposal that defines the llms.txt format.
+- [Malta Kings](https://www.maltakings.com/llms.txt): Discovery platform and interactive map of Malta and Gozo businesses, stays, events, and marketplace items.
 - [Sanity](https://www.sanity.io/llms.txt): A structured content backend with an editing studio.
 - [Webflow Developer Docs](https://developers.webflow.com/llms.txt): Webflow's data API, apps and code components.
 - [Yoast SEO](https://yoast.com/llms.txt): An SEO plugin for WordPress and Shopify.

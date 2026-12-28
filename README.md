@@ -14,7 +14,7 @@ An `llms.txt` file is a short Markdown page that tells an AI agent what a site c
 
 One entry per domain. No fork? Use the "Add a site" issue form. AI agents: read [AGENTS.md](AGENTS.md).
 
-**129 sites and 28 tools**. On 2026-12-23, 124 of the files were fetched and valid.
+**132 sites and 28 tools**. On 2026-12-23, 124 of the files were fetched and valid.
 
 ## Contents
 
@@ -62,6 +62,7 @@ Frameworks for agents, tools they call, and ways to test and trace them.
 - [CrewAI Docs](https://docs.crewai.com) - Crews, flows and tools for multi-agent apps in Python. [llms.txt](https://docs.crewai.com/llms.txt), 111 KB, 791 links, [llms-full.txt](https://docs.crewai.com/llms-full.txt).
 - [Dify Docs](https://docs.dify.ai) - An open-source platform for AI workflows and chat apps. [llms.txt](https://docs.dify.ai/llms.txt), 2 KB, 13 links, [llms-full.txt](https://docs.dify.ai/llms-full.txt).
 - [Firecrawl Docs](https://docs.firecrawl.dev) - Web search, scraping and crawling APIs that return clean text. [llms.txt](https://docs.firecrawl.dev/llms.txt), 4 KB, 28 links, [llms-full.txt](https://docs.firecrawl.dev/llms-full.txt).
+- [FTW.AG](https://ftw.ag) - Wallet-signed settlement on Sui testnet for unique assets, with a 33-tool MCP server for agents. [llms.txt](https://ftw.ag/llms.txt).
 - [Health Vietnam](https://healthvietnam.com) - 15-locale health directory with 60 browser-private calculators, 52 quizzes, 134,700+ facilities, and a 12-tool read-only Remote MCP server. [llms.txt](https://healthvietnam.com/llms.txt), [llms-full.txt](https://healthvietnam.com/llms-full.txt).
 - [LangChain Docs](https://docs.langchain.com) - LangChain, LangGraph and LangSmith. [llms.txt](https://docs.langchain.com/llms.txt), 9 KB, 18 links, [llms-full.txt](https://docs.langchain.com/llms-full.txt).
 - [Langfuse](https://langfuse.com) - Open-source tracing, evaluation and prompt management for language model apps. [llms.txt](https://langfuse.com/llms.txt), 15 KB, 49 links.
@@ -201,12 +202,14 @@ APIs that an app calls to charge, identify or reach its users.
 
 Content systems, website builders and team apps, and the llms.txt project itself.
 
+- [Agents Finance](https://agentsfinance.io) - Bilingual (English and Spanish) directory of real use cases, guides and templates on AI agents in accounting, finance and ERPs. [llms.txt](https://agentsfinance.io/llms.txt), [llms-full.txt](https://agentsfinance.io/llms-full.txt).
 - [Answer.AI](https://www.answer.ai) - The AI research and development lab behind the llms.txt proposal. [llms.txt](https://www.answer.ai/llms.txt), 760 bytes, 3 links.
 - [ClickUp API Docs](https://developer.clickup.com) - The ClickUp API for tasks, documents and webhooks. [llms.txt](https://developer.clickup.com/llms.txt), 49 KB, 249 links.
 - [Figma Developer Docs](https://developers.figma.com) - Figma's plugin, widget and REST APIs. [llms.txt](https://developers.figma.com/llms.txt), 16 KB, 96 links, [llms-full.txt](https://developers.figma.com/llms-full.txt).
 - [Framer](https://www.framer.com) - A website builder with a design canvas. [llms.txt](https://www.framer.com/llms.txt), 10 KB, 61 links.
 - [HubSpot Developer Docs](https://developers.hubspot.com/docs) - HubSpot's CRM APIs, apps and CMS development. [llms.txt](https://developers.hubspot.com/docs/llms.txt), 17 KB, 84 links, [llms-full.txt](https://developers.hubspot.com/docs/llms-full.txt).
 - [llms.txt proposal](https://llmstxt.org) - The proposal that defines the llms.txt format. [llms.txt](https://llmstxt.org/llms.txt), 632 bytes, 3 links.
+- [Malta Kings](https://www.maltakings.com) - Discovery platform and interactive map of Malta and Gozo businesses, stays, events, and marketplace items. [llms.txt](https://www.maltakings.com/llms.txt), [llms-full.txt](https://www.maltakings.com/llms-full.txt).
 - [Sanity](https://www.sanity.io) - A structured content backend with an editing studio. [llms.txt](https://www.sanity.io/llms.txt), 38 KB, 179 links.
 - [Webflow Developer Docs](https://developers.webflow.com) - Webflow's data API, apps and code components. [llms.txt](https://developers.webflow.com/llms.txt), 7 KB, 68 links, [llms-full.txt](https://developers.webflow.com/llms-full.txt).
 - [Yoast SEO](https://yoast.com) - An SEO plugin for WordPress and Shopify. [llms.txt](https://yoast.com/llms.txt), 8 KB, 62 links.
