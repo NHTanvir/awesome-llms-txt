@@ -1,0 +1,8 @@
+name = "Malta Kings"
+site = "https://www.maltakings.com"
+llms_txt_url = "https://www.maltakings.com/llms.txt"
+llms_full_txt_url = "https://www.maltakings.com/llms-full.txt"
+category = "work-apps"
+kind = "product"
+blurb = "Discovery platform and interactive map of Malta and Gozo businesses, stays, events, and marketplace items."
+maintainer = false
