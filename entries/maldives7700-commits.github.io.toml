@@ -1,0 +1,8 @@
+name = "Korea Public Events"
+site = "https://maldives7700-commits.github.io"
+llms_txt_url = "https://maldives7700-commits.github.io/llms.txt"
+llms_full_txt_url = "https://maldives7700-commits.github.io/llms-full.txt"
+category = "work-apps"
+kind = "product"
+blurb = "A daily-updated index of Korean public institution giveaway events with deadlines, prizes and verified answers."
+maintainer = false
