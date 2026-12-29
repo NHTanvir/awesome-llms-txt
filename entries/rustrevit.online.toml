@@ -1,0 +1,7 @@
+name = "RustRevit"
+site = "https://rustrevit.online/"
+llms_txt_url = "https://rustrevit.online/llms.txt"
+category = "ai-agents"
+kind = "tool"
+blurb = "Stand-alone Rust toolkit for .rvt: read/audit 2011–2027 (2026/2027 sources), convert to 2022/2024/2025, export GLB + properties, schedule check."
+maintainer = false
