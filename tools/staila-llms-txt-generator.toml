@@ -1,0 +1,5 @@
+name = "Staila llms.txt generator"
+url = "https://staila.app/llms-txt-generator"
+kind = "generator"
+open_source = false
+blurb = "Web page that builds an llms.txt file from a site's sitemap, page titles and descriptions."
