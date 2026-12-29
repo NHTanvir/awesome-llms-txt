@@ -1,0 +1,8 @@
+name = "Cloving"
+site = "https://cloving.ai"
+llms_txt_url = "https://cloving.ai/llms.txt"
+llms_full_txt_url = ""
+category = "coding-tools"
+kind = "product"
+blurb = "CLI and local service that runs the coding agent you already use through TypeScript workflows committed in the repository."
+maintainer = false
