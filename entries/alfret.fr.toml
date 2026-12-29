@@ -1,0 +1,8 @@
+name = "Alfret"
+site = "https://alfret.fr/"
+llms_txt_url = "https://alfret.fr/llms.txt"
+llms_full_txt_url = ""
+category = "work-apps"
+kind = "product"
+blurb = "Free email service that connects road freight forwarders and carriers in France and Europe."
+maintainer = false
