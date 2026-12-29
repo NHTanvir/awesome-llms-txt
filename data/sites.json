@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-28",
-  "count": 132,
+  "count": 135,
   "sites": [
     {
       "domain": "agentsfinance.io",
@@ -49,6 +49,22 @@
       "checked": "2026-12-28",
       "maintainer": false,
       "blurb": "Data pipelines and connectors between sources and warehouses."
+    },
+    {
+      "domain": "alfret.fr",
+      "name": "Alfret",
+      "site": "https://alfret.fr/",
+      "llms_txt_url": "https://alfret.fr/llms.txt",
+      "llms_full_txt_url": null,
+      "category": "work-apps",
+      "kind": "product",
+      "health": "unchecked",
+      "size_bytes": null,
+      "link_count": null,
+      "last_modified": null,
+      "checked": "2026-12-28",
+      "maintainer": false,
+      "blurb": "Free email service that connects road freight forwarders and carriers in France and Europe."
     },
     {
       "domain": "answer.ai",
@@ -289,6 +305,22 @@
       "checked": "2026-12-28",
       "maintainer": false,
       "blurb": "An index of llms.txt files, one for each Cloudflare developer product."
+    },
+    {
+      "domain": "cloving.ai",
+      "name": "Cloving",
+      "site": "https://cloving.ai",
+      "llms_txt_url": "https://cloving.ai/llms.txt",
+      "llms_full_txt_url": null,
+      "category": "coding-tools",
+      "kind": "product",
+      "health": "unchecked",
+      "size_bytes": null,
+      "link_count": null,
+      "last_modified": null,
+      "checked": "2026-12-28",
+      "maintainer": false,
+      "blurb": "CLI and local service that runs the coding agent you already use through TypeScript workflows committed in the repository."
     },
     {
       "domain": "coderabbit.ai",
@@ -1729,6 +1761,22 @@
       "checked": "2026-12-28",
       "maintainer": false,
       "blurb": "A cloud data warehouse, data sharing and data apps."
+    },
+    {
+      "domain": "staila.app",
+      "name": "Staila",
+      "site": "https://staila.app",
+      "llms_txt_url": "https://staila.app/llms.txt",
+      "llms_full_txt_url": null,
+      "category": "work-apps",
+      "kind": "product",
+      "health": "unchecked",
+      "size_bytes": null,
+      "link_count": null,
+      "last_modified": null,
+      "checked": "2026-12-28",
+      "maintainer": false,
+      "blurb": "Checks how often ChatGPT, Gemini and Claude name a brand, with free checkers and guides on AI search."
     },
     {
       "domain": "storybook.js.org",

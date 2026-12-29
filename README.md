@@ -14,7 +14,7 @@ An `llms.txt` file is a short Markdown page that tells an AI agent what a site c
 
 One entry per domain. No fork? Use the "Add a site" issue form. AI agents: read [AGENTS.md](AGENTS.md).
 
-**132 sites and 28 tools**. On 2026-12-28, 132 of the files were fetched and valid.
+**135 sites and 29 tools**. On 2026-12-28, 132 of the files were fetched and valid.
 
 ## Contents
 
@@ -83,6 +83,7 @@ Frameworks for agents, tools they call, and ways to test and trace them.
 Coding agents, repositories, monitoring, testing and docs platforms.
 
 - [Caprock](https://caprock.dev) - A free, open-source desktop app for macOS, Windows and Linux that puts your coding agents in one window. [llms.txt](https://caprock.dev/llms.txt), 68 KB, 262 links.
+- [Cloving](https://cloving.ai) - CLI and local service that runs the coding agent you already use through TypeScript workflows committed in the repository. [llms.txt](https://cloving.ai/llms.txt).
 - [CodeRabbit Docs](https://docs.coderabbit.ai) - Automated code review in pull requests, the editor and the terminal. [llms.txt](https://docs.coderabbit.ai/llms.txt), 44 KB, 186 links, [llms-full.txt](https://docs.coderabbit.ai/llms-full.txt).
 - [Cypress Docs](https://docs.cypress.io) - End-to-end and component tests for web applications. [llms.txt](https://docs.cypress.io/llms.txt), 75 KB, 349 links, [llms-full.txt](https://docs.cypress.io/llms-full.txt).
 - [Datadog Docs](https://docs.datadoghq.com) - Infrastructure, application, log and security monitoring. [llms.txt](https://docs.datadoghq.com/llms.txt), 13 KB, 78 links.
@@ -203,6 +204,7 @@ APIs that an app calls to charge, identify or reach its users.
 Content systems, website builders and team apps, and the llms.txt project itself.
 
 - [Agents Finance](https://agentsfinance.io) - Bilingual (English and Spanish) directory of real use cases, guides and templates on AI agents in accounting, finance and ERPs. [llms.txt](https://agentsfinance.io/llms.txt), 176 KB, 224 links, [llms-full.txt](https://agentsfinance.io/llms-full.txt).
+- [Alfret](https://alfret.fr/) - Free email service that connects road freight forwarders and carriers in France and Europe. [llms.txt](https://alfret.fr/llms.txt).
 - [Answer.AI](https://www.answer.ai) - The AI research and development lab behind the llms.txt proposal. [llms.txt](https://www.answer.ai/llms.txt), 760 bytes, 3 links.
 - [ClickUp API Docs](https://developer.clickup.com) - The ClickUp API for tasks, documents and webhooks. [llms.txt](https://developer.clickup.com/llms.txt), 49 KB, 249 links.
 - [Figma Developer Docs](https://developers.figma.com) - Figma's plugin, widget and REST APIs. [llms.txt](https://developers.figma.com/llms.txt), 16 KB, 96 links, [llms-full.txt](https://developers.figma.com/llms-full.txt).
@@ -211,6 +213,7 @@ Content systems, website builders and team apps, and the llms.txt project itself
 - [llms.txt proposal](https://llmstxt.org) - The proposal that defines the llms.txt format. [llms.txt](https://llmstxt.org/llms.txt), 632 bytes, 3 links.
 - [Malta Kings](https://www.maltakings.com) - Discovery platform and interactive map of Malta and Gozo businesses, stays, events, and marketplace items. [llms.txt](https://www.maltakings.com/llms.txt), 10 KB, 61 links, [llms-full.txt](https://www.maltakings.com/llms-full.txt).
 - [Sanity](https://www.sanity.io) - A structured content backend with an editing studio. [llms.txt](https://www.sanity.io/llms.txt), 38 KB, 179 links.
+- [Staila](https://staila.app) - Checks how often ChatGPT, Gemini and Claude name a brand, with free checkers and guides on AI search. [llms.txt](https://staila.app/llms.txt).
 - [Webflow Developer Docs](https://developers.webflow.com) - Webflow's data API, apps and code components. [llms.txt](https://developers.webflow.com/llms.txt), 7 KB, 68 links, [llms-full.txt](https://developers.webflow.com/llms-full.txt).
 - [Yoast SEO](https://yoast.com) - An SEO plugin for WordPress and Shopify. [llms.txt](https://yoast.com/llms.txt), 8 KB, 62 links.
 - [Zapier Docs](https://docs.zapier.com) - Building Zapier integrations, embedding Zapier, and its SDK and MCP server. [llms.txt](https://docs.zapier.com/llms.txt), 72 KB, 404 links, [llms-full.txt](https://docs.zapier.com/llms-full.txt).
@@ -231,6 +234,7 @@ Content systems, website builders and team apps, and the llms.txt project itself
 - [Nuxt LLMs](https://github.com/nuxt-content/nuxt-llms) - Nuxt module that builds /llms.txt, with sections you set in the config. Open source.
 - [OpenGSO](https://github.com/sherwinvishesh/OpenGSO) - Scores a site for agents and writes Markdown pages, robots.txt, llms.txt and a sitemap. Open source.
 - [ReadMe](https://docs.readme.com/main/docs/llmstxt) - Docs platform with an llms.txt file for each developer hub. Closed source.
+- [Staila llms.txt generator](https://staila.app/llms-txt-generator) - Web page that builds an llms.txt file from a site's sitemap, page titles and descriptions. Closed source.
 - [starlight-llms-txt](https://github.com/delucis/starlight-llms-txt) - Plugin that adds llms.txt files to a Starlight docs site. Open source.
 - [Ultralytics MkDocs plugin](https://github.com/ultralytics/mkdocs) - MkDocs plugin for SEO data and social cards that can also write llms.txt. Open source.
 - [vitepress-plugin-llms](https://github.com/okineadev/vitepress-plugin-llms) - VitePress plugin that writes llms.txt files and Markdown pages for a docs site. Open source.
