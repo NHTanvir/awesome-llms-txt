@@ -1,0 +1,5 @@
+name = "Verpeak llms.txt Generator"
+url = "https://verpeak.com/tools/llms-txt-generator"
+kind = "generator"
+open_source = false
+blurb = "No-login web tool that generates an llms.txt file from a website's sitemap and key pages."
