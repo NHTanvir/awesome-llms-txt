@@ -1,0 +1,7 @@
+name = "ChargebackDesk"
+site = "https://thechargebackdesk.com"
+llms_txt_url = "https://thechargebackdesk.com/llms.txt"
+llms_full_txt_url = "https://thechargebackdesk.com/llms-full.txt"
+category = "services"
+kind = "product"
+blurb = "Stripe chargeback and dispute response builder, card reason-code library, and remote MCP server documentation."
