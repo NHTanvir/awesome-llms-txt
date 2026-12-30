@@ -1,0 +1,8 @@
+name = "BulkPublish"
+site = "https://www.bulkpublish.com"
+llms_txt_url = "https://www.bulkpublish.com/llms.txt"
+llms_full_txt_url = "https://www.bulkpublish.com/llms-full.txt"
+category = "work-apps"
+kind = "product"
+blurb = "Social media scheduler for 15 networks, with guides, pricing, a REST API and a hosted MCP server."
+maintainer = false
