@@ -1,0 +1,8 @@
+name = "RupeeClaim"
+site = "https://rupeeclaim.in"
+llms_txt_url = "https://rupeeclaim.in/llms.txt"
+llms_full_txt_url = "https://rupeeclaim.in/llms-full.txt"
+category = "work-apps"
+kind = "tool"
+blurb = "Client-side Indian GST, GSTR-2B, IMS, MSME Section 43B(h), and marketplace settlement reconciliation calculators."
+maintainer = false
