@@ -1,0 +1,8 @@
+name = "Voysey"
+site = "https://voysey.ai"
+llms_txt_url = "https://voysey.ai/llms.txt"
+llms_full_txt_url = "https://voysey.ai/llms-full.txt"
+category = "work-apps"
+kind = "product"
+blurb = "Service that creates personalized illustrated storybooks, Santa videos, and other creative works."
+maintainer = false
