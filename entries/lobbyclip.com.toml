@@ -1,0 +1,7 @@
+name = "LobbyClip"
+site = "https://www.lobbyclip.com/"
+llms_txt_url = "https://www.lobbyclip.com/llms.txt"
+category = "work-apps"
+kind = "product"
+blurb = "Combines two photos into hotel-lobby duo videos, with free layout previews and paid MP4 generation."
+maintainer = false
