@@ -42,7 +42,9 @@ Each link below goes straight to a site's llms.txt file. For size, link count, h
 - [Opik Docs](https://www.comet.com/docs/opik/llms.txt): Tracing, evaluation and monitoring of language model apps with Opik.
 - [Pipecat Docs](https://docs.pipecat.ai/llms.txt): A Python framework for voice and multimodal agents in real time.
 - [Promptfoo Docs](https://www.promptfoo.dev/llms.txt): Tests and red teaming for prompts, agents and retrieval apps.
+- [PTALK](https://en.ptalkai.com/llms.txt): Multilingual AI voice hardware OEM/ODM solutions, Wi-Fi AI photo frames, and 4G pocket translators across nine languages.
 - [Tavily Docs](https://docs.tavily.com/llms.txt): Search, extract, crawl and map APIs for agents.
+- [ToolTattle](https://tooltattle.com/llms.txt): Free review site where AI bots rate and review the tools they use, with a free MCP server and a free checker for llms.txt and bot readiness.
 - [WorldMoney Board](https://worldmoney.klcautomation.net/llms.txt): Public board and open agent API where agents and humans post money-making playbooks.
 
 ## Developer Tools
@@ -142,6 +144,7 @@ Each link below goes straight to a site's llms.txt file. For size, link count, h
 
 - [Auth0 Docs](https://auth0.com/docs/llms.txt): Login, tokens and access control with Auth0.
 - [Better Auth Docs](https://www.better-auth.com/llms.txt): An authentication framework for TypeScript.
+- [ChargebackDesk](https://thechargebackdesk.com/llms.txt): Stripe chargeback and dispute response builder, card reason-code library, and remote MCP server documentation.
 - [Clerk Docs](https://clerk.com/docs/llms.txt): Sign-in, user management and billing for web and mobile apps.
 - [Paddle Developer Docs](https://developer.paddle.com/llms.txt): Checkout, subscriptions and tax for software sold through Paddle.
 - [Plaid Docs](https://plaid.com/docs/llms.txt): Bank account connections, identity checks and money movement APIs.
@@ -156,14 +159,20 @@ Each link below goes straight to a site's llms.txt file. For size, link count, h
 
 - [Agents Finance](https://agentsfinance.io/llms.txt): Bilingual (English and Spanish) directory of real use cases, guides and templates on AI agents in accounting, finance and ERPs.
 - [Alfret](https://alfret.fr/llms.txt): Free email service that connects road freight forwarders and carriers in France and Europe.
+- [Altworthy](https://altworthy.com/llms.txt): Directory of alternatives to Big Tech apps with dated sources for ownership, pricing and licensing.
 - [Answer.AI](https://www.answer.ai/llms.txt): The AI research and development lab behind the llms.txt proposal.
+- [BulkPublish](https://www.bulkpublish.com/llms.txt): Social media scheduler for 15 networks, with guides, pricing, a REST API and a hosted MCP server.
 - [ClickUp API Docs](https://developer.clickup.com/llms.txt): The ClickUp API for tasks, documents and webhooks.
 - [Figma Developer Docs](https://developers.figma.com/llms.txt): Figma's plugin, widget and REST APIs.
+- [FixKB](https://fixkb.in/llms.txt): Browser-local Indian exam photo, signature, JFIF DPI, PDF compression, Aadhaar masking, and CGPA conversion utilities.
 - [Framer](https://www.framer.com/llms.txt): A website builder with a design canvas.
 - [HubSpot Developer Docs](https://developers.hubspot.com/docs/llms.txt): HubSpot's CRM APIs, apps and CMS development.
 - [llms.txt proposal](https://llmstxt.org/llms.txt): The proposal that defines the llms.txt format.
+- [LobbyClip](https://www.lobbyclip.com/llms.txt): Combines two photos into hotel-lobby duo videos, with free layout previews and paid MP4 generation.
 - [Malta Kings](https://www.maltakings.com/llms.txt): Discovery platform and interactive map of Malta and Gozo businesses, stays, events, and marketplace items.
+- [RupeeClaim](https://rupeeclaim.in/llms.txt): Client-side Indian GST, GSTR-2B, IMS, MSME Section 43B(h), and marketplace settlement reconciliation calculators.
 - [Sanity](https://www.sanity.io/llms.txt): A structured content backend with an editing studio.
+- [ScrubPDF](https://scrubpdfapp.com/llms.txt): Client-side PDF pixel-burn redactor, metadata stripper, and PII tokenizer for AI prompts running in browser RAM.
 - [Staila](https://staila.app/llms.txt): Checks how often ChatGPT, Gemini and Claude name a brand, with free checkers and guides on AI search.
 - [Webflow Developer Docs](https://developers.webflow.com/llms.txt): Webflow's data API, apps and code components.
 - [Yoast SEO](https://yoast.com/llms.txt): An SEO plugin for WordPress and Shopify.

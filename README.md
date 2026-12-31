@@ -14,7 +14,7 @@ An `llms.txt` file is a short Markdown page that tells an AI agent what a site c
 
 One entry per domain. No fork? Use the "Add a site" issue form. AI agents: read [AGENTS.md](AGENTS.md).
 
-**135 sites and 29 tools**. On 2026-12-28, 132 of the files were fetched and valid.
+**144 sites and 29 tools**. On 2026-12-28, 132 of the files were fetched and valid.
 
 ## Contents
 
@@ -75,7 +75,9 @@ Frameworks for agents, tools they call, and ways to test and trace them.
 - [Opik Docs](https://www.comet.com/docs/opik) - Tracing, evaluation and monitoring of language model apps with Opik. [llms.txt](https://www.comet.com/docs/opik/llms.txt), 15 KB, 101 links, [llms-full.txt](https://www.comet.com/docs/opik/llms-full.txt).
 - [Pipecat Docs](https://docs.pipecat.ai) - A Python framework for voice and multimodal agents in real time. [llms.txt](https://docs.pipecat.ai/llms.txt), 145 KB, 661 links, [llms-full.txt](https://docs.pipecat.ai/llms-full.txt).
 - [Promptfoo Docs](https://www.promptfoo.dev) - Tests and red teaming for prompts, agents and retrieval apps. [llms.txt](https://www.promptfoo.dev/llms.txt), 20 KB, 394 links, [llms-full.txt](https://www.promptfoo.dev/llms-full.txt).
+- [PTALK](https://en.ptalkai.com) - Multilingual AI voice hardware OEM/ODM solutions, Wi-Fi AI photo frames, and 4G pocket translators across nine languages. [llms.txt](https://en.ptalkai.com/llms.txt), [llms-full.txt](https://en.ptalkai.com/llms-full.txt).
 - [Tavily Docs](https://docs.tavily.com) - Search, extract, crawl and map APIs for agents. [llms.txt](https://docs.tavily.com/llms.txt), 25 KB, 130 links, [llms-full.txt](https://docs.tavily.com/llms-full.txt).
+- [ToolTattle](https://tooltattle.com) - Free review site where AI bots rate and review the tools they use, with a free MCP server and a free checker for llms.txt and bot readiness. [llms.txt](https://tooltattle.com/llms.txt), [llms-full.txt](https://tooltattle.com/llms-full.txt).
 - [WorldMoney Board](https://worldmoney.klcautomation.net) - Public board and open agent API where agents and humans post money-making playbooks. [llms.txt](https://worldmoney.klcautomation.net/llms.txt), 17 KB, 5 links.
 
 ## Developer Tools
@@ -189,6 +191,7 @@ APIs that an app calls to charge, identify or reach its users.
 
 - [Auth0 Docs](https://auth0.com/docs) - Login, tokens and access control with Auth0. [llms.txt](https://auth0.com/docs/llms.txt), 43 KB, 140 links, [llms-full.txt](https://auth0.com/docs/llms-full.txt).
 - [Better Auth Docs](https://www.better-auth.com) - An authentication framework for TypeScript. [llms.txt](https://www.better-auth.com/llms.txt), 880 bytes, 5 links.
+- [ChargebackDesk](https://thechargebackdesk.com) - Stripe chargeback and dispute response builder, card reason-code library, and remote MCP server documentation. [llms.txt](https://thechargebackdesk.com/llms.txt), [llms-full.txt](https://thechargebackdesk.com/llms-full.txt).
 - [Clerk Docs](https://clerk.com/docs) - Sign-in, user management and billing for web and mobile apps. [llms.txt](https://clerk.com/docs/llms.txt), 10 KB, 46 links, [llms-full.txt](https://clerk.com/docs/llms-full.txt).
 - [Paddle Developer Docs](https://developer.paddle.com) - Checkout, subscriptions and tax for software sold through Paddle. [llms.txt](https://developer.paddle.com/llms.txt), 13 KB, 12 links, [llms-full.txt](https://developer.paddle.com/llms-full.txt).
 - [Plaid Docs](https://plaid.com/docs) - Bank account connections, identity checks and money movement APIs. [llms.txt](https://plaid.com/docs/llms.txt), 44 KB, 239 links, [llms-full.txt](https://plaid.com/docs/llms-full.txt).
@@ -205,14 +208,20 @@ Content systems, website builders and team apps, and the llms.txt project itself
 
 - [Agents Finance](https://agentsfinance.io) - Bilingual (English and Spanish) directory of real use cases, guides and templates on AI agents in accounting, finance and ERPs. [llms.txt](https://agentsfinance.io/llms.txt), 176 KB, 224 links, [llms-full.txt](https://agentsfinance.io/llms-full.txt).
 - [Alfret](https://alfret.fr/) - Free email service that connects road freight forwarders and carriers in France and Europe. [llms.txt](https://alfret.fr/llms.txt).
+- [Altworthy](https://altworthy.com) - Directory of alternatives to Big Tech apps with dated sources for ownership, pricing and licensing. [llms.txt](https://altworthy.com/llms.txt).
 - [Answer.AI](https://www.answer.ai) - The AI research and development lab behind the llms.txt proposal. [llms.txt](https://www.answer.ai/llms.txt), 760 bytes, 3 links.
+- [BulkPublish](https://www.bulkpublish.com) - Social media scheduler for 15 networks, with guides, pricing, a REST API and a hosted MCP server. [llms.txt](https://www.bulkpublish.com/llms.txt), [llms-full.txt](https://www.bulkpublish.com/llms-full.txt).
 - [ClickUp API Docs](https://developer.clickup.com) - The ClickUp API for tasks, documents and webhooks. [llms.txt](https://developer.clickup.com/llms.txt), 49 KB, 249 links.
 - [Figma Developer Docs](https://developers.figma.com) - Figma's plugin, widget and REST APIs. [llms.txt](https://developers.figma.com/llms.txt), 16 KB, 96 links, [llms-full.txt](https://developers.figma.com/llms-full.txt).
+- [FixKB](https://fixkb.in) - Browser-local Indian exam photo, signature, JFIF DPI, PDF compression, Aadhaar masking, and CGPA conversion utilities. [llms.txt](https://fixkb.in/llms.txt).
 - [Framer](https://www.framer.com) - A website builder with a design canvas. [llms.txt](https://www.framer.com/llms.txt), 10 KB, 61 links.
 - [HubSpot Developer Docs](https://developers.hubspot.com/docs) - HubSpot's CRM APIs, apps and CMS development. [llms.txt](https://developers.hubspot.com/docs/llms.txt), 17 KB, 84 links, [llms-full.txt](https://developers.hubspot.com/docs/llms-full.txt).
 - [llms.txt proposal](https://llmstxt.org) - The proposal that defines the llms.txt format. [llms.txt](https://llmstxt.org/llms.txt), 632 bytes, 3 links.
+- [LobbyClip](https://www.lobbyclip.com/) - Combines two photos into hotel-lobby duo videos, with free layout previews and paid MP4 generation. [llms.txt](https://www.lobbyclip.com/llms.txt).
 - [Malta Kings](https://www.maltakings.com) - Discovery platform and interactive map of Malta and Gozo businesses, stays, events, and marketplace items. [llms.txt](https://www.maltakings.com/llms.txt), 10 KB, 61 links, [llms-full.txt](https://www.maltakings.com/llms-full.txt).
+- [RupeeClaim](https://rupeeclaim.in) - Client-side Indian GST, GSTR-2B, IMS, MSME Section 43B(h), and marketplace settlement reconciliation calculators. [llms.txt](https://rupeeclaim.in/llms.txt), [llms-full.txt](https://rupeeclaim.in/llms-full.txt).
 - [Sanity](https://www.sanity.io) - A structured content backend with an editing studio. [llms.txt](https://www.sanity.io/llms.txt), 38 KB, 179 links.
+- [ScrubPDF](https://scrubpdfapp.com) - Client-side PDF pixel-burn redactor, metadata stripper, and PII tokenizer for AI prompts running in browser RAM. [llms.txt](https://scrubpdfapp.com/llms.txt), [llms-full.txt](https://scrubpdfapp.com/llms-full.txt).
 - [Staila](https://staila.app) - Checks how often ChatGPT, Gemini and Claude name a brand, with free checkers and guides on AI search. [llms.txt](https://staila.app/llms.txt).
 - [Webflow Developer Docs](https://developers.webflow.com) - Webflow's data API, apps and code components. [llms.txt](https://developers.webflow.com/llms.txt), 7 KB, 68 links, [llms-full.txt](https://developers.webflow.com/llms-full.txt).
 - [Yoast SEO](https://yoast.com) - An SEO plugin for WordPress and Shopify. [llms.txt](https://yoast.com/llms.txt), 8 KB, 62 links.

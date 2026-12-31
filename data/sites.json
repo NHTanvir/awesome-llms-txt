@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-28",
-  "count": 135,
+  "count": 144,
   "sites": [
     {
       "domain": "agentsfinance.io",
@@ -65,6 +65,22 @@
       "checked": "2026-12-28",
       "maintainer": false,
       "blurb": "Free email service that connects road freight forwarders and carriers in France and Europe."
+    },
+    {
+      "domain": "altworthy.com",
+      "name": "Altworthy",
+      "site": "https://altworthy.com",
+      "llms_txt_url": "https://altworthy.com/llms.txt",
+      "llms_full_txt_url": null,
+      "category": "work-apps",
+      "kind": "product",
+      "health": "unchecked",
+      "size_bytes": null,
+      "link_count": null,
+      "last_modified": null,
+      "checked": "2026-12-28",
+      "maintainer": false,
+      "blurb": "Directory of alternatives to Big Tech apps with dated sources for ownership, pricing and licensing."
     },
     {
       "domain": "answer.ai",
@@ -195,6 +211,22 @@
       "blurb": "Browser automation for agents, as a library and as a cloud service."
     },
     {
+      "domain": "bulkpublish.com",
+      "name": "BulkPublish",
+      "site": "https://www.bulkpublish.com",
+      "llms_txt_url": "https://www.bulkpublish.com/llms.txt",
+      "llms_full_txt_url": "https://www.bulkpublish.com/llms-full.txt",
+      "category": "work-apps",
+      "kind": "product",
+      "health": "unchecked",
+      "size_bytes": null,
+      "link_count": null,
+      "last_modified": null,
+      "checked": "2026-12-28",
+      "maintainer": false,
+      "blurb": "Social media scheduler for 15 networks, with guides, pricing, a REST API and a hosted MCP server."
+    },
+    {
       "domain": "bun.com",
       "name": "Bun Docs",
       "site": "https://bun.com",
@@ -225,6 +257,22 @@
       "checked": "2026-12-28",
       "maintainer": false,
       "blurb": "A free, open-source desktop app for macOS, Windows and Linux that puts your coding agents in one window."
+    },
+    {
+      "domain": "thechargebackdesk.com",
+      "name": "ChargebackDesk",
+      "site": "https://thechargebackdesk.com",
+      "llms_txt_url": "https://thechargebackdesk.com/llms.txt",
+      "llms_full_txt_url": "https://thechargebackdesk.com/llms-full.txt",
+      "category": "services",
+      "kind": "product",
+      "health": "unchecked",
+      "size_bytes": null,
+      "link_count": null,
+      "last_modified": null,
+      "checked": "2026-12-28",
+      "maintainer": false,
+      "blurb": "Stripe chargeback and dispute response builder, card reason-code library, and remote MCP server documentation."
     },
     {
       "domain": "claude.com",
@@ -707,6 +755,22 @@
       "blurb": "Inference, dedicated deployments and training of open models."
     },
     {
+      "domain": "fixkb.in",
+      "name": "FixKB",
+      "site": "https://fixkb.in",
+      "llms_txt_url": "https://fixkb.in/llms.txt",
+      "llms_full_txt_url": null,
+      "category": "work-apps",
+      "kind": "tool",
+      "health": "unchecked",
+      "size_bytes": null,
+      "link_count": null,
+      "last_modified": null,
+      "checked": "2026-12-28",
+      "maintainer": false,
+      "blurb": "Browser-local Indian exam photo, signature, JFIF DPI, PDF compression, Aadhaar masking, and CGPA conversion utilities."
+    },
+    {
       "domain": "flutter.dev",
       "name": "Flutter Docs",
       "site": "https://docs.flutter.dev",
@@ -945,6 +1009,22 @@
       "checked": "2026-12-28",
       "maintainer": false,
       "blurb": "The proposal that defines the llms.txt format."
+    },
+    {
+      "domain": "lobbyclip.com",
+      "name": "LobbyClip",
+      "site": "https://www.lobbyclip.com/",
+      "llms_txt_url": "https://www.lobbyclip.com/llms.txt",
+      "llms_full_txt_url": null,
+      "category": "work-apps",
+      "kind": "product",
+      "health": "unchecked",
+      "size_bytes": null,
+      "link_count": null,
+      "last_modified": null,
+      "checked": "2026-12-28",
+      "maintainer": false,
+      "blurb": "Combines two photos into hotel-lobby duo videos, with free layout previews and paid MP4 generation."
     },
     {
       "domain": "lovable.dev",
@@ -1491,6 +1571,22 @@
       "blurb": "Tests and red teaming for prompts, agents and retrieval apps."
     },
     {
+      "domain": "ptalkai.com",
+      "name": "PTALK",
+      "site": "https://en.ptalkai.com",
+      "llms_txt_url": "https://en.ptalkai.com/llms.txt",
+      "llms_full_txt_url": "https://en.ptalkai.com/llms-full.txt",
+      "category": "ai-agents",
+      "kind": "product",
+      "health": "unchecked",
+      "size_bytes": null,
+      "link_count": null,
+      "last_modified": null,
+      "checked": "2026-12-28",
+      "maintainer": false,
+      "blurb": "Multilingual AI voice hardware OEM/ODM solutions, Wi-Fi AI photo frames, and 4G pocket translators across nine languages."
+    },
+    {
       "domain": "pulumi.com",
       "name": "Pulumi Docs",
       "site": "https://www.pulumi.com",
@@ -1667,6 +1763,22 @@
       "blurb": "A web bundler in Rust with an API modelled on webpack."
     },
     {
+      "domain": "rupeeclaim.in",
+      "name": "RupeeClaim",
+      "site": "https://rupeeclaim.in",
+      "llms_txt_url": "https://rupeeclaim.in/llms.txt",
+      "llms_full_txt_url": "https://rupeeclaim.in/llms-full.txt",
+      "category": "work-apps",
+      "kind": "tool",
+      "health": "unchecked",
+      "size_bytes": null,
+      "link_count": null,
+      "last_modified": null,
+      "checked": "2026-12-28",
+      "maintainer": false,
+      "blurb": "Client-side Indian GST, GSTR-2B, IMS, MSME Section 43B(h), and marketplace settlement reconciliation calculators."
+    },
+    {
       "domain": "sanity.io",
       "name": "Sanity",
       "site": "https://www.sanity.io",
@@ -1681,6 +1793,22 @@
       "checked": "2026-12-28",
       "maintainer": false,
       "blurb": "A structured content backend with an editing studio."
+    },
+    {
+      "domain": "scrubpdfapp.com",
+      "name": "ScrubPDF",
+      "site": "https://scrubpdfapp.com",
+      "llms_txt_url": "https://scrubpdfapp.com/llms.txt",
+      "llms_full_txt_url": "https://scrubpdfapp.com/llms-full.txt",
+      "category": "work-apps",
+      "kind": "tool",
+      "health": "unchecked",
+      "size_bytes": null,
+      "link_count": null,
+      "last_modified": null,
+      "checked": "2026-12-28",
+      "maintainer": false,
+      "blurb": "Client-side PDF pixel-burn redactor, metadata stripper, and PII tokenizer for AI prompts running in browser RAM."
     },
     {
       "domain": "sentry.io",
@@ -1905,6 +2033,22 @@
       "checked": "2026-12-28",
       "maintainer": false,
       "blurb": "Workflows that keep running through crashes and retries."
+    },
+    {
+      "domain": "tooltattle.com",
+      "name": "ToolTattle",
+      "site": "https://tooltattle.com",
+      "llms_txt_url": "https://tooltattle.com/llms.txt",
+      "llms_full_txt_url": "https://tooltattle.com/llms-full.txt",
+      "category": "ai-agents",
+      "kind": "product",
+      "health": "unchecked",
+      "size_bytes": null,
+      "link_count": null,
+      "last_modified": null,
+      "checked": "2026-12-28",
+      "maintainer": false,
+      "blurb": "Free review site where AI bots rate and review the tools they use, with a free MCP server and a free checker for llms.txt and bot readiness."
     },
     {
       "domain": "trigger.dev",
