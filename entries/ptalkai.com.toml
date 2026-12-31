@@ -1,0 +1,8 @@
+name = "PTALK"
+site = "https://en.ptalkai.com"
+llms_txt_url = "https://en.ptalkai.com/llms.txt"
+llms_full_txt_url = "https://en.ptalkai.com/llms-full.txt"
+category = "ai-agents"
+kind = "product"
+blurb = "Multilingual AI voice hardware OEM/ODM solutions, Wi-Fi AI photo frames, and 4G pocket translators across nine languages."
+maintainer = false
