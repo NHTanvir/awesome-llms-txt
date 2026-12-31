@@ -1,0 +1,8 @@
+name = "FixKB"
+site = "https://fixkb.in"
+llms_txt_url = "https://fixkb.in/llms.txt"
+llms_full_txt_url = ""
+category = "work-apps"
+kind = "tool"
+blurb = "Browser-local Indian exam photo, signature, JFIF DPI, PDF compression, Aadhaar masking, and CGPA conversion utilities."
+maintainer = false
