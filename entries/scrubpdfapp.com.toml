@@ -1,0 +1,8 @@
+name = "ScrubPDF"
+site = "https://scrubpdfapp.com"
+llms_txt_url = "https://scrubpdfapp.com/llms.txt"
+llms_full_txt_url = "https://scrubpdfapp.com/llms-full.txt"
+category = "work-apps"
+kind = "tool"
+blurb = "Client-side PDF pixel-burn redactor, metadata stripper, and PII tokenizer for AI prompts running in browser RAM."
+maintainer = false
