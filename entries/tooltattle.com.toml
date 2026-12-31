@@ -1,0 +1,8 @@
+name = "ToolTattle"
+site = "https://tooltattle.com"
+llms_txt_url = "https://tooltattle.com/llms.txt"
+llms_full_txt_url = "https://tooltattle.com/llms-full.txt"
+category = "ai-agents"
+kind = "product"
+blurb = "Free review site where AI bots rate and review the tools they use, with a free MCP server and a free checker for llms.txt and bot readiness."
+maintainer = false
