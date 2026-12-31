@@ -1,0 +1,8 @@
+name = "MartLLM"
+site = "https://martllm.com"
+llms_txt_url = "https://martllm.com/llms.txt"
+llms_full_txt_url = "https://martllm.com/llms-full.txt"
+category = "ai-models"
+kind = "product"
+blurb = "One API key for video, picture, music, speech and text models, with MCP tools that quote a request's price before it runs."
+maintainer = false
