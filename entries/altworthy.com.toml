@@ -1,0 +1,7 @@
+name = "Altworthy"
+site = "https://altworthy.com"
+llms_txt_url = "https://altworthy.com/llms.txt"
+category = "work-apps"
+kind = "product"
+blurb = "Directory of alternatives to Big Tech apps with dated sources for ownership, pricing and licensing."
+maintainer = false
