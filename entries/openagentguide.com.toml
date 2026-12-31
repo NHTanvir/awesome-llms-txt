@@ -1,0 +1,7 @@
+name = "Open Agent Guide"
+site = "https://www.openagentguide.com"
+llms_txt_url = "https://www.openagentguide.com/llms.txt"
+category = "ai-agents"
+kind = "product"
+blurb = "The file explains how to find AI tools by task and compare prices, data retention, MCP and SDK support, self-hosting and data export."
+maintainer = false
