@@ -1,0 +1,7 @@
+name = "Frontrunner Jobs"
+site = "https://jobsfrontrunner.com"
+llms_txt_url = "https://jobsfrontrunner.com/llms.txt"
+category = "work-apps"
+kind = "product"
+blurb = "Open jobs index with a public jobs API, RSS feeds and an MCP server."
+maintainer = false
