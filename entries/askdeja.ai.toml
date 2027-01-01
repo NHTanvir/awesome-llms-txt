@@ -1,0 +1,7 @@
+name = "Deja"
+site = "https://askdeja.ai"
+llms_txt_url = "https://askdeja.ai/llms.txt"
+llms_full_txt_url = "https://askdeja.ai/llms-full.txt"
+category = "services"
+kind = "product"
+blurb = "AI dating reply assistant that remembers what dates told you, with chat drafts, pre-date briefs, and reply guides."
