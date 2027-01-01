@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-28",
-  "count": 144,
+  "count": 145,
   "sites": [
     {
       "domain": "agentsfinance.io",
@@ -817,6 +817,22 @@
       "checked": "2026-12-28",
       "maintainer": false,
       "blurb": "A website builder with a design canvas."
+    },
+    {
+      "domain": "jobsfrontrunner.com",
+      "name": "Frontrunner Jobs",
+      "site": "https://jobsfrontrunner.com",
+      "llms_txt_url": "https://jobsfrontrunner.com/llms.txt",
+      "llms_full_txt_url": null,
+      "category": "work-apps",
+      "kind": "product",
+      "health": "unchecked",
+      "size_bytes": null,
+      "link_count": null,
+      "last_modified": null,
+      "checked": "2026-12-28",
+      "maintainer": false,
+      "blurb": "Open jobs index with a public jobs API, RSS feeds and an MCP server."
     },
     {
       "domain": "ftw.ag",

@@ -14,7 +14,7 @@ An `llms.txt` file is a short Markdown page that tells an AI agent what a site c
 
 One entry per domain. No fork? Use the "Add a site" issue form. AI agents: read [AGENTS.md](AGENTS.md).
 
-**144 sites and 29 tools**. On 2026-12-28, 132 of the files were fetched and valid.
+**145 sites and 29 tools**. On 2026-12-28, 132 of the files were fetched and valid.
 
 ## Contents
 
@@ -215,6 +215,7 @@ Content systems, website builders and team apps, and the llms.txt project itself
 - [Figma Developer Docs](https://developers.figma.com) - Figma's plugin, widget and REST APIs. [llms.txt](https://developers.figma.com/llms.txt), 16 KB, 96 links, [llms-full.txt](https://developers.figma.com/llms-full.txt).
 - [FixKB](https://fixkb.in) - Browser-local Indian exam photo, signature, JFIF DPI, PDF compression, Aadhaar masking, and CGPA conversion utilities. [llms.txt](https://fixkb.in/llms.txt).
 - [Framer](https://www.framer.com) - A website builder with a design canvas. [llms.txt](https://www.framer.com/llms.txt), 10 KB, 61 links.
+- [Frontrunner Jobs](https://jobsfrontrunner.com) - Open jobs index with a public jobs API, RSS feeds and an MCP server. [llms.txt](https://jobsfrontrunner.com/llms.txt).
 - [HubSpot Developer Docs](https://developers.hubspot.com/docs) - HubSpot's CRM APIs, apps and CMS development. [llms.txt](https://developers.hubspot.com/docs/llms.txt), 17 KB, 84 links, [llms-full.txt](https://developers.hubspot.com/docs/llms-full.txt).
 - [llms.txt proposal](https://llmstxt.org) - The proposal that defines the llms.txt format. [llms.txt](https://llmstxt.org/llms.txt), 632 bytes, 3 links.
 - [LobbyClip](https://www.lobbyclip.com/) - Combines two photos into hotel-lobby duo videos, with free layout previews and paid MP4 generation. [llms.txt](https://www.lobbyclip.com/llms.txt).

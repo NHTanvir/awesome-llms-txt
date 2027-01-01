@@ -166,6 +166,7 @@ Each link below goes straight to a site's llms.txt file. For size, link count, h
 - [Figma Developer Docs](https://developers.figma.com/llms.txt): Figma's plugin, widget and REST APIs.
 - [FixKB](https://fixkb.in/llms.txt): Browser-local Indian exam photo, signature, JFIF DPI, PDF compression, Aadhaar masking, and CGPA conversion utilities.
 - [Framer](https://www.framer.com/llms.txt): A website builder with a design canvas.
+- [Frontrunner Jobs](https://jobsfrontrunner.com/llms.txt): Open jobs index with a public jobs API, RSS feeds and an MCP server.
 - [HubSpot Developer Docs](https://developers.hubspot.com/docs/llms.txt): HubSpot's CRM APIs, apps and CMS development.
 - [llms.txt proposal](https://llmstxt.org/llms.txt): The proposal that defines the llms.txt format.
 - [LobbyClip](https://www.lobbyclip.com/llms.txt): Combines two photos into hotel-lobby duo videos, with free layout previews and paid MP4 generation.
