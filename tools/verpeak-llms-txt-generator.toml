@@ -1,0 +1,5 @@
+name = "Verpeak llms.txt Generator"
+url = "https://verpeak.com/tools/llms-txt-generator"
+kind = "generator"
+open_source = false
+blurb = "Web form that writes an llms.txt file from the brand facts, links and prices you enter; an email address is required to get the file."
