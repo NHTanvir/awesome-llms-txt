@@ -1,0 +1,7 @@
+name = "A1 Lane"
+site = "https://a1lane.ai"
+llms_txt_url = "https://a1lane.ai/llms.txt"
+llms_full_txt_url = "https://a1lane.ai/llms-full.txt"
+category = "services"
+kind = "product"
+blurb = "Social media publishing across 12 platforms plus 8 community connectors, with delivery receipts and a hosted remote MCP server."
