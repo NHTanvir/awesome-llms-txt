@@ -31,6 +31,7 @@ Each link below goes straight to a site's llms.txt file. For size, link count, h
 - [Firecrawl Docs](https://docs.firecrawl.dev/llms.txt): Web search, scraping and crawling APIs that return clean text.
 - [FTW.AG](https://ftw.ag/llms.txt): Wallet-signed settlement on Sui testnet for unique assets, with a 33-tool MCP server for agents.
 - [Health Vietnam](https://healthvietnam.com/llms.txt): 15-locale health directory with 60 browser-private calculators, 52 quizzes, 134,700+ facilities, and a 12-tool read-only Remote MCP server.
+- [Keenable](https://docs.keenable.ai/llms.txt): Documentation for the Keenable web search API, SDKs, CLI and MCP server.
 - [LangChain Docs](https://docs.langchain.com/llms.txt): LangChain, LangGraph and LangSmith.
 - [Langfuse](https://langfuse.com/llms.txt): Open-source tracing, evaluation and prompt management for language model apps.
 - [LiteLLM Docs](https://docs.litellm.ai/llms.txt): A Python SDK and gateway that put many model providers behind one API.
@@ -38,6 +39,7 @@ Each link below goes straight to a site's llms.txt file. For size, link count, h
 - [LlamaIndex Docs](https://developers.llamaindex.ai/llms.txt): Document parsing with LlamaParse, and the LlamaIndex framework.
 - [Mastra Docs](https://mastra.ai/llms.txt): A TypeScript framework for agents, workflows and memory.
 - [n8n Docs](https://docs.n8n.io/llms.txt): Workflow automation with ready-made nodes, code and AI agents.
+- [Open Agent Guide](https://www.openagentguide.com/llms.txt): The file explains how to find AI tools by task and compare prices, data retention, MCP and SDK support, self-hosting and data export.
 - [Open WebUI Docs](https://docs.openwebui.com/llms.txt): A self-hosted chat interface for local and remote models.
 - [Opik Docs](https://www.comet.com/docs/opik/llms.txt): Tracing, evaluation and monitoring of language model apps with Opik.
 - [Pipecat Docs](https://docs.pipecat.ai/llms.txt): A Python framework for voice and multimodal agents in real time.
@@ -64,6 +66,7 @@ Each link below goes straight to a site's llms.txt file. For size, link count, h
 - [Replit Docs](https://docs.replit.com/llms.txt): Building and hosting apps in the browser with Replit and its agent.
 - [Sentry Docs](https://docs.sentry.io/llms.txt): Error and performance monitoring, with an SDK for each platform.
 - [Storybook Docs](https://storybook.js.org/llms.txt): Building, documenting and testing interface components in isolation.
+- [The Late Edition (Lidnight AI Intel)](https://lidnight.app/intel/llms.txt): Primary-source changelog, default models, breaking changes, and official usage limits for AI coding CLIs and APIs.
 
 ## Frameworks and Libraries
 

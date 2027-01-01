@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-28",
-  "count": 145,
+  "count": 148,
   "sites": [
     {
       "domain": "agentsfinance.io",
@@ -915,6 +915,22 @@
       "blurb": "HubSpot's CRM APIs, apps and CMS development."
     },
     {
+      "domain": "keenable.ai",
+      "name": "Keenable",
+      "site": "https://docs.keenable.ai",
+      "llms_txt_url": "https://docs.keenable.ai/llms.txt",
+      "llms_full_txt_url": "https://docs.keenable.ai/llms-full.txt",
+      "category": "ai-agents",
+      "kind": "docs",
+      "health": "unchecked",
+      "size_bytes": null,
+      "link_count": null,
+      "last_modified": null,
+      "checked": "2026-12-28",
+      "maintainer": false,
+      "blurb": "Documentation for the Keenable web search API, SDKs, CLI and MCP server."
+    },
+    {
       "domain": "langchain.com",
       "name": "LangChain Docs",
       "site": "https://docs.langchain.com",
@@ -1345,6 +1361,22 @@
       "checked": "2026-12-28",
       "maintainer": false,
       "blurb": "Monorepo builds with caching, and CI that runs only what changed."
+    },
+    {
+      "domain": "openagentguide.com",
+      "name": "Open Agent Guide",
+      "site": "https://www.openagentguide.com",
+      "llms_txt_url": "https://www.openagentguide.com/llms.txt",
+      "llms_full_txt_url": null,
+      "category": "ai-agents",
+      "kind": "product",
+      "health": "unchecked",
+      "size_bytes": null,
+      "link_count": null,
+      "last_modified": null,
+      "checked": "2026-12-28",
+      "maintainer": false,
+      "blurb": "The file explains how to find AI tools by task and compare prices, data retention, MCP and SDK support, self-hosting and data export."
     },
     {
       "domain": "openwebui.com",
@@ -2049,6 +2081,22 @@
       "checked": "2026-12-28",
       "maintainer": false,
       "blurb": "Workflows that keep running through crashes and retries."
+    },
+    {
+      "domain": "lidnight.app",
+      "name": "The Late Edition (Lidnight AI Intel)",
+      "site": "https://lidnight.app/en/intel/",
+      "llms_txt_url": "https://lidnight.app/intel/llms.txt",
+      "llms_full_txt_url": "https://lidnight.app/intel/llms-full.txt",
+      "category": "coding-tools",
+      "kind": "docs",
+      "health": "unchecked",
+      "size_bytes": null,
+      "link_count": null,
+      "last_modified": null,
+      "checked": "2026-12-28",
+      "maintainer": false,
+      "blurb": "Primary-source changelog, default models, breaking changes, and official usage limits for AI coding CLIs and APIs."
     },
     {
       "domain": "tooltattle.com",

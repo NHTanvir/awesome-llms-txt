@@ -14,7 +14,7 @@ An `llms.txt` file is a short Markdown page that tells an AI agent what a site c
 
 One entry per domain. No fork? Use the "Add a site" issue form. AI agents: read [AGENTS.md](AGENTS.md).
 
-**145 sites and 29 tools**. On 2026-12-28, 132 of the files were fetched and valid.
+**148 sites and 29 tools**. On 2026-12-28, 132 of the files were fetched and valid.
 
 ## Contents
 
@@ -64,6 +64,7 @@ Frameworks for agents, tools they call, and ways to test and trace them.
 - [Firecrawl Docs](https://docs.firecrawl.dev) - Web search, scraping and crawling APIs that return clean text. [llms.txt](https://docs.firecrawl.dev/llms.txt), 4 KB, 28 links, [llms-full.txt](https://docs.firecrawl.dev/llms-full.txt).
 - [FTW.AG](https://ftw.ag) - Wallet-signed settlement on Sui testnet for unique assets, with a 33-tool MCP server for agents. [llms.txt](https://ftw.ag/llms.txt), 2 KB, 13 links.
 - [Health Vietnam](https://healthvietnam.com) - 15-locale health directory with 60 browser-private calculators, 52 quizzes, 134,700+ facilities, and a 12-tool read-only Remote MCP server. [llms.txt](https://healthvietnam.com/llms.txt), 76 KB, 62 links, [llms-full.txt](https://healthvietnam.com/llms-full.txt).
+- [Keenable](https://docs.keenable.ai) - Documentation for the Keenable web search API, SDKs, CLI and MCP server. [llms.txt](https://docs.keenable.ai/llms.txt), [llms-full.txt](https://docs.keenable.ai/llms-full.txt).
 - [LangChain Docs](https://docs.langchain.com) - LangChain, LangGraph and LangSmith. [llms.txt](https://docs.langchain.com/llms.txt), 11 KB, 19 links, [llms-full.txt](https://docs.langchain.com/llms-full.txt).
 - [Langfuse](https://langfuse.com) - Open-source tracing, evaluation and prompt management for language model apps. [llms.txt](https://langfuse.com/llms.txt), 15 KB, 49 links.
 - [LiteLLM Docs](https://docs.litellm.ai) - A Python SDK and gateway that put many model providers behind one API. [llms.txt](https://docs.litellm.ai/llms.txt), 188 KB, 716 links, [llms-full.txt](https://docs.litellm.ai/llms-full.txt).
@@ -71,6 +72,7 @@ Frameworks for agents, tools they call, and ways to test and trace them.
 - [LlamaIndex Docs](https://developers.llamaindex.ai) - Document parsing with LlamaParse, and the LlamaIndex framework. [llms.txt](https://developers.llamaindex.ai/llms.txt), 13 KB, 67 links.
 - [Mastra Docs](https://mastra.ai) - A TypeScript framework for agents, workflows and memory. [llms.txt](https://mastra.ai/llms.txt), 68 KB, 847 links, [llms-full.txt](https://mastra.ai/llms-full.txt).
 - [n8n Docs](https://docs.n8n.io) - Workflow automation with ready-made nodes, code and AI agents. [llms.txt](https://docs.n8n.io/llms.txt), 88 KB, 504 links, [llms-full.txt](https://docs.n8n.io/llms-full.txt).
+- [Open Agent Guide](https://www.openagentguide.com) - The file explains how to find AI tools by task and compare prices, data retention, MCP and SDK support, self-hosting and data export. [llms.txt](https://www.openagentguide.com/llms.txt).
 - [Open WebUI Docs](https://docs.openwebui.com) - A self-hosted chat interface for local and remote models. [llms.txt](https://docs.openwebui.com/llms.txt), 71 KB, 320 links, [llms-full.txt](https://docs.openwebui.com/llms-full.txt).
 - [Opik Docs](https://www.comet.com/docs/opik) - Tracing, evaluation and monitoring of language model apps with Opik. [llms.txt](https://www.comet.com/docs/opik/llms.txt), 15 KB, 101 links, [llms-full.txt](https://www.comet.com/docs/opik/llms-full.txt).
 - [Pipecat Docs](https://docs.pipecat.ai) - A Python framework for voice and multimodal agents in real time. [llms.txt](https://docs.pipecat.ai/llms.txt), 145 KB, 661 links, [llms-full.txt](https://docs.pipecat.ai/llms-full.txt).
@@ -99,6 +101,7 @@ Coding agents, repositories, monitoring, testing and docs platforms.
 - [Replit Docs](https://docs.replit.com) - Building and hosting apps in the browser with Replit and its agent. [llms.txt](https://docs.replit.com/llms.txt), 68 KB, 263 links, [llms-full.txt](https://docs.replit.com/llms-full.txt).
 - [Sentry Docs](https://docs.sentry.io) - Error and performance monitoring, with an SDK for each platform. [llms.txt](https://docs.sentry.io/llms.txt), 27 KB, 235 links.
 - [Storybook Docs](https://storybook.js.org) - Building, documenting and testing interface components in isolation. [llms.txt](https://storybook.js.org/llms.txt), 9 KB, 8 links, [llms-full.txt](https://storybook.js.org/llms-full.txt).
+- [The Late Edition (Lidnight AI Intel)](https://lidnight.app/en/intel/) - Primary-source changelog, default models, breaking changes, and official usage limits for AI coding CLIs and APIs. [llms.txt](https://lidnight.app/intel/llms.txt), [llms-full.txt](https://lidnight.app/intel/llms-full.txt).
 
 ## Frameworks and Libraries
 
