@@ -1,0 +1,8 @@
+name = "Keenable"
+site = "https://docs.keenable.ai"
+llms_txt_url = "https://docs.keenable.ai/llms.txt"
+llms_full_txt_url = "https://docs.keenable.ai/llms-full.txt"
+category = "ai-agents"
+kind = "docs"
+blurb = "Documentation for the Keenable web search API, SDKs, CLI and MCP server."
+maintainer = false
