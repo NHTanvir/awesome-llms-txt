@@ -1,0 +1,8 @@
+name = "The Late Edition (Lidnight AI Intel)"
+site = "https://lidnight.app/en/intel/"
+llms_txt_url = "https://lidnight.app/intel/llms.txt"
+llms_full_txt_url = "https://lidnight.app/intel/llms-full.txt"
+category = "coding-tools"
+kind = "docs"
+blurb = "Primary-source changelog, default models, breaking changes, and official usage limits for AI coding CLIs and APIs."
+maintainer = false
