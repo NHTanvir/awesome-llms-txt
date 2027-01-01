@@ -1,0 +1,8 @@
+name = "AHANG"
+site = "https://ahang.ai"
+llms_txt_url = "https://ahang.ai/llms.txt"
+llms_full_txt_url = "https://ahang.ai/llms-full.txt"
+category = "work-apps"
+kind = "blog"
+blurb = "Bilingual AI product GTM playbooks and a 65-campaign Chinese-speaking X benchmark dataset with Markdown mirrors."
+maintainer = false
