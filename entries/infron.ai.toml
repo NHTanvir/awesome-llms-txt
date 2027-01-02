@@ -1,0 +1,8 @@
+name = "Infron"
+site = "https://infron.ai/docs"
+llms_txt_url = "https://infron.ai/docs/llms.txt"
+llms_full_txt_url = ""
+category = "ai-models"
+kind = "docs"
+blurb = "API guides for looking up model IDs, routing requests, and checking usage and costs on Infron."
+maintainer = false
