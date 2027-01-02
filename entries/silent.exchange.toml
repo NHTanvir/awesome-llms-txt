@@ -1,0 +1,8 @@
+name = "Silent.Exchange"
+site = "https://silent.exchange"
+llms_txt_url = "https://silent.exchange/llms.txt"
+llms_full_txt_url = ""
+category = "services"
+kind = "product"
+blurb = "No-account crypto swap service with 1,100+ coins and networks, a REST swap API with an OpenAPI spec, and an agent skill."
+maintainer = false
