@@ -1,0 +1,5 @@
+name = "EntitySignal llms.txt Validator"
+url = "https://github.com/torkild-alstad/entitysignal-llms-txt-validator"
+kind = "validator"
+open_source = true
+blurb = "Zero-dependency Python CLI and GitHub Action that checks llms.txt, robots.txt AI crawler rules, and non-JS homepage JSON-LD."
